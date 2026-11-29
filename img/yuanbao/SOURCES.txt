@@ -1,0 +1,16 @@
+圓寶素材來源（刷題網遊戲樣本，僅複製圖片，未改角色設定）
+
+角色頭像（打地鼠／圓寶小屋也用這組）：
+  /workspace/liu_rm/game/yuanbao.webp
+  /workspace/liu_rm/game/tiana.webp
+  /workspace/liu_rm/game/lilli.webp
+  /workspace/liu_rm/game/aquaman.webp
+參考原圖：/workspace/liu_rm/cards_v24/ref/yuanbao.png、tiana.png
+
+造型卡池 25 張（cards_v24/cards_module.js 的 CARD_LIST）：
+  圓寶 13 張 y-*.webp、Tiana 8 張 t-*.webp、
+  成長／雙人 3 張 d-study、d-halloween、d-allpass
+  來自 /workspace/liu_rm/cards_v24/webp/
+
+圓寶小屋的成長階段（小奶貓 → 幼貓 → 少年貓 → 見習貓藥師 → 首席貓藥師）
+在遊戲裡是同一張 yuanbao.webp 依餵食次數放大，沒有另外的成長立繪。

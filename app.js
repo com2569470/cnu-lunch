@@ -128,9 +128,15 @@
       .replace(/"/g, "&quot;");
   }
 
-  function toast(message, ms = 4200) {
+  function toast(message, ms = 4200, mascot) {
     const el = $("coming-soon");
-    el.textContent = message;
+    if (mascot) {
+      el.innerHTML = `<img class="yb-mascot yb-toast" src="${mascot}" alt="" width="44" height="44"><span>${escapeHtml(message)}</span>`;
+      el.classList.add("has-yb");
+    } else {
+      el.classList.remove("has-yb");
+      el.textContent = message;
+    }
     el.hidden = false;
     clearTimeout(toast._t);
     toast._t = setTimeout(() => {
@@ -197,12 +203,58 @@
     $("district-wrap").hidden = !(needsLive && (region.districts || []).length);
   }
 
+  const YB = {
+    dir: "img/yuanbao/",
+    default: "img/yuanbao/yuanbao.webp",
+    meal: {
+      breakfast: "img/yuanbao/cards/y-cny.webp",
+      brunch: "img/yuanbao/cards/y-nurse.webp",
+      lunch: "img/yuanbao/cards/y-coat.webp",
+      dinner: "img/yuanbao/cards/y-herb.webp",
+      night: "img/yuanbao/cards/y-pajama.webp"
+    },
+    quiz: [
+      "img/yuanbao/yuanbao.webp",
+      "img/yuanbao/cards/y-goggles.webp",
+      "img/yuanbao/cards/y-nurse.webp",
+      "img/yuanbao/cards/y-ninja.webp",
+      "img/yuanbao/cards/y-molecule.webp"
+    ],
+    result: "img/yuanbao/cards/y-graduate.webp",
+    empty: "img/yuanbao/cards/y-pajama.webp",
+    denied: "img/yuanbao/aquaman.webp"
+  };
+
+  function yuanbaoForMeal(meal) {
+    return YB.meal[meal] || YB.default;
+  }
+
+  function setYuanbaoSrc(id, src) {
+    const el = $(id);
+    if (el && src && el.getAttribute("src") !== src) el.src = src;
+  }
+
+  function refreshYuanbao() {
+    const meal = state.meal || "lunch";
+    setYuanbaoSrc("hero-yuanbao", yuanbaoForMeal(meal));
+    const quizHidden = $("quiz-form")?.hidden;
+    const recHidden = $("recommendations")?.hidden;
+    if (!quizHidden) setYuanbaoSrc("quiz-yuanbao", YB.quiz[state.step] || YB.default);
+    if (!recHidden) setYuanbaoSrc("result-yuanbao", YB.result);
+  }
+
+  function loadingMessage(text) {
+    const el = $("loading");
+    if (!el) return;
+    el.innerHTML = `<img class="yb-mascot yb-inline" src="${YB.default}" alt="" width="72" height="72">${escapeHtml(text)}`;
+  }
+
   function locate() {
     if (state.region?.origin.mode !== "geolocation") return;
     const request = ++locationRequest;
     if (!navigator.geolocation) {
       renderOrigin();
-      toast("這個瀏覽器沒有定位功能，請改用手動選區。");
+      toast("這個瀏覽器沒有定位功能，請改用手動選區。", 4200, YB.denied);
       return;
     }
     $("origin-status").textContent = "正在取得目前位置…";
@@ -221,7 +273,7 @@
       () => {
         if (request !== locationRequest) return;
         renderOrigin();
-        toast("定位沒成功。你可以手動選區，或繼續用預設中心。");
+        toast("定位沒成功。你可以手動選區，或繼續用預設中心。", 4200, YB.denied);
       },
       { enableHighAccuracy: true, timeout: 8000, maximumAge: 30000 }
     );
@@ -347,10 +399,12 @@
         state.answers.meal = state.meal;
         qsa("#meals .chip").forEach((c) => c.classList.toggle("selected", qs("input", c).checked));
         updateOpenLabel();
+        refreshYuanbao();
         renderList();
       });
     });
     updateOpenLabel();
+    refreshYuanbao();
   }
 
   function updateOpenLabel() {
@@ -434,9 +488,10 @@
       $("loading").hidden = true;
       showMode(state.mode);
       resetQuizView();
+      refreshYuanbao();
       if (region.origin.mode === "geolocation") locate();
     } catch (err) {
-      $("loading").textContent = "店家資料讀取失敗，請稍後再重新整理。";
+      loadingMessage("店家資料讀取失敗，請稍後再重新整理。");
       console.error(err);
     }
   }
@@ -734,6 +789,7 @@
     $("quiz-questions").innerHTML = step.fields.map((field) => renderQuestion(field)).join("");
     bindQuestionInputs();
     $("step-title").focus();
+    refreshYuanbao();
   }
 
   function renderQuestion(field) {
@@ -1123,11 +1179,12 @@
       ? `<ul class="reasons">${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`
       : "";
     const rankBadge = rank ? `<span class="rank">推薦 ${rank}</span>` : "";
+    const yb = rank ? `<img class="yb-card" src="${YB.result}" alt="">` : "";
     const maps = shop.name
       ? `<a class="map" href="${escapeHtml(mapsHref(shop))}" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟</a>`
       : "";
-    return `<article class="card">
-      ${rankBadge}
+    return `<article class="card${rank ? " has-yb" : ""}">
+      ${yb}${rankBadge}
       <h3>${escapeHtml(shop.name)}</h3>
       <div class="badges">${cats}</div>
       <p class="stats">${escapeHtml(rating)}</p>
@@ -1158,6 +1215,7 @@
     }
     $("reroll-status").textContent = reroll ? `已再抽一次${mealName}提案。` : `已依你的答案排出${mealName}提案。`;
     $("result-title").focus();
+    refreshYuanbao();
   }
 
   function listFilters() {
@@ -1196,7 +1254,7 @@
     $("count").textContent = shops.length ? `共 ${shops.length} 家` : "沒有符合的店";
     $("list-cards").innerHTML = shops.length
       ? shops.map((shop) => shopCard({ shop })).join("")
-      : `<p class="empty">沒有符合目前篩選的店，試試放寬距離、種類或評分。</p>`;
+      : `<p class="empty"><img class="yb-mascot yb-empty" src="${YB.empty}" alt="" width="88" height="88"><br>沒有符合目前篩選的店，試試放寬距離、種類或評分。</p>`;
   }
 
   function resetFilters() {
@@ -1264,7 +1322,7 @@
       const startId = savedRegionId(catalog);
       await switchRegion(startId);
     } catch (err) {
-      $("loading").textContent = "店家資料讀取失敗，請稍後再重新整理。";
+      loadingMessage("店家資料讀取失敗，請稍後再重新整理。");
       console.error(err);
     }
   }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffaf0">
+  <meta name="theme-color" content="#fff6d8">
   <meta name="description" content="嘉藥午餐吃什麼：依心情、口味、天氣和距離，推薦騎車約 10 分鐘內的店家。之後也會加入台中版。">
   <title>嘉藥午餐吃什麼</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -23,9 +23,7 @@
         <p class="subtitle" id="subtitle">騎車約 10 分鐘／3 公里內的午餐提案</p>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span>
-        <span class="stick"></span><span class="bowl"></span>
-        <span class="face">• ◡ •</span><span class="spark spark-c">✦</span>
+        <img id="hero-yuanbao" class="yb-mascot" src="img/yuanbao/yuanbao.webp" alt="" width="168" height="168">
       </div>
       <p class="origin" id="origin-status">以嘉藥校門口為中心 · 騎車 10 分鐘內</p>
       <div class="origin-controls" id="origin-controls" hidden>
@@ -53,14 +51,17 @@
       <button type="button" aria-pressed="false" data-mode="list" aria-controls="list">⌕　自己找</button>
     </nav>
 
-    <p id="loading" role="status">正在讀取店家…</p>
+    <p id="loading" class="yb-status" role="status"><img class="yb-mascot yb-inline" src="img/yuanbao/yuanbao.webp" alt="" width="72" height="72">正在讀取店家…</p>
     <section id="quiz" aria-label="推薦測驗" hidden>
       <form id="quiz-form" class="panel quiz-panel">
         <div class="quiz-heading">
+          <img id="quiz-yuanbao" class="yb-mascot yb-quiz" src="img/yuanbao/yuanbao.webp" alt="" width="96" height="96">
+          <div class="quiz-heading-copy">
           <p id="step-count" class="eyebrow"></p>
           <h2 id="step-title" tabindex="-1"></h2>
           <p id="step-description" class="muted"></p>
           <progress id="progress" max="5" value="1" aria-label="測驗進度"></progress>
+          </div>
         </div>
         <div id="quiz-questions"></div>
         <div class="actions">
@@ -70,12 +71,15 @@
       </form>
       <section id="recommendations" hidden>
         <div class="panel results-heading">
+          <img id="result-yuanbao" class="yb-mascot yb-result" src="img/yuanbao/cards/y-graduate.webp" alt="" width="96" height="96">
+          <div class="results-heading-copy">
           <p class="eyebrow">✦　你的午餐提案</p>
           <h2 id="result-title" tabindex="-1">今天就吃這三家</h2>
           <p id="relaxed" class="muted" hidden></p>
           <div class="actions">
             <button type="button" class="secondary" id="edit">修改答案</button>
             <button type="button" class="primary" id="reroll">↻　再抽一次</button>
+          </div>
           </div>
         </div>
         <p id="reroll-status" class="sr-only" role="status"></p>
