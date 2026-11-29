@@ -76,7 +76,7 @@
       "place_id": "ChIJRbKCZj8XaTQR2LTLrVWrp24",
       "name": "屋馬燒肉 崇德店",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -98,24 +98,25 @@
       "maps_updated": "2026-11-26",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
-        "大",
-        "超大"
+        "中",
+        "大"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -196,7 +197,7 @@
       "place_id": "ChIJIYkLtx8XaTQRyuZoaAWMaNs",
       "name": "肉次方 燒肉放題 台中文心崇德店",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -218,24 +219,25 @@
       "maps_updated": "2026-11-23",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
-        "大",
-        "超大"
+        "中",
+        "大"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -339,14 +341,13 @@
       "district": "北屯區",
       "flavors": [
         "辣",
-        "酸",
-        "湯湯水水"
+        "酸"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "麵"
+        "其他"
       ],
       "temps": [
         "熱"
@@ -398,13 +399,12 @@
       "maps_updated": "2026-11-25",
       "district": "北屯區",
       "flavors": [
-        "清淡"
+        "重鹹"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -437,9 +437,8 @@
       "name": "馨苑台菜咖啡※松竹店",
       "categories": [
         "咖啡廳",
-        "麵食",
-        "小吃",
-        "中式"
+        "中式",
+        "小吃"
       ],
       "javelin_category": "小吃麵食",
       "price_level": "$$$",
@@ -461,10 +460,8 @@
       "maps_updated": "2026-11-10",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "重鹹",
-        "甜",
-        "湯湯水水"
+        "甜"
       ],
       "portion": [
         "小",
@@ -473,7 +470,6 @@
       ],
       "meal_types": [
         "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -534,8 +530,6 @@
         "中"
       ],
       "meal_types": [
-        "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -565,7 +559,7 @@
       "place_id": "ChIJn6SuFAAXaTQRaFB_C4W55fc",
       "name": "一本釣 職人燒肉",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -587,24 +581,25 @@
       "maps_updated": "2026-11-27",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
-        "大",
-        "超大"
+        "中",
+        "大"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -802,7 +797,7 @@
       "place_id": "ChIJYS8474cZaTQRLkuUWMYavfE",
       "name": "火火燒肉販賣所 台中軍功店",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -824,24 +819,25 @@
       "maps_updated": "2026-11-27",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
-        "大",
-        "超大"
+        "中",
+        "大"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -921,7 +917,8 @@
       "place_id": "ChIJK6IowXQZaTQREC9IRWDrxm0",
       "name": "NU PASTA 台中建和旗艦店",
       "categories": [
-        "美式"
+        "美式",
+        "麵食"
       ],
       "javelin_category": "西式料理",
       "price_level": "$$$",
@@ -943,14 +940,14 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "炸物"
+        "重鹹"
       ],
       "portion": [
         "中",
         "大"
       ],
       "meal_types": [
+        "麵",
         "其他"
       ],
       "temps": [
@@ -961,7 +958,8 @@
         "適合多人"
       ],
       "speed": [
-        "快速"
+        "快速",
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -1005,7 +1003,6 @@
       "maps_updated": "2026-11-24",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -1068,14 +1065,13 @@
       "district": "北屯區",
       "flavors": [
         "辣",
-        "酸",
-        "湯湯水水"
+        "酸"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "麵"
+        "其他"
       ],
       "temps": [
         "熱"
@@ -1127,7 +1123,6 @@
       "maps_updated": "2026-11-17",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "重鹹"
       ],
       "portion": [
@@ -1189,9 +1184,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -1250,7 +1243,6 @@
       "maps_updated": "2026-11-19",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -1312,8 +1304,7 @@
       "maps_updated": "2026-11-23",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "炸物"
+        "重鹹"
       ],
       "portion": [
         "中",
@@ -1371,14 +1362,11 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-02",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -1432,13 +1420,12 @@
       "maps_updated": "2026-11-27",
       "district": "北屯區",
       "flavors": [
-        "清淡"
+        "重鹹"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -1470,7 +1457,6 @@
       "place_id": "ChIJxdBQNhoXaTQR3rLqZJ-NjCs",
       "name": "紅唇麻辣香鍋",
       "categories": [
-        "火鍋",
         "中式"
       ],
       "javelin_category": "中式料理",
@@ -1494,28 +1480,23 @@
       "district": "北屯區",
       "flavors": [
         "重鹹",
-        "辣",
-        "湯湯水水"
+        "辣"
       ],
       "portion": [
         "中",
-        "大",
-        "超大"
+        "大"
       ],
       "meal_types": [
-        "飯",
-        "其他"
+        "飯"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人",
-        "適合多人"
+        "適合一人"
       ],
       "speed": [
-        "普通",
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -1558,7 +1539,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -1568,7 +1548,6 @@
         "超大"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -1625,7 +1604,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -1930,9 +1908,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-20",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -1988,9 +1964,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -2046,14 +2020,11 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -2086,7 +2057,6 @@
       "name": "戰威福宴雞排（軍功總店）",
       "categories": [
         "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -2110,15 +2080,12 @@
       "district": "北屯區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -2129,8 +2096,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -2173,7 +2139,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -2183,7 +2148,6 @@
         "超大"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -2240,7 +2204,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -2305,7 +2268,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -2366,9 +2328,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-24",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -2425,13 +2385,12 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡"
+        "重鹹"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -2464,7 +2423,6 @@
       "name": "昌平炸雞王 大連店",
       "categories": [
         "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -2488,15 +2446,12 @@
       "district": "北屯區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -2507,8 +2462,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -2549,9 +2503,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -2729,7 +2681,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -2791,9 +2742,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-24",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -2917,7 +2866,6 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -3038,7 +2986,6 @@
       "maps_updated": "2026-11-17",
       "district": "北屯區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -3079,7 +3026,6 @@
       "name": "台中外燴-銀行家外燴(自助餐.茶會)",
       "categories": [
         "便當",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -3102,8 +3048,7 @@
       "maps_updated": "2026-11-04",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
         "中",
@@ -3111,7 +3056,6 @@
       ],
       "meal_types": [
         "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -3122,8 +3066,7 @@
         "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -3166,8 +3109,7 @@
       "maps_updated": "2026-11-01",
       "district": "北屯區",
       "flavors": [
-        "重鹹",
-        "炸物"
+        "重鹹"
       ],
       "portion": [
         "中",
@@ -3204,8 +3146,6 @@
       "place_id": "ChIJURm4g-AXaTQRZnxcuX2UQMs",
       "name": "厭世地瓜球-台中新一點利店",
       "categories": [
-        "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -3229,27 +3169,22 @@
       "district": "北屯區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人",
-        "適合多人"
+        "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -3525,9 +3460,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-27",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -3642,9 +3575,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-20",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -3700,9 +3631,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "北屯區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -3738,7 +3667,6 @@
       "name": "昌平炸雞王 大豐店",
       "categories": [
         "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -3762,15 +3690,12 @@
       "district": "神岡區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -3781,8 +3706,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -3893,8 +3817,6 @@
         "中"
       ],
       "meal_types": [
-        "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -3948,7 +3870,6 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -4009,9 +3930,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "神岡區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -4067,9 +3986,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-10",
       "district": "神岡區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -4130,7 +4047,6 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -4192,9 +4108,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "神岡區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -4250,13 +4164,12 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "神岡區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
       "meal_types": [
+        "飯",
         "其他"
       ],
       "temps": [
@@ -4287,7 +4200,6 @@
       "name": "白小鹿精緻便當",
       "categories": [
         "便當",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -4310,8 +4222,7 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
         "中",
@@ -4319,7 +4230,6 @@
       ],
       "meal_types": [
         "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -4329,8 +4239,7 @@
         "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -4374,7 +4283,6 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -4414,8 +4322,6 @@
       "place_id": "ChIJa988QncXaTQRozcLn9ZpuSY",
       "name": "宏興臭豆腐",
       "categories": [
-        "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -4439,27 +4345,22 @@
       "district": "神岡區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人",
-        "適合多人"
+        "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -4682,7 +4583,6 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -4724,7 +4624,6 @@
       "name": "SIX STAR 六星炸雞(神岡社口店)",
       "categories": [
         "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -4748,15 +4647,12 @@
       "district": "神岡區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -4767,8 +4663,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -4871,9 +4766,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "神岡區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -4908,7 +4801,6 @@
       "place_id": "ChIJu78Ta74XaTQRZ3PNj-Yv8eY",
       "name": "湯包王",
       "categories": [
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -4935,11 +4827,9 @@
         "湯湯水水"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -4949,8 +4839,7 @@
         "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -4973,7 +4862,6 @@
       "name": "小雪台式越南小吃",
       "categories": [
         "泰越",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -4998,15 +4886,12 @@
       "flavors": [
         "重鹹",
         "辣",
-        "酸",
-        "湯湯水水"
+        "酸"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -5096,7 +4981,7 @@
       "place_id": "ChIJEWU3sMkRaTQRnqzwyCRfiUo",
       "name": "夯肉擔",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -5117,25 +5002,23 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-01",
       "district": "神岡區",
-      "flavors": [
-        "重鹹",
-        "湯湯水水"
-      ],
+      "flavors": [],
       "portion": [
-        "大",
-        "超大"
+        "中"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -5179,7 +5062,6 @@
       "maps_updated": "2026-11-01",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -5244,7 +5126,6 @@
       "maps_updated": "2026-11-04",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -5486,7 +5367,6 @@
       "maps_updated": "2026-11-04",
       "district": "神岡區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -5648,7 +5528,7 @@
       "place_id": "ChIJLf4H5i0RaTQRl1ZliZINurk",
       "name": "289 Buffet Barbecue Hot Pot",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -5669,25 +5549,23 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
       "maps_updated": "2026-11-10",
       "district": "神岡區",
-      "flavors": [
-        "重鹹",
-        "湯湯水水"
-      ],
+      "flavors": [],
       "portion": [
-        "大",
-        "超大"
+        "中"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -5708,8 +5586,7 @@
       "place_id": "ChIJe9qGTbAQaTQRg5sJJ_WWyqg",
       "name": "小林碳烤香雞排",
       "categories": [
-        "鹹酥雞",
-        "火鍋"
+        "鹹酥雞"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$",
@@ -5732,13 +5609,10 @@
       "district": "神岡區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大",
-        "超大"
+        "中"
       ],
       "meal_types": [
         "其他"
@@ -5751,8 +5625,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "需等待"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -5794,14 +5667,13 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡"
+        "重鹹"
       ],
       "portion": [
         "中",
         "大"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -5915,9 +5787,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -6045,7 +5915,6 @@
         "超大"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -6101,14 +5970,13 @@
       "district": "豐原區",
       "flavors": [
         "辣",
-        "酸",
-        "湯湯水水"
+        "酸"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "麵"
+        "其他"
       ],
       "temps": [
         "熱"
@@ -6166,8 +6034,6 @@
         "中"
       ],
       "meal_types": [
-        "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -6221,7 +6087,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -6230,7 +6095,6 @@
         "大"
       ],
       "meal_types": [
-        "飯",
         "麵",
         "其他"
       ],
@@ -6287,7 +6151,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -6296,7 +6159,6 @@
         "大"
       ],
       "meal_types": [
-        "飯",
         "麵",
         "其他"
       ],
@@ -6351,14 +6213,11 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
         "其他"
       ],
       "temps": [
@@ -6420,7 +6279,6 @@
         "大"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -6475,15 +6333,12 @@
       "flavors": [
         "清淡",
         "辣",
-        "酸",
-        "湯湯水水"
+        "酸"
       ],
       "portion": [
         "中"
       ],
       "meal_types": [
-        "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -6851,7 +6706,6 @@
         "超大"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -6904,9 +6758,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -7024,7 +6876,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -7033,7 +6884,6 @@
         "大"
       ],
       "meal_types": [
-        "飯",
         "麵",
         "其他"
       ],
@@ -7088,8 +6938,7 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "重鹹",
-        "炸物"
+        "重鹹"
       ],
       "portion": [
         "中",
@@ -7147,9 +6996,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -7184,10 +7031,7 @@
       "place_id": "ChIJAUqPy-wbaTQRu5ke9ogABx8",
       "name": "泰厚CHILL-泰式奶茶專賣 豐原太平洋夜市特色店",
       "categories": [
-        "飲料",
-        "甜點",
-        "豆花剉冰",
-        "泰越"
+        "飲料"
       ],
       "javelin_category": null,
       "price_level": null,
@@ -7209,18 +7053,12 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
-        "辣",
-        "甜",
-        "酸",
-        "湯湯水水"
+        "甜"
       ],
       "portion": [
-        "小",
-        "中"
+        "小"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -7231,8 +7069,7 @@
         "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -7274,7 +7111,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -7465,8 +7301,6 @@
         "中"
       ],
       "meal_types": [
-        "飯",
-        "麵",
         "其他"
       ],
       "temps": [
@@ -7518,9 +7352,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -7579,7 +7411,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -7588,7 +7419,6 @@
         "大"
       ],
       "meal_types": [
-        "飯",
         "麵",
         "其他"
       ],
@@ -7700,9 +7530,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -7758,7 +7586,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -7819,7 +7646,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -7880,7 +7706,6 @@
       "maps_updated": null,
       "district": "豐原區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -7942,9 +7767,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -8121,9 +7944,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -8241,9 +8062,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -8362,9 +8181,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "豐原區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -8768,8 +8585,8 @@
       "place_id": "ChIJ__0hGusXaTQRX2d6vRz58gs",
       "name": "熬鍋燒-台中大雅店",
       "categories": [
-        "麵食",
-        "小吃"
+        "小吃",
+        "麵食"
       ],
       "javelin_category": "小吃麵食",
       "price_level": "$$",
@@ -8853,7 +8670,6 @@
       "maps_updated": "2026-11-28",
       "district": "大雅區",
       "flavors": [
-        "清淡",
         "重鹹"
       ],
       "portion": [
@@ -8894,7 +8710,7 @@
       "place_id": "ChIJAbK0S80XaTQRhzAP-CZYnsw",
       "name": "嚐醬無煙燒烤",
       "categories": [
-        "火鍋"
+        "日式"
       ],
       "javelin_category": "火鍋燒烤",
       "price_level": "$$$",
@@ -8916,24 +8732,24 @@
       "maps_updated": "2026-11-01",
       "district": "大雅區",
       "flavors": [
-        "重鹹",
-        "湯湯水水"
+        "重鹹"
       ],
       "portion": [
-        "大",
-        "超大"
+        "中"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱"
+        "熱",
+        "冷"
       ],
       "party": [
+        "適合一人",
         "適合多人"
       ],
       "speed": [
-        "需等待"
+        "普通"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -8974,9 +8790,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -9071,8 +8885,6 @@
       "place_id": "ChIJRTAjVIYXaTQRpULEbHKYF-E",
       "name": "十甲橋頭手工臭豆腐（雅潭店）",
       "categories": [
-        "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -9096,27 +8908,22 @@
       "district": "大雅區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人",
-        "適合多人"
+        "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -9160,7 +8967,6 @@
       "maps_updated": "2026-11-01",
       "district": "大雅區",
       "flavors": [
-        "清淡",
         "甜"
       ],
       "portion": [
@@ -9201,8 +9007,6 @@
       "place_id": "ChIJP9REbwAXaTQRkkLPFNoe5to",
       "name": "傑出臭豆腐",
       "categories": [
-        "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -9226,27 +9030,22 @@
       "district": "大雅區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人",
-        "適合多人"
+        "適合一人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -9265,7 +9064,7 @@
       "place_id": "ChIJleSSk6UXaTQR-2LjvcQsZEA",
       "name": "重裝戰雞-大雅店",
       "categories": [
-        "麵食",
+        "鹹酥雞",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -9289,25 +9088,23 @@
       "district": "大雅區",
       "flavors": [
         "重鹹",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
         "熱"
       ],
       "party": [
-        "適合一人"
+        "適合一人",
+        "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -9469,9 +9266,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -9506,7 +9301,6 @@
       "place_id": null,
       "name": "海味！小丸子",
       "categories": [
-        "甜點",
         "小吃"
       ],
       "javelin_category": null,
@@ -9529,19 +9323,16 @@
       "maps_updated": null,
       "district": "大雅區",
       "flavors": [
-        "重鹹",
-        "甜"
+        "重鹹"
       ],
       "portion": [
-        "小",
         "中"
       ],
       "meal_types": [
         "其他"
       ],
       "temps": [
-        "熱",
-        "冷"
+        "熱"
       ],
       "party": [
         "適合一人"
@@ -9568,7 +9359,6 @@
       "name": "黃金右腿 脆皮炸雞（大雅學府店）",
       "categories": [
         "鹹酥雞",
-        "麵食",
         "小吃"
       ],
       "javelin_category": "小吃麵食",
@@ -9592,15 +9382,12 @@
       "district": "大雅區",
       "flavors": [
         "重鹹",
-        "炸物",
-        "湯湯水水"
+        "炸物"
       ],
       "portion": [
-        "中",
-        "大"
+        "中"
       ],
       "meal_types": [
-        "麵",
         "其他"
       ],
       "temps": [
@@ -9611,8 +9398,7 @@
         "適合多人"
       ],
       "speed": [
-        "快速",
-        "普通"
+        "快速"
       ],
       "tags_inferred": true,
       "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
@@ -9653,9 +9439,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -9715,7 +9499,6 @@
       "maps_updated": "2026-11-01",
       "district": "大雅區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -9781,7 +9564,6 @@
       "maps_updated": null,
       "district": "大雅區",
       "flavors": [
-        "清淡",
         "重鹹",
         "炸物"
       ],
@@ -9839,9 +9621,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -10015,9 +9795,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
@@ -10076,7 +9854,6 @@
       "maps_updated": null,
       "district": "大雅區",
       "flavors": [
-        "清淡",
         "重鹹",
         "湯湯水水"
       ],
@@ -10085,7 +9862,6 @@
         "大"
       ],
       "meal_types": [
-        "飯",
         "麵",
         "其他"
       ],
@@ -10315,9 +10091,7 @@
       "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Exa Places 資料庫公開頁（exa.ai/library/places）所載地點資料，蒐集於 2026-11-29。未自行推估這些欄位。",
       "maps_updated": null,
       "district": "大雅區",
-      "flavors": [
-        "清淡"
-      ],
+      "flavors": [],
       "portion": [
         "中"
       ],
