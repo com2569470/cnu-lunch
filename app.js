@@ -4,7 +4,13 @@
   const STORAGE_REGION = "eatwhere-region";
   const STORAGE_PREFS = "eatwhere-prefs:";
   const EARTH_KM = 6371;
-  const MEAL_LABELS = { breakfast: "早餐", lunch: "午餐", dinner: "晚餐", night: "宵夜" };
+  const MEAL_LABELS = { breakfast: "早餐", brunch: "早午餐", lunch: "午餐", dinner: "晚餐", night: "宵夜" };
+  const TAIPEI_CLOCK = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Taipei", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+  const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const HOURS_DAYS = "日一二三四五六";
+  let locationRequest = 0;
   const WEATHER_MAP = {
     0: ["☀️", "晴朗"],
     1: ["🌤️", "大致晴朗"],
@@ -48,6 +54,24 @@
   const $ = (id) => document.getElementById(id);
   const qs = (sel, root = document) => root.querySelector(sel);
   const qsa = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+  function mealLabel(meal) {
+    return state.catalog?.mealLabels?.[meal] || MEAL_LABELS[meal] || meal;
+  }
+
+  function taipeiTime(date) {
+    const parts = Object.fromEntries(TAIPEI_CLOCK.formatToParts(date).map(({ type, value }) => [type, value]));
+    return { day: WEEKDAYS.indexOf(parts.weekday), minutes: Number(parts.hour) * 60 + Number(parts.minute) };
+  }
+
+  function defaultMealForNow(date = new Date()) {
+    const { minutes } = taipeiTime(date);
+    if (minutes < 5 * 60 || minutes >= 21 * 60) return "night";
+    if (minutes < 10 * 60) return "breakfast";
+    if (minutes < 11 * 60) return "brunch";
+    if (minutes < 16 * 60 + 30) return "lunch";
+    return "dinner";
+  }
 
   function defaultAnswers() {
     return {
@@ -174,13 +198,18 @@
   }
 
   function locate() {
+    if (state.region?.origin.mode !== "geolocation") return;
+    const request = ++locationRequest;
     if (!navigator.geolocation) {
+      renderOrigin();
       toast("這個瀏覽器沒有定位功能，請改用手動選區。");
       return;
     }
     $("origin-status").textContent = "正在取得目前位置…";
     navigator.geolocation.getCurrentPosition(
       (pos) => {
+        if (request !== locationRequest) return;
+        $("district").value = "";
         setOrigin({
           lat: pos.coords.latitude,
           lon: pos.coords.longitude,
@@ -190,10 +219,9 @@
         toast("已改用你現在的位置重新計算距離。");
       },
       () => {
+        if (request !== locationRequest) return;
         renderOrigin();
         toast("定位沒成功。你可以手動選區，或繼續用預設中心。");
-        if ((state.region.districts || []).length) $("district-wrap").hidden = false;
-        $("origin-controls").hidden = false;
       },
       { enableHighAccuracy: true, timeout: 8000, maximumAge: 30000 }
     );
@@ -203,6 +231,7 @@
     const id = $("district").value;
     const district = (state.region.districts || []).find((d) => d.id === id);
     if (!district) return;
+    locationRequest += 1;
     setOrigin({
       lat: district.lat,
       lon: district.lon,
@@ -309,12 +338,13 @@
     $("meals").innerHTML = meals
       .map(
         (m) =>
-          `<label class="chip${m === state.meal ? " selected" : ""}"><input type="radio" name="meal" value="${m}"${m === state.meal ? " checked" : ""}> ${MEAL_LABELS[m] || m}</label>`
+          `<label class="chip${m === state.meal ? " selected" : ""}"><input type="radio" name="meal" value="${m}"${m === state.meal ? " checked" : ""}> ${escapeHtml(mealLabel(m))}</label>`
       )
       .join("");
     qsa("#meals input").forEach((input) => {
       input.addEventListener("change", () => {
         state.meal = input.value;
+        state.answers.meal = state.meal;
         qsa("#meals .chip").forEach((c) => c.classList.toggle("selected", qs("input", c).checked));
         updateOpenLabel();
         renderList();
@@ -324,8 +354,9 @@
   }
 
   function updateOpenLabel() {
-    const label = MEAL_LABELS[state.meal] || "這個時段";
-    $("open-label").textContent = `僅看${label}通常有開`;
+    $("open-label").textContent = state.region.id === "cnu"
+      ? "僅看中午通常有開"
+      : "僅看現在有開（有營業時間的店）";
   }
 
   function renderChrome() {
@@ -336,6 +367,9 @@
     $("subtitle").textContent = region.subtitle;
     $("weather-label").textContent = region.weather?.label || `${region.name}現在的天氣`;
     renderRegionBar();
+    $("district").innerHTML = '<option value="">手動選區</option>' + (region.districts || [])
+      .map(({ id, name }) => `<option value="${escapeHtml(id)}">${escapeHtml(name)}</option>`)
+      .join("");
     renderOrigin();
     renderDistanceOptions();
     renderCategoryChips();
@@ -369,28 +403,38 @@
     $("list").hidden = true;
     try {
       const data = await loadJson(region.dataFile);
+      locationRequest += 1;
       state.region = region;
       state.shops = attachShopMetrics(data.restaurants || []);
-      state.meal = (region.meals && region.meals[0]) || "lunch";
+      const meals = region.meals || ["lunch"];
+      const currentMeal = meals.length > 1 ? defaultMealForNow() : meals[0];
+      state.meal = meals.includes(currentMeal) ? currentMeal : meals[0] || "lunch";
       state.answers = loadPrefs(region.id);
       state.answers.meal = state.meal;
       state.lastShown = [];
       state.step = 0;
       localStorage.setItem(STORAGE_REGION, region.id);
-      const startOrigin = {
-        lat: region.origin.lat ?? region.weather?.lat ?? region.center?.lat,
-        lon: region.origin.lon ?? region.weather?.lon ?? region.center?.lon,
-        label: region.origin.mode === "fixed"
-          ? (region.origin.label || region.locationLabel)
-          : (region.origin.label || "預設中心（尚未定位）"),
-        source: region.origin.mode === "fixed" ? "fixed" : "fallback"
-      };
+      const fallbackDistrict = (region.districts || [])[0];
+      const startOrigin = region.origin.mode === "fixed"
+        ? {
+            lat: region.origin.lat,
+            lon: region.origin.lon,
+            label: region.origin.label || region.locationLabel,
+            source: "fixed"
+          }
+        : {
+            lat: fallbackDistrict?.lat ?? region.origin.lat ?? region.weather?.lat ?? region.center?.lat,
+            lon: fallbackDistrict?.lon ?? region.origin.lon ?? region.weather?.lon ?? region.center?.lon,
+            label: fallbackDistrict ? `${fallbackDistrict.name}（尚未定位）` : "預設中心（尚未定位）",
+            source: "fallback"
+          };
       setOrigin(startOrigin);
       renderChrome();
       loadWeather(region);
       $("loading").hidden = true;
       showMode(state.mode);
       resetQuizView();
+      if (region.origin.mode === "geolocation") locate();
     } catch (err) {
       $("loading").textContent = "店家資料讀取失敗，請稍後再重新整理。";
       console.error(err);
@@ -636,8 +680,40 @@
   function serveMeal(shop, meal) {
     if (!meal) return true;
     if (Array.isArray(shop.meals) && shop.meals.includes(meal)) return true;
-    if (meal === "lunch") return shop.open_at_lunch === true || shop.open_at_lunch === "weekend_only" || shop.open_at_lunch == null;
-    return !shop.meals || shop.meals.length === 0;
+    if (state.region.id === "cnu" && meal === "lunch") {
+      return shop.open_at_lunch === true || shop.open_at_lunch === "weekend_only" || shop.open_at_lunch == null;
+    }
+    return false;
+  }
+
+  function isOpenAt(shop, date = new Date()) {
+    if (typeof shop.hours !== "string") return null;
+    const schedule = Array(7).fill(null);
+    for (const clause of shop.hours.trim().split(/[；;]/)) {
+      const rule = /^(每日|週([日一二三四五六])(?:至週([日一二三四五六]))?)\s*(.+)$/.exec(clause.trim());
+      if (!rule) return null;
+      const [, days, first, last, hours] = rule;
+      const windows = [];
+      if (hours !== "公休") {
+        for (const range of hours.split("、")) {
+          const times = /^(\d{1,2}):([0-5]\d)\s*[-–—]\s*(\d{1,2}):([0-5]\d)$/.exec(range.trim());
+          if (!times) return null;
+          const [, startHour, startMinute, endHour, endMinute] = times.map(Number);
+          if (startHour > 23 || endHour > 24 || (endHour === 24 && endMinute !== 0)) return null;
+          windows.push([startHour * 60 + startMinute, endHour * 60 + endMinute]);
+        }
+      }
+      const start = days === "每日" ? 0 : HOURS_DAYS.indexOf(first);
+      const end = days === "每日" ? 6 : HOURS_DAYS.indexOf(last || first);
+      const count = (end - start + 7) % 7 + 1;
+      for (let offset = 0; offset < count; offset++) schedule[(start + offset) % 7] = windows;
+    }
+    const { day, minutes } = taipeiTime(date);
+    const today = schedule[day];
+    const yesterday = schedule[(day + 6) % 7];
+    if (today?.some(([start, end]) => minutes >= start && (end < start || minutes < end))) return true;
+    if (yesterday?.some(([start, end]) => end < start && minutes < end)) return true;
+    return today === null ? null : false;
   }
 
   function lunchOpenToday(shop) {
@@ -809,7 +885,7 @@
     else if (shop.rating && shop.rating < 3.5) score -= 4;
 
     const meal = answers.meal || state.meal;
-    if (meal === "lunch") {
+    if (state.region.id === "cnu" && meal === "lunch") {
       const open = lunchOpenToday(shop);
       if (open === true) score += 6;
       if (open === false) score -= relaxed ? 8 : 30;
@@ -827,12 +903,13 @@
   function candidateShops(relaxed) {
     const answers = state.answers;
     const meal = answers.meal || state.meal;
+    const isCnu = state.region.id === "cnu";
     return state.shops.filter((shop) => {
       if (!shop.inRange && !relaxed) return false;
       if (relaxed && shop.distanceKm > state.region.travel.radiusKm * 1.15) return false;
-      if (!serveMeal(shop, meal) && !relaxed) return false;
+      if ((!relaxed || !isCnu) && !serveMeal(shop, meal)) return false;
       if (!relaxed && (answers.dislikes || []).some((c) => shop.categories.includes(c))) return false;
-      if (!relaxed && meal === "lunch" && lunchOpenToday(shop) === false) return false;
+      if (isCnu && !relaxed && meal === "lunch" && lunchOpenToday(shop) === false) return false;
       return true;
     });
   }
@@ -921,7 +998,7 @@
 
   function showRecommendations(reroll) {
     const picked = recommend(reroll);
-    const mealName = MEAL_LABELS[state.answers.meal || state.meal] || "這一餐";
+    const mealName = mealLabel(state.answers.meal || state.meal) || "這一餐";
     $("quiz-form").hidden = true;
     $("recommendations").hidden = false;
     $("result-title").textContent = picked.length ? `今天就吃這${picked.length === 3 ? "三" : picked.length}家` : "這邊暫時找不到合適的店";
@@ -946,16 +1023,16 @@
     const maxKm = Number($("distance").value) || state.region.travel.radiusKm;
     const onlyOpen = $("open-now").checked;
     const meal = state.meal;
+    const isCnu = state.region.id === "cnu";
+    const now = new Date();
     return state.shops.filter((shop) => {
       if (!shop.inRange && shop.distanceKm > maxKm) return false;
       if (shop.distanceKm > maxKm) return false;
       if (q && !shop.name.toLowerCase().includes(q) && !(shop.address || "").toLowerCase().includes(q)) return false;
       if (cats.length && !cats.some((c) => shop.categories.includes(c))) return false;
       if (minRating && !(shop.rating >= minRating)) return false;
-      if (onlyOpen) {
-        if (meal === "lunch" && lunchOpenToday(shop) !== true) return false;
-        if (meal !== "lunch" && !serveMeal(shop, meal)) return false;
-      }
+      if (!isCnu && !serveMeal(shop, meal)) return false;
+      if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
       return true;
     });
   }
@@ -1052,6 +1129,10 @@
     state,
     haversineKm,
     travelMinutes,
+    isOpenAt,
+    defaultMealForNow,
+    serveMeal,
+    candidateShops,
     scoreShop,
     recommend,
     listFilters

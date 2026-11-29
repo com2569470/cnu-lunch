@@ -131,3 +131,6 @@ footer { padding: 24px 0; color: var(--muted); text-align: center; font-size: .8
 
 h2:focus, h2:focus-visible { outline: none; }
 .modes button { width: 100%; text-align: center; }
+
+#meal-filter { margin: 12px 0 0; padding: 0; border: 0; }
+#meal-filter legend { font-weight: 800; color: var(--green); margin-bottom: 6px; padding: 0; }

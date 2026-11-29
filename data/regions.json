@@ -2,6 +2,7 @@
   "defaultRegion": "cnu",
   "mealLabels": {
     "breakfast": "早餐",
+    "brunch": "早午餐",
     "lunch": "午餐",
     "dinner": "晚餐",
     "night": "宵夜"
@@ -47,16 +48,15 @@
     {
       "id": "taichung",
       "name": "台中",
-      "enabled": false,
-      "comingSoon": true,
-      "comingSoonNote": "即將推出：用定位抓你現在的位置，篩選開車約 15 分鐘內（約 8 公里）的店；不想開定位也可以手動選區。",
+      "enabled": true,
       "dataFile": "data/taichung.json",
       "title": "台中吃什麼",
       "titleLead": "台中",
-      "subtitle": "依目前位置，開車約 15 分鐘內",
-      "locationLabel": "台中",
+      "subtitle": "依目前位置，開車約 15 分鐘內（約 8 公里）",
+      "locationLabel": "台中・北屯／神岡／豐原／大雅",
       "meals": [
         "breakfast",
+        "brunch",
         "lunch",
         "dinner",
         "night"
@@ -78,7 +78,40 @@
         "lon": 120.6736,
         "label": "台中現在的天氣"
       },
-      "districts": []
+      "districts": [
+        {
+          "id": "beitun",
+          "name": "北屯區",
+          "lat": 24.176787,
+          "lon": 120.698455,
+          "n": 60,
+          "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+        },
+        {
+          "id": "shengang",
+          "name": "神岡區",
+          "lat": 24.253381,
+          "lon": 120.683166,
+          "n": 33,
+          "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+        },
+        {
+          "id": "fengyuan",
+          "name": "豐原區",
+          "lat": 24.251817,
+          "lon": 120.720384,
+          "n": 45,
+          "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+        },
+        {
+          "id": "daya",
+          "name": "大雅區",
+          "lat": 24.224773,
+          "lon": 120.650113,
+          "n": 33,
+          "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+        }
+      ]
     }
   ]
 }

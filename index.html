@@ -34,6 +34,11 @@
           <select id="district"></select>
         </label>
       </div>
+
+      <fieldset id="meal-filter" hidden>
+        <legend>想吃哪一餐</legend>
+        <div id="meals" class="chips"></div>
+      </fieldset>
       <div class="weather" id="weather-card" role="status">
         <span class="weather-icon" id="weather-icon" aria-hidden="true">⛅</span>
         <div>
@@ -82,11 +87,7 @@
       <form class="panel filters" id="filters">
         <h2 id="list-title">附近店家</h2>
         <label class="search"><span>搜尋店名</span><input id="search" type="search" placeholder="輸入店名" autocomplete="off"></label>
-        <fieldset id="meal-filter" hidden>
-          <legend>餐別</legend>
-          <div id="meals" class="chips"></div>
-        </fieldset>
-        <fieldset>
+<fieldset>
           <legend>種類 <small>可多選</small></legend>
           <div id="categories" class="chips"></div>
         </fieldset>
