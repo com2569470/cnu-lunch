@@ -455,7 +455,7 @@
     localStorage.setItem(STORAGE_PREFS + state.region.id, JSON.stringify(state.answers));
   }
 
-  const STEPS = [
+  const STEPS_CNU = [
     {
       id: "persona",
       title: "先用兩個小問題認識今天的你",
@@ -489,7 +489,7 @@
     }
   ];
 
-  const QUESTIONS = {
+  const QUESTIONS_CNU = {
     persona: {
       title: "今天的你比較像？",
       type: "single",
@@ -583,24 +583,161 @@
     dislikes: { title: "有不想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "dislikes" }
   };
 
+  const STEPS_TAICHUNG = [
+    {
+      id: "persona",
+      title: "先用兩個小問題，看看今天想吃什麼",
+      description: "沒有標準答案，選最接近現在感覺的就好。",
+      fields: ["persona", "approach"]
+    },
+    {
+      id: "mood",
+      title: "現在的心情和肚子",
+      description: "這會決定要不要選份量較大、或是清爽一點的店。",
+      fields: ["mood", "hunger"]
+    },
+    {
+      id: "taste",
+      title: "想吃什麼味道？",
+      description: "口味可以多選。不確定就先不選，我們再依心情和天氣幫你挑。",
+      fields: ["flavors", "staple", "temp"]
+    },
+    {
+      id: "context",
+      title: "時間和人數",
+      description: "趕時間會優先推薦較近、比較快到的店。",
+      fields: ["time", "party"]
+    },
+    {
+      id: "prefs",
+      title: "有特別想吃或不想吃的嗎？",
+      description: "都可以跳過。不想吃的種類會盡量避開。",
+      fields: ["likes", "dislikes"],
+      optional: true
+    }
+  ];
+
+  const QUESTIONS_TAICHUNG = {
+    persona: {
+      title: "現在的你比較像？",
+      type: "single",
+      options: [
+        { id: "hamster", label: "行程很滿的倉鼠", hint: "時間很緊，想快一點解決" },
+        { id: "cat", label: "想放空的貓", hint: "想吃清爽、不要太負擔" },
+        { id: "macaron", label: "想犒賞自己的馬卡龍", hint: "想吃甜的、犒賞一下" },
+        { id: "chili", label: "口味要重一點的辣椒", hint: "想吃辣的或重口味" }
+      ]
+    },
+    approach: {
+      title: "出門前，你會先？",
+      type: "single",
+      options: [
+        { id: "weather", label: "先看看天氣", hint: "熱、冷、下雨都會影響選擇" },
+        { id: "belly", label: "跟著肚子走", hint: "餓了就聽身體的" },
+        { id: "rating", label: "先滑評價", hint: "想找口碑比較穩的" },
+        { id: "near", label: "找附近的就好", hint: "不想開太遠" }
+      ]
+    },
+    mood: {
+      title: "現在的心情比較接近？",
+      type: "single",
+      options: [
+        { id: "happy", label: "開心想犒賞" },
+        { id: "tired", label: "下了班好累，只想被好好對待" },
+        { id: "stressed", label: "有點煩，想吃暢快一點的" },
+        { id: "chill", label: "假日心情，想慢慢吃" },
+        { id: "sad", label: "有點悶，想被甜的或熱的安慰" }
+      ]
+    },
+    hunger: {
+      title: "有多餓？",
+      type: "single",
+      options: [
+        { id: "light", label: "小餓", hint: "墊墊胃就好，點心或飲料也行" },
+        { id: "normal", label: "普通", hint: "正常一餐" },
+        { id: "hungry", label: "很餓", hint: "要能吃飽" },
+        { id: "starving", label: "餓很久了", hint: "請給我份量大的" }
+      ]
+    },
+    flavors: {
+      title: "想吃的口味（可多選）",
+      type: "multi",
+      options: [
+        { id: "清淡", label: "清淡" },
+        { id: "重鹹", label: "重鹹" },
+        { id: "辣", label: "辣" },
+        { id: "甜", label: "甜" },
+        { id: "酸", label: "酸" },
+        { id: "炸物", label: "炸物" },
+        { id: "湯湯水水", label: "湯湯水水" }
+      ]
+    },
+    staple: {
+      title: "比較想吃飯還是麵？",
+      type: "single",
+      options: [
+        { id: "飯", label: "吃飯" },
+        { id: "麵", label: "吃麵" },
+        { id: "any", label: "都可以／其他也行" }
+      ]
+    },
+    temp: {
+      title: "想吃熱的還是冰的？",
+      type: "single",
+      options: [
+        { id: "熱", label: "想吃熱的" },
+        { id: "冷", label: "想吃冰的或喝冷的" },
+        { id: "any", label: "都可以" }
+      ]
+    },
+    time: {
+      title: "這餐的時間夠不夠？",
+      type: "single",
+      options: [
+        { id: "rush", label: "趕時間", hint: "優先近的、比較快的" },
+        { id: "ok", label: "還可以", hint: "普通節奏" },
+        { id: "plenty", label: "很充裕", hint: "可以慢慢挑、慢慢吃" }
+      ]
+    },
+    party: {
+      title: "跟誰一起吃？",
+      type: "single",
+      options: [
+        { id: "alone", label: "一個人" },
+        { id: "friends", label: "跟家人或朋友" }
+      ]
+    },
+    likes: { title: "有特別想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "likes" },
+    dislikes: { title: "有不想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "dislikes" }
+  };
+
+  function quizSteps() {
+    return state.region?.id === "taichung" ? STEPS_TAICHUNG : STEPS_CNU;
+  }
+
+  function quizQuestions() {
+    return state.region?.id === "taichung" ? QUESTIONS_TAICHUNG : QUESTIONS_CNU;
+  }
+
   function renderQuizStep() {
-    const step = STEPS[state.step];
+
+    const step = quizSteps()[state.step];
     $("quiz-form").hidden = false;
     $("recommendations").hidden = true;
-    $("step-count").textContent = `第 ${state.step + 1} / ${STEPS.length} 題`;
+    $("step-count").textContent = `第 ${state.step + 1} / ${quizSteps().length} 題`;
     $("step-title").textContent = step.title;
     $("step-description").textContent = step.description;
-    $("progress").max = STEPS.length;
+    $("progress").max = quizSteps().length;
     $("progress").value = state.step + 1;
     $("back").hidden = state.step === 0;
-    $("next").textContent = state.step === STEPS.length - 1 ? "幫我決定 →" : "下一步 →";
+    $("next").textContent = state.step === quizSteps().length - 1 ? "幫我決定 →" : "下一步 →";
     $("quiz-questions").innerHTML = step.fields.map((field) => renderQuestion(field)).join("");
     bindQuestionInputs();
     $("step-title").focus();
   }
 
   function renderQuestion(field) {
-    const q = QUESTIONS[field];
+    const q = quizQuestions()[field];
     if (q.type === "categories") {
       const selected = new Set(state.answers[q.key] || []);
       const chips = categoryList()
@@ -651,10 +788,10 @@
   }
 
   function validateStep() {
-    const step = STEPS[state.step];
+    const step = quizSteps()[state.step];
     if (step.optional) return true;
     const missing = step.fields.filter((field) => {
-      const q = QUESTIONS[field];
+      const q = quizQuestions()[field];
       if (q.type === "multi" || q.type === "categories") return false;
       return !state.answers[field];
     });
@@ -961,6 +1098,13 @@
     return `${kmText} · ${state.region.travel.label}約 ${shop.travelMinutes} 分鐘`;
   }
 
+  function mapsHref(shop) {
+    const q = [shop.name, shop.address].filter(Boolean).join(" ");
+    let url = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+    if (shop.place_id) url += "&query_place_id=" + encodeURIComponent(shop.place_id);
+    return url;
+  }
+
   function shopCard(entry, rank) {
     const shop = entry.shop || entry;
     const reasons = entry.reasons || [];
@@ -979,8 +1123,8 @@
       ? `<ul class="reasons">${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`
       : "";
     const rankBadge = rank ? `<span class="rank">推薦 ${rank}</span>` : "";
-    const maps = shop.maps_url
-      ? `<a class="map" href="${escapeHtml(shop.maps_url)}" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟</a>`
+    const maps = shop.name
+      ? `<a class="map" href="${escapeHtml(mapsHref(shop))}" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟</a>`
       : "";
     return `<article class="card">
       ${rankBadge}
@@ -1081,7 +1225,7 @@
     $("quiz-form").addEventListener("submit", (e) => {
       e.preventDefault();
       if (!validateStep()) return;
-      if (state.step < STEPS.length - 1) {
+      if (state.step < quizSteps().length - 1) {
         state.step += 1;
         renderQuizStep();
         return;
@@ -1099,7 +1243,7 @@
     $("edit").addEventListener("click", () => {
       $("recommendations").hidden = true;
       $("quiz-form").hidden = false;
-      state.step = STEPS.length - 1;
+      state.step = quizSteps().length - 1;
       renderQuizStep();
     });
     $("reroll").addEventListener("click", () => showRecommendations(true));
@@ -1131,6 +1275,7 @@
     travelMinutes,
     isOpenAt,
     defaultMealForNow,
+    mapsHref,
     serveMeal,
     candidateShops,
     scoreShop,
