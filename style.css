@@ -107,9 +107,10 @@ footer { padding: 24px 0; color: var(--muted); text-align: center; font-size: .8
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+.site-links, .region-bar { padding-right: 120px; }
 .site-links { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; position: relative; z-index: 2; }
 .site-link { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--green); background: var(--green); color: #fff; font-weight: 800; line-height: 1.2; text-decoration: none; text-align: center; }
-.site-link:hover { background: #174838; }
+.site-link:hover { background: #7c2d12; border-color: #7c2d12; }
 .region-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; position: relative; z-index: 2; }
 .region-bar button { background: #fffaf0; border: 1px solid #ecd9b0; color: var(--green); min-height: 40px; border-radius: 999px; padding: 6px 14px; line-height: 1.2; }
 .region-bar button[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--green); }
@@ -144,4 +145,21 @@ h2:focus, h2:focus-visible { outline: none; }
 .toast .yb-toast { width: 44px; height: 44px; margin: 0; flex: none; }
 @media (min-width: 720px) {
   .hero-copy { padding-right: 200px; }
+  .site-links, .region-bar { padding-right: 200px; }
+}
+
+.quick-actions { display: flex; justify-content: center; margin: -6px 0 14px; }
+.random-btn { width: 100%; max-width: 420px; background: #fff7e6; border: 1px solid #d97706; color: #9a3412; border-radius: 999px; }
+.random-btn:hover { background: #fde68a; }
+#skip { margin-right: auto; }
+.threads-panel { margin: 8px 0 16px; }
+.threads-cards { display: grid; gap: 10px; }
+.thread-card { display: grid; gap: 4px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: #fffdf8; text-decoration: none; color: inherit; }
+.thread-card:hover { border-color: #d97706; background: #fff8e8; }
+.thread-card strong { font-size: 1.02rem; }
+.thread-card .thread-area { font-size: .8rem; font-weight: 700; color: var(--green); }
+.thread-card .thread-quote { margin: 0; color: var(--muted); font-size: .9rem; }
+.thread-card .thread-link { font-size: .82rem; font-weight: 800; color: var(--green); }
+@media (min-width: 680px) {
+  .threads-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

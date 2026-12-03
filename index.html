@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff6d8">
-  <meta name="description" content="嘉藥午餐吃什麼：依心情、口味、天氣和距離，推薦騎車約 10 分鐘內的店家。之後也會加入台中版。">
+  <meta name="description" content="嘉藥午餐吃什麼、台中吃什麼：依心情、口味、天氣和距離，推薦嘉藥騎車約 10 分鐘內，或台中北屯、神岡、豐原、大雅開車約 15 分鐘內的店家。">
   <title>嘉藥午餐吃什麼</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -50,6 +50,9 @@
       <button type="button" aria-pressed="true" data-mode="quiz" aria-controls="quiz">✦　幫我決定</button>
       <button type="button" aria-pressed="false" data-mode="list" aria-controls="list">⌕　自己找</button>
     </nav>
+    <div class="quick-actions">
+      <button type="button" class="random-btn" id="random-pick">🎲　隨機推薦一家</button>
+    </div>
 
     <p id="loading" class="yb-status" role="status"><img class="yb-mascot yb-inline" src="img/yuanbao/yuanbao.webp" alt="" width="72" height="72">正在讀取店家…</p>
     <section id="quiz" aria-label="推薦測驗" hidden>
@@ -65,6 +68,7 @@
         </div>
         <div id="quiz-questions"></div>
         <div class="actions">
+          <button type="button" class="secondary" id="skip" hidden>這題跳過</button>
           <button type="button" class="secondary" id="back" hidden>上一步</button>
           <button type="submit" class="primary" id="next">下一步 →</button>
         </div>
@@ -104,6 +108,13 @@
       </form>
       <div class="list-meta"><span id="count" role="status"></span><button type="button" class="text-button" id="reset">清除篩選</button></div>
       <div id="list-cards" class="cards"></div>
+    </section>
+    <section id="threads-recs" hidden>
+      <div class="panel threads-panel">
+        <h2>Threads 推薦</h2>
+        <p class="muted" id="threads-lead">網友在 Threads 提到的店，可點連結看原始貼文。</p>
+        <div id="threads-cards" class="threads-cards"></div>
+      </div>
     </section>
     <footer>距離與交通時間為直線估算，出發前請確認營業時間與路況。<br>口味、份量等標籤依店家類型推估，不是店家官方標示。</footer>
   </main>

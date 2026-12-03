@@ -11,6 +11,7 @@
   const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
   const HOURS_DAYS = "日一二三四五六";
   let locationRequest = 0;
+  let weatherRequest = 0;
   const WEATHER_MAP = {
     0: ["☀️", "晴朗"],
     1: ["🌤️", "大致晴朗"],
@@ -48,7 +49,9 @@
     step: 0,
     answers: defaultAnswers(),
     lastShown: [],
-    relaxed: false
+    relaxed: false,
+    randomMode: false,
+    threads: { cnu: [], taichung: [] }
   };
 
   const $ = (id) => document.getElementById(id);
@@ -158,6 +161,14 @@
     const wanted = fromQuery || (catalog.regions.some((r) => r.id === fromHash) ? fromHash : "") || saved || catalog.defaultRegion;
     const found = catalog.regions.find((r) => r.id === wanted && r.enabled !== false && !r.comingSoon);
     return found ? found.id : catalog.defaultRegion;
+  }
+
+  function syncRegionUrl(id) {
+    const url = new URL(location.href);
+    url.searchParams.set("region", id);
+    const hash = url.hash.replace(/^#/, "");
+    if (hash && state.catalog?.regions.some((r) => r.id === hash)) url.hash = "";
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
   }
 
   function applyDistances() {
@@ -303,6 +314,7 @@
   }
 
   async function loadWeather(region) {
+    const request = ++weatherRequest;
     const card = $("weather-card");
     const label = region.weather?.label || `${region.name}現在的天氣`;
     $("weather-label").textContent = label;
@@ -319,11 +331,13 @@
       if (!res.ok) throw new Error("weather http");
       const data = await res.json();
       const parsed = weatherText(data.current.weather_code, data.current);
+      if (request !== weatherRequest) return;
       state.weather = { ok: true, ...parsed };
       $("weather-icon").textContent = parsed.icon;
       $("weather").textContent = parsed.text;
     } catch {
       clearTimeout(timer);
+      if (request !== weatherRequest) return;
       state.weather = { ok: false, rain: false, hot: false, cold: false, text: "" };
       card.classList.add("is-fail");
       $("weather-icon").textContent = "⛅";
@@ -401,6 +415,10 @@
         updateOpenLabel();
         refreshYuanbao();
         renderList();
+        if (!$("recommendations").hidden) {
+          if (state.randomMode) showRandom(false);
+          else showRecommendations(false);
+        }
       });
     });
     updateOpenLabel();
@@ -468,6 +486,7 @@
       state.lastShown = [];
       state.step = 0;
       localStorage.setItem(STORAGE_REGION, region.id);
+      syncRegionUrl(region.id);
       const fallbackDistrict = (region.districts || [])[0];
       const startOrigin = region.origin.mode === "fixed"
         ? {
@@ -484,6 +503,7 @@
           };
       setOrigin(startOrigin);
       renderChrome();
+      renderThreads();
       loadWeather(region);
       $("loading").hidden = true;
       showMode(state.mode);
@@ -640,118 +660,68 @@
 
   const STEPS_TAICHUNG = [
     {
-      id: "persona",
-      title: "先用兩個小問題，看看今天想吃什麼",
-      description: "沒有標準答案，選最接近現在感覺的就好。",
-      fields: ["persona", "approach"]
+      id: "vibe",
+      title: "今天想吃什麼感覺？",
+      description: "選最接近現在的就好。不確定或沒差，可以直接跳過。",
+      fields: ["persona"],
+      optional: true
     },
     {
-      id: "mood",
-      title: "現在的心情和肚子",
-      description: "這會決定要不要選份量較大、或是清爽一點的店。",
-      fields: ["mood", "hunger"]
-    },
-    {
-      id: "taste",
-      title: "想吃什麼味道？",
-      description: "口味可以多選。不確定就先不選，我們再依心情和天氣幫你挑。",
-      fields: ["flavors", "staple", "temp"]
+      id: "craving",
+      title: "有想吃的口味或種類嗎？",
+      description: "都可以多選。沒概念就跳過，我們再依距離和評價幫你挑。",
+      fields: ["flavors", "staple", "likes"],
+      optional: true
     },
     {
       id: "context",
-      title: "時間和人數",
-      description: "趕時間會優先推薦較近、比較快到的店。",
-      fields: ["time", "party"]
-    },
-    {
-      id: "prefs",
-      title: "有特別想吃或不想吃的嗎？",
-      description: "都可以跳過。不想吃的種類會盡量避開。",
-      fields: ["likes", "dislikes"],
+      title: "還有什麼要注意的？",
+      description: "趕時間會優先推薦比較近的店。沒有的話跳過即可。",
+      fields: ["time", "party"],
       optional: true
     }
   ];
 
   const QUESTIONS_TAICHUNG = {
     persona: {
-      title: "現在的你比較像？",
+      title: "比較想怎麼吃？",
       type: "single",
       options: [
-        { id: "hamster", label: "行程很滿的倉鼠", hint: "時間很緊，想快一點解決" },
-        { id: "cat", label: "想放空的貓", hint: "想吃清爽、不要太負擔" },
-        { id: "macaron", label: "想犒賞自己的馬卡龍", hint: "想吃甜的、犒賞一下" },
-        { id: "chili", label: "口味要重一點的辣椒", hint: "想吃辣的或重口味" }
-      ]
-    },
-    approach: {
-      title: "出門前，你會先？",
-      type: "single",
-      options: [
-        { id: "weather", label: "先看看天氣", hint: "熱、冷、下雨都會影響選擇" },
-        { id: "belly", label: "跟著肚子走", hint: "餓了就聽身體的" },
-        { id: "rating", label: "先滑評價", hint: "想找口碑比較穩的" },
-        { id: "near", label: "找附近的就好", hint: "不想開太遠" }
-      ]
-    },
-    mood: {
-      title: "現在的心情比較接近？",
-      type: "single",
-      options: [
-        { id: "happy", label: "開心想犒賞" },
-        { id: "tired", label: "下了班好累，只想被好好對待" },
-        { id: "stressed", label: "有點煩，想吃暢快一點的" },
-        { id: "chill", label: "假日心情，想慢慢吃" },
-        { id: "sad", label: "有點悶，想被甜的或熱的安慰" }
-      ]
-    },
-    hunger: {
-      title: "有多餓？",
-      type: "single",
-      options: [
-        { id: "light", label: "小餓", hint: "墊墊胃就好，點心或飲料也行" },
-        { id: "normal", label: "普通", hint: "正常一餐" },
-        { id: "hungry", label: "很餓", hint: "要能吃飽" },
-        { id: "starving", label: "餓很久了", hint: "請給我份量大的" }
+        { id: "hamster", label: "先求快，吃飽就好", hint: "不想花太多時間決定" },
+        { id: "cat", label: "想吃清淡、不要太油", hint: "清爽一點、負擔小一點" },
+        { id: "macaron", label: "想吃甜的，犒賞一下", hint: "甜點、飲料或比較療癒的" },
+        { id: "chili", label: "來點辣的或重口味", hint: "想吃暢快一點的" }
       ]
     },
     flavors: {
-      title: "想吃的口味（可多選）",
+      title: "想吃的口味（可多選，可跳過）",
       type: "multi",
       options: [
         { id: "清淡", label: "清淡" },
-        { id: "重鹹", label: "重鹹" },
-        { id: "辣", label: "辣" },
-        { id: "甜", label: "甜" },
-        { id: "酸", label: "酸" },
-        { id: "炸物", label: "炸物" },
-        { id: "湯湯水水", label: "湯湯水水" }
+        { id: "重鹹", label: "重口味" },
+        { id: "辣", label: "想吃辣" },
+        { id: "甜", label: "想吃甜的" },
+        { id: "湯湯水水", label: "想喝湯或吃火鍋" },
+        { id: "炸物", label: "想吃炸的" }
       ]
     },
     staple: {
-      title: "比較想吃飯還是麵？",
+      title: "吃飯還是吃麵？",
       type: "single",
       options: [
         { id: "飯", label: "吃飯" },
         { id: "麵", label: "吃麵" },
-        { id: "any", label: "都可以／其他也行" }
+        { id: "any", label: "都可以，或想吃別的" }
       ]
     },
-    temp: {
-      title: "想吃熱的還是冰的？",
-      type: "single",
-      options: [
-        { id: "熱", label: "想吃熱的" },
-        { id: "冷", label: "想吃冰的或喝冷的" },
-        { id: "any", label: "都可以" }
-      ]
-    },
+    likes: { title: "有特別想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "likes" },
     time: {
-      title: "這餐的時間夠不夠？",
+      title: "這餐趕不趕？",
       type: "single",
       options: [
-        { id: "rush", label: "趕時間", hint: "優先近的、比較快的" },
-        { id: "ok", label: "還可以", hint: "普通節奏" },
-        { id: "plenty", label: "很充裕", hint: "可以慢慢挑、慢慢吃" }
+        { id: "rush", label: "趕時間，近一點就好", hint: "優先近的、比較快的" },
+        { id: "ok", label: "還可以，不特別趕" },
+        { id: "plenty", label: "有空，可以慢慢吃" }
       ]
     },
     party: {
@@ -759,11 +729,9 @@
       type: "single",
       options: [
         { id: "alone", label: "一個人" },
-        { id: "friends", label: "跟家人或朋友" }
+        { id: "friends", label: "跟家人或朋友一起" }
       ]
-    },
-    likes: { title: "有特別想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "likes" },
-    dislikes: { title: "有不想吃的種類嗎？（可多選，可跳過）", type: "categories", key: "dislikes" }
+    }
   };
 
   function quizSteps() {
@@ -785,6 +753,9 @@
     $("progress").max = quizSteps().length;
     $("progress").value = state.step + 1;
     $("back").hidden = state.step === 0;
+    const canSkip = state.region?.id === "taichung";
+    $("skip").hidden = !canSkip;
+    $("skip").textContent = state.step === quizSteps().length - 1 ? "跳過，直接推薦 →" : "這題跳過";
     $("next").textContent = state.step === quizSteps().length - 1 ? "幫我決定 →" : "下一步 →";
     $("quiz-questions").innerHTML = step.fields.map((field) => renderQuestion(field)).join("");
     bindQuestionInputs();
@@ -879,27 +850,118 @@
     return false;
   }
 
+  function splitHoursClauses(text) {
+    const out = [];
+    let buf = "";
+    let depth = 0;
+    for (const ch of text) {
+      if (ch === "（" || ch === "(") depth += 1;
+      else if ((ch === "）" || ch === ")") && depth) depth -= 1;
+      if (depth === 0 && (ch === "；" || ch === ";")) {
+        if (buf.trim()) out.push(buf.trim());
+        buf = "";
+      } else buf += ch;
+    }
+    if (buf.trim()) out.push(buf.trim());
+    return out;
+  }
+
+  function parseDaySpec(spec) {
+    const s = String(spec || "").replace(/僅/g, "").trim();
+    if (s === "每日") return [0, 1, 2, 3, 4, 5, 6];
+    const days = [];
+    for (const part of s.split("、")) {
+      const bit = part.trim();
+      if (!bit) continue;
+      const m = /^週([日一二三四五六])(?:[至～]週([日一二三四五六]))?$/.exec(bit);
+      if (!m) return null;
+      const start = HOURS_DAYS.indexOf(m[1]);
+      const end = HOURS_DAYS.indexOf(m[2] || m[1]);
+      if (start < 0 || end < 0) return null;
+      const count = (end - start + 7) % 7 + 1;
+      for (let i = 0; i < count; i++) days.push((start + i) % 7);
+    }
+    return unique(days);
+  }
+
+  function parseTimeWindows(hours) {
+    const text = String(hours || "").trim().replace(/^約\s*/, "");
+    if (!text || text === "公休" || text.startsWith("公休")) return [];
+    const windows = [];
+    for (const range of text.split("、")) {
+      const times = /^(\d{1,2}):([0-5]\d)\s*[-–—]\s*(\d{1,2}):([0-5]\d)$/.exec(range.trim());
+      if (!times) return null;
+      const startHour = Number(times[1]);
+      const startMinute = Number(times[2]);
+      const endHour = Number(times[3]);
+      const endMinute = Number(times[4]);
+      if (startHour > 23 || endHour > 24 || (endHour === 24 && endMinute !== 0)) return null;
+      windows.push([startHour * 60 + startMinute, endHour * 60 + endMinute]);
+    }
+    return windows;
+  }
+
+  function stripHoursParen(text) {
+    const m = /^(.*?)[（(](.+)[）)]$/.exec(String(text || "").trim());
+    if (!m) return { main: String(text || "").trim(), paren: "" };
+    return { main: m[1].trim(), paren: m[2].trim() };
+  }
+
+  function parseHoursMain(text) {
+    const raw = String(text || "").trim();
+    if (!raw) return null;
+    const m = /^(每日|僅?週[日一二三四五六](?:[至～]週[日一二三四五六])?(?:、僅?週[日一二三四五六](?:[至～]週[日一二三四五六])?)*)\s*(.*)$/.exec(raw);
+    if (m) {
+      const days = parseDaySpec(m[1]);
+      if (!days) return null;
+      const rest = (m[2] || "").trim();
+      const closed = !rest || rest === "公休" || rest.startsWith("公休");
+      const windows = closed ? [] : parseTimeWindows(rest);
+      if (!closed && windows == null) return null;
+      return { days, windows, closed, inherit: closed ? false : rest === "" };
+    }
+    if (/^(約?\s*)?\d{1,2}:/.test(raw) || raw === "公休" || raw.startsWith("公休")) {
+      const closed = raw === "公休" || raw.startsWith("公休");
+      const windows = closed ? [] : parseTimeWindows(raw);
+      if (!closed && windows == null) return null;
+      return { days: null, windows, closed, inherit: false };
+    }
+    return null;
+  }
+
   function isOpenAt(shop, date = new Date()) {
     if (typeof shop.hours !== "string") return null;
     const schedule = Array(7).fill(null);
-    for (const clause of shop.hours.trim().split(/[；;]/)) {
-      const rule = /^(每日|週([日一二三四五六])(?:至週([日一二三四五六]))?)\s*(.+)$/.exec(clause.trim());
-      if (!rule) return null;
-      const [, days, first, last, hours] = rule;
-      const windows = [];
-      if (hours !== "公休") {
-        for (const range of hours.split("、")) {
-          const times = /^(\d{1,2}):([0-5]\d)\s*[-–—]\s*(\d{1,2}):([0-5]\d)$/.exec(range.trim());
-          if (!times) return null;
-          const [, startHour, startMinute, endHour, endMinute] = times.map(Number);
-          if (startHour > 23 || endHour > 24 || (endHour === 24 && endMinute !== 0)) return null;
-          windows.push([startHour * 60 + startMinute, endHour * 60 + endMinute]);
-        }
+    const apply = (days, windows) => {
+      if (!days) return;
+      for (const d of days) schedule[d] = windows;
+    };
+    const clauses = splitHoursClauses(shop.hours.trim());
+    if (!clauses.length) return null;
+    for (const clause of clauses) {
+      const { main, paren } = stripHoursParen(clause);
+      if (paren && /食記/.test(paren) && /公休|不營業|休息/.test(paren)) return null;
+      const parsed = parseHoursMain(main);
+      if (!parsed) return null;
+      const looksSchedule = /(每日|週[日一二三四五六]|公休)/.test(paren) && !/食記|McCafé|請以|以官方|僅外帶/.test(paren);
+      const parenBits = paren && looksSchedule ? splitHoursClauses(paren.replace(/,/g, "、")) : [];
+      const parenParsed = [];
+      for (const bit of parenBits) {
+        const item = parseHoursMain(bit);
+        if (!item || !item.days) return null;
+        parenParsed.push(item);
       }
-      const start = days === "每日" ? 0 : HOURS_DAYS.indexOf(first);
-      const end = days === "每日" ? 6 : HOURS_DAYS.indexOf(last || first);
-      const count = (end - start + 7) % 7 + 1;
-      for (let offset = 0; offset < count; offset++) schedule[(start + offset) % 7] = windows;
+      const positiveInherit = parenParsed.filter((x) => !x.closed && (x.inherit || x.windows.length === 0) && x.days);
+      const hasPositiveRange = positiveInherit.length > 0;
+      if (parsed.days) {
+        apply(parsed.days, parsed.windows);
+      } else if (!hasPositiveRange) {
+        apply([0, 1, 2, 3, 4, 5, 6], parsed.windows);
+      }
+      for (const item of parenParsed) {
+        const windows = item.closed ? [] : (item.inherit || item.windows.length === 0 ? parsed.windows : item.windows);
+        apply(item.days, windows);
+      }
     }
     const { day, minutes } = taipeiTime(date);
     const today = schedule[day];
@@ -913,7 +975,7 @@
     if (shop.open_at_lunch === true) return true;
     if (shop.open_at_lunch === false) return false;
     if (shop.open_at_lunch === "weekend_only") {
-      const day = new Date().getDay();
+      const day = taipeiTime().day;
       return day === 0 || day === 6;
     }
     return null;
@@ -1198,6 +1260,8 @@
   }
 
   function showRecommendations(reroll) {
+    state.randomMode = false;
+    $("reroll").textContent = "↻　再抽一次";
     const picked = recommend(reroll);
     const mealName = mealLabel(state.answers.meal || state.meal) || "這一餐";
     $("quiz-form").hidden = true;
@@ -1278,6 +1342,106 @@
     if (mode === "list") renderList();
   }
 
+  function randomPool() {
+    const onlyOpen = $("open-now").checked;
+    const meal = state.meal;
+    const isCnu = state.region.id === "cnu";
+    const now = new Date();
+    return state.shops.filter((shop) => {
+      if (!shop.inRange) return false;
+      if (!serveMeal(shop, meal)) return false;
+      if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
+      return true;
+    });
+  }
+
+  function showRandom(reroll) {
+    state.randomMode = true;
+    $("reroll").textContent = "↻　再抽一家";
+    let pool = randomPool();
+    let relaxed = false;
+    if (!pool.length) {
+      const meal = state.meal;
+      const now = new Date();
+      const isCnu = state.region.id === "cnu";
+      const onlyOpen = $("open-now").checked;
+      pool = state.shops.filter((shop) => {
+        if (shop.distanceKm > state.region.travel.radiusKm * 1.15) return false;
+        if (!serveMeal(shop, meal)) return false;
+        if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
+        return true;
+      });
+      relaxed = pool.length > 0;
+    }
+    const exclude = new Set(reroll ? state.lastShown : []);
+    const fresh = pool.filter((s) => !exclude.has(s.id));
+    const pickFrom = fresh.length ? fresh : pool;
+    $("quiz").hidden = false;
+    $("list").hidden = true;
+    state.mode = "quiz";
+    qsa(".modes button").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.mode === "quiz")));
+    $("quiz-form").hidden = true;
+    $("recommendations").hidden = false;
+    if (!pickFrom.length) {
+      state.lastShown = [];
+      $("result-title").textContent = "這邊暫時抽不到店";
+      $("relaxed").hidden = false;
+      $("relaxed").textContent = "目前的地區、時段或「現在有開」條件下沒有店可抽，試試改時段、放寬距離，或改到「自己找」。";
+      $("result-cards").innerHTML = "";
+      $("reroll-status").textContent = "目前沒有可隨機推薦的店。";
+      $("result-title").focus();
+      refreshYuanbao();
+      return;
+    }
+    const shop = pickFrom[Math.floor(Math.random() * pickFrom.length)];
+    const reasons = ["就從現在附近、這一餐的店裡抽一家"];
+    if ($("open-now").checked) reasons.push("有照你勾的「現在有開」篩過");
+    state.lastShown = [shop.id];
+    state.relaxed = relaxed;
+    $("result-title").textContent = "就先吃這一家";
+    $("relaxed").hidden = !relaxed;
+    $("relaxed").textContent = relaxed ? "附近嚴格條件下比較少店，已稍微放寬距離再抽。" : "";
+    $("result-cards").innerHTML = shopCard({ shop, reasons }, 1);
+    $("reroll-status").textContent = reroll ? "已再隨機抽一家。" : "已隨機推薦一家。";
+    $("result-title").focus();
+    refreshYuanbao();
+  }
+
+  function skipQuizStep() {
+    if (state.region?.id !== "taichung") return;
+    if (state.step < quizSteps().length - 1) {
+      state.step += 1;
+      renderQuizStep();
+      return;
+    }
+    state.answers.meal = state.meal;
+    savePrefs();
+    showRecommendations(false);
+  }
+
+  function renderThreads() {
+    const box = $("threads-recs");
+    const list = (state.threads && state.threads[state.region.id]) || [];
+    if (!list.length) {
+      box.hidden = true;
+      $("threads-cards").innerHTML = "";
+      return;
+    }
+    box.hidden = false;
+    $("threads-lead").textContent = "網友在 Threads 提到的店，可點連結看原始貼文。";
+    $("threads-cards").innerHTML = list.map((item) => {
+      const url = item.url || "";
+      const safe = /^https:\/\/(www\.)?threads\.(net|com)\//.test(url) ? url : "";
+      if (!safe) return "";
+      return `<a class="thread-card" href="${escapeHtml(safe)}" target="_blank" rel="noopener noreferrer">
+        <span class="thread-area">${escapeHtml(item.area || "")}</span>
+        <strong>${escapeHtml(item.name || "")}</strong>
+        <p class="thread-quote">${escapeHtml(item.quote || "")}</p>
+        <span class="thread-link">看原始貼文 →</span>
+      </a>`;
+    }).join("");
+  }
+
   function bindUi() {
     qsa(".modes button").forEach((btn) => btn.addEventListener("click", () => showMode(btn.dataset.mode)));
     $("quiz-form").addEventListener("submit", (e) => {
@@ -1299,12 +1463,16 @@
       }
     });
     $("edit").addEventListener("click", () => {
+      state.randomMode = false;
+      $("reroll").textContent = "↻　再抽一次";
       $("recommendations").hidden = true;
       $("quiz-form").hidden = false;
-      state.step = quizSteps().length - 1;
+      state.step = state.region?.id === "taichung" ? 0 : quizSteps().length - 1;
       renderQuizStep();
     });
-    $("reroll").addEventListener("click", () => showRecommendations(true));
+    $("reroll").addEventListener("click", () => (state.randomMode ? showRandom(true) : showRecommendations(true)));
+    $("skip").addEventListener("click", skipQuizStep);
+    $("random-pick").addEventListener("click", () => showRandom(false));
     ["search", "rating", "distance", "sort", "open-now"].forEach((id) => {
       const el = $(id);
       el.addEventListener(el.tagName === "INPUT" && el.type === "search" ? "input" : "change", renderList);
@@ -1319,6 +1487,11 @@
     try {
       const catalog = await loadJson("data/regions.json");
       state.catalog = catalog;
+      try {
+        state.threads = await loadJson("data/threads.json");
+      } catch {
+        state.threads = { cnu: [], taichung: [] };
+      }
       const startId = savedRegionId(catalog);
       await switchRegion(startId);
     } catch (err) {

@@ -26,9 +26,9 @@
       {
         "id": "beitun",
         "name": "北屯區",
-        "lat": 24.176787,
-        "lon": 120.698455,
-        "n": 60,
+        "lat": 24.176504,
+        "lon": 120.697137,
+        "n": 86,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
@@ -58,7 +58,7 @@
     ],
     "collected_at": "2026-11-29",
     "timezone": "Asia/Taipei",
-    "count": 171,
+    "count": 197,
     "notes": [
       "範圍：台中市北屯區、神岡區、豐原區、大雅區。",
       "收錄條件：評分 ≥ 4.0、Google 評論數 ≥ 10、營運中、有店址層級座標、地址在這四區。每區以 40–60 家為目標；不足時符合條件的全部收錄，不自行補座標。",
@@ -68,7 +68,8 @@
       "距離欄位留空：台中版要以使用者當時的定位即時用 haversine 計算，開車約 32 km/h、15 分鐘／8 公里。",
       "meal 的 brunch（早午餐）是這次新加的時段；現行 regions.json 的 mealLabels 只有早餐／午餐／晚餐／宵夜，接上網站時需一併更新。",
       "口味、份量、冷熱、飯麵等標籤依店名與種類推論，僅供推薦打分，不是菜單保證。",
-      "未列入便利商店與超市，以及整座夜市 POI。"
+      "未列入便利商店與超市，以及整座夜市 POI。",
+      "2026-12-03 小幅擴充：補上先前因各區家數上限未收入、但 Javelin 完整公開頁已確認營運中且有座標與營業時間的店家（以北屯為主）。"
     ]
   },
   "restaurants": [
@@ -10303,6 +10304,1540 @@
       "scooter_minutes": null,
       "district_id": "daya",
       "id": "t171"
+    },
+    {
+      "place_id": "ChIJrR79OZ8XaTQRsHDL7KCOstk",
+      "name": "喜相逢 雞蛋糕商店",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳",
+        "小吃"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5.0,
+      "review_count": 295,
+      "address": "臺中市北屯區舊社里敦富一街133號大地商場A18",
+      "lat": 24.1837469,
+      "lon": 120.70695930000001,
+      "phone": "09190-399-29",
+      "hours": "週一至週二公休；週三至週日 12:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%9C%E7%9B%B8%E9%80%A2%20%E9%9B%9E%E8%9B%8B%E7%B3%95%E5%95%86%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%88%8A%E7%A4%BE%E9%87%8C%E6%95%A6%E5%AF%8C%E4%B8%80%E8%A1%97133%E8%99%9F%E5%A4%A7%E5%9C%B0%E5%95%86%E5%A0%B4A18&query_place_id=ChIJrR79OZ8XaTQRsHDL7KCOstk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-28",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "炸物"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t172",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJxYYU2-YXaTQRX98bBgEPIfM",
+      "name": "阿水滇緬料理（瀋陽店)",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 338,
+      "address": "臺中市北屯區平心里瀋陽路三段191號",
+      "lat": 24.1727764,
+      "lon": 120.69112889999998,
+      "phone": "09152-837-16",
+      "hours": "週一 11:00–20:30；週二公休；週三至週日 11:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%B0%B4%E6%BB%87%E7%B7%AC%E6%96%99%E7%90%86%EF%BC%88%E7%80%8B%E9%99%BD%E5%BA%97%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BF%83%E9%87%8C%E7%80%8B%E9%99%BD%E8%B7%AF%E4%B8%89%E6%AE%B5191%E8%99%9F&query_place_id=ChIJxYYU2-YXaTQRX98bBgEPIfM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-18",
+      "district": "北屯區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t173",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJ5T4MySEXaTQRfUqnmJIwvH0",
+      "name": "茶冊 Tea Collection",
+      "categories": [
+        "飲料"
+      ],
+      "javelin_category": "飲料手搖",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 112,
+      "address": "臺中市北屯區南興北一路168號",
+      "lat": 24.1867196,
+      "lon": 120.7059036,
+      "phone": "04-2435-1468",
+      "hours": "週一至週四公休；週五至週日 12:30–18:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E5%86%8A%20Tea%20Collection%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%8D%97%E8%88%88%E5%8C%97%E4%B8%80%E8%B7%AF168%E8%99%9F&query_place_id=ChIJ5T4MySEXaTQRfUqnmJIwvH0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-04",
+      "district": "北屯區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t174",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJM8g6I9sXaTQRcBBdr8vCqWU",
+      "name": "CoCo小姐脆皮雞蛋糕北屯總店",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳",
+        "小吃"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 226,
+      "address": "臺中市北屯區舊社里僑孝街17號",
+      "lat": 24.1786299,
+      "lon": 120.69966649999999,
+      "phone": "09162-097-98",
+      "hours": "週一至週五 14:30–19:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=CoCo%E5%B0%8F%E5%A7%90%E8%84%86%E7%9A%AE%E9%9B%9E%E8%9B%8B%E7%B3%95%E5%8C%97%E5%B1%AF%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%88%8A%E7%A4%BE%E9%87%8C%E5%83%91%E5%AD%9D%E8%A1%9717%E8%99%9F&query_place_id=ChIJM8g6I9sXaTQRcBBdr8vCqWU",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-04",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "炸物"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t175",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJn-IBVQAXaTQR9Ux3Xiln7Rc",
+      "name": "初楰ㄩˊ",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 218,
+      "address": "臺中市北屯區平德里北平路三段4號",
+      "lat": 24.1711339,
+      "lon": 120.67962019999999,
+      "phone": "04-2237-0309",
+      "hours": "週一公休；週二至週日 18:00–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%88%9D%E6%A5%B0%E3%84%A9%CB%8A%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BE%B7%E9%87%8C%E5%8C%97%E5%B9%B3%E8%B7%AF%E4%B8%89%E6%AE%B54%E8%99%9F&query_place_id=ChIJn-IBVQAXaTQR9Ux3Xiln7Rc",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-20",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t176",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJnyUst8IXaTQRiTBO1Wh6s4o",
+      "name": "多汾冷飲店",
+      "categories": [
+        "飲料"
+      ],
+      "javelin_category": "飲料手搖",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 116,
+      "address": "臺中市北屯區平心里熱河路二段178號",
+      "lat": 24.172853999999997,
+      "lon": 120.687907,
+      "phone": "04-2249-3993",
+      "hours": "每日 10:00–22:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%9A%E6%B1%BE%E5%86%B7%E9%A3%B2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BF%83%E9%87%8C%E7%86%B1%E6%B2%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5178%E8%99%9F&query_place_id=ChIJnyUst8IXaTQRiTBO1Wh6s4o",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-04",
+      "district": "北屯區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t177",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJD6cX-c4XaTQRlrCvpPH0_Ek",
+      "name": "老麻記 江湖第一菜 重慶毛血旺",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 251,
+      "address": "臺中市北屯區平昌里文心路四段842號",
+      "lat": 24.1712319,
+      "lon": 120.6914851,
+      "phone": "04-2233-0100",
+      "hours": "週一至週二公休；週三至週四 17:00–22:00；週五至週日 11:30–14:30、17:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E9%BA%BB%E8%A8%98%20%E6%B1%9F%E6%B9%96%E7%AC%AC%E4%B8%80%E8%8F%9C%20%E9%87%8D%E6%85%B6%E6%AF%9B%E8%A1%80%E6%97%BA%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E6%98%8C%E9%87%8C%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5842%E8%99%9F&query_place_id=ChIJD6cX-c4XaTQRlrCvpPH0_Ek",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t178",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJfQF_Ro4ZaTQRbMqikEODNts",
+      "name": "星時茗茶飲",
+      "categories": [
+        "飲料"
+      ],
+      "javelin_category": "飲料手搖",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.8,
+      "review_count": 240,
+      "address": "臺中市北屯區軍功里松竹路一段959號",
+      "lat": 24.182188699999998,
+      "lon": 120.71222540000001,
+      "phone": "09057-844-89",
+      "hours": "每日 11:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E6%99%82%E8%8C%97%E8%8C%B6%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%BB%8D%E5%8A%9F%E9%87%8C%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%B8%80%E6%AE%B5959%E8%99%9F&query_place_id=ChIJfQF_Ro4ZaTQRbMqikEODNts",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-04",
+      "district": "北屯區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t179",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJPa7ypAcZaTQR-9Q3cp1DOCE",
+      "name": "程記無骨鳳爪",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 189,
+      "address": "臺中市北屯區軍功路二段111號",
+      "lat": 24.1781047,
+      "lon": 120.71928910000001,
+      "phone": "09891-880-84",
+      "hours": "週一至週六 15:00–21:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A8%8B%E8%A8%98%E7%84%A1%E9%AA%A8%E9%B3%B3%E7%88%AA%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%BB%8D%E5%8A%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5111%E8%99%9F&query_place_id=ChIJPa7ypAcZaTQR-9Q3cp1DOCE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-23",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t180",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJM9MtLRUZaTQRl9XeCob9sUY",
+      "name": "虎妞晶阿萊關東煮",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 119,
+      "address": "臺中市北屯區廍子里太和路一段98號對面",
+      "lat": 24.1579822,
+      "lon": 120.7249519,
+      "phone": "09730-006-93",
+      "hours": "週一至週五公休；週六至週日 14:00–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%99%8E%E5%A6%9E%E6%99%B6%E9%98%BF%E8%90%8A%E9%97%9C%E6%9D%B1%E7%85%AE%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%BB%8D%E5%AD%90%E9%87%8C%E5%A4%AA%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B598%E8%99%9F%E5%B0%8D%E9%9D%A2&query_place_id=ChIJM9MtLRUZaTQRl9XeCob9sUY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-01",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t181",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJ0YLeeeQXaTQRreAUS9ndgVw",
+      "name": "六葉茶飲料店",
+      "categories": [
+        "飲料"
+      ],
+      "javelin_category": "飲料手搖",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 133,
+      "address": "臺中市北屯區三光里太原路三段351號",
+      "lat": 24.1650645,
+      "lon": 120.6969464,
+      "phone": "09022-821-58",
+      "hours": "週一至週六 11:00–21:00；週日 11:00–18:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E8%91%89%E8%8C%B6%E9%A3%B2%E6%96%99%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E4%B8%89%E5%85%89%E9%87%8C%E5%A4%AA%E5%8E%9F%E8%B7%AF%E4%B8%89%E6%AE%B5351%E8%99%9F&query_place_id=ChIJ0YLeeeQXaTQRreAUS9ndgVw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-04",
+      "district": "北屯區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t182",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJe3-g3m0XaTQRAgEtt7liK1g",
+      "name": "美地 Mayti Food & Drink",
+      "categories": [
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 148,
+      "address": "臺中市北屯區北興里三光巷6號",
+      "lat": 24.164354499999998,
+      "lon": 120.69421349999998,
+      "phone": "04-2233-3211",
+      "hours": "週一至週二 11:30–19:30；週三公休；週四至週日 11:30–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E5%9C%B0%20Mayti%20Food%20%26%20Drink%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%8C%97%E8%88%88%E9%87%8C%E4%B8%89%E5%85%89%E5%B7%B76%E8%99%9F&query_place_id=ChIJe3-g3m0XaTQRAgEtt7liK1g",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-19",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t183",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJdSl4aecZaTQRbQ1TkVWV__M",
+      "name": "紅心地瓜球 軍功店",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 144,
+      "address": "臺中市北屯區軍功路二段111號",
+      "lat": 24.1781047,
+      "lon": 120.71928910000001,
+      "phone": null,
+      "hours": "週一至週六 15:00–20:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E5%BF%83%E5%9C%B0%E7%93%9C%E7%90%83%20%E8%BB%8D%E5%8A%9F%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%BB%8D%E5%8A%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5111%E8%99%9F&query_place_id=ChIJdSl4aecZaTQRbQ1TkVWV__M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-23",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t184",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJoxGfFwAXaTQRU4RBnz3KyPs",
+      "name": "貪吃牛",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.8,
+      "review_count": 215,
+      "address": "臺中市北屯區四民里四平路370號",
+      "lat": 24.193787999999998,
+      "lon": 120.682053,
+      "phone": "04-2299-2000",
+      "hours": "週一 11:00–14:00、16:30–21:00；週二公休；週三至週日 11:00–14:00、16:30–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B2%AA%E5%90%83%E7%89%9B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%9B%9B%E6%B0%91%E9%87%8C%E5%9B%9B%E5%B9%B3%E8%B7%AF370%E8%99%9F&query_place_id=ChIJoxGfFwAXaTQRU4RBnz3KyPs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-27",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t185",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJvfF2MQ8XaTQR16NoWg0sNnQ",
+      "name": "怎麼可能！！臻蔬食 JHEN Veganuary",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": "素食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 64,
+      "address": "臺中市北屯區松勇里松山街49巷1號",
+      "lat": 24.1862826,
+      "lon": 120.70070860000001,
+      "phone": "09663-144-91",
+      "hours": "週一至週四公休；週五至週日 11:00–13:30、17:00–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%80%8E%E9%BA%BC%E5%8F%AF%E8%83%BD%EF%BC%81%EF%BC%81%E8%87%BB%E8%94%AC%E9%A3%9F%20JHEN%20Veganuary%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E5%8B%87%E9%87%8C%E6%9D%BE%E5%B1%B1%E8%A1%9749%E5%B7%B71%E8%99%9F&query_place_id=ChIJvfF2MQ8XaTQR16NoWg0sNnQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-27",
+      "district": "北屯區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t186",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJEf-Q0kMXaTQR59gUYpBXdGA",
+      "name": "蘭 四川味道",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 327,
+      "address": "臺中市北屯區松和里昌平路二段12-3號",
+      "lat": 24.181383399999998,
+      "lon": 120.6892187,
+      "phone": "09361-986-51",
+      "hours": "週一至週二 11:30–21:00；週三公休；週四至週日 11:30–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%98%AD%20%E5%9B%9B%E5%B7%9D%E5%91%B3%E9%81%93%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E5%92%8C%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B512-3%E8%99%9F&query_place_id=ChIJEf-Q0kMXaTQR59gUYpBXdGA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-27",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "辣"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t187",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJp72WrZoXaTQRO_oLpqzv75Q",
+      "name": "老味道素食自助餐",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": "素食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 93,
+      "address": "臺中市北屯區平安里青島路四段31號",
+      "lat": 24.1683834,
+      "lon": 120.68611870000001,
+      "phone": "04-2236-0887",
+      "hours": "週一至週五 10:30–13:30、16:30–19:00；週六 10:30–13:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E5%91%B3%E9%81%93%E7%B4%A0%E9%A3%9F%E8%87%AA%E5%8A%A9%E9%A4%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%AE%89%E9%87%8C%E9%9D%92%E5%B3%B6%E8%B7%AF%E5%9B%9B%E6%AE%B531%E8%99%9F&query_place_id=ChIJp72WrZoXaTQRO_oLpqzv75Q",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-24",
+      "district": "北屯區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t188",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJFWyxYwAXaTQRVvSI0acasd8",
+      "name": "珍饌熱炒食堂",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 66,
+      "address": "臺中市北屯區經貿一路28號",
+      "lat": 24.1828009,
+      "lon": 120.6650389,
+      "phone": "09772-373-18",
+      "hours": "週一 16:00–00:00；週二公休；週三至週日 16:00–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%8D%E9%A5%8C%E7%86%B1%E7%82%92%E9%A3%9F%E5%A0%82%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E7%B6%93%E8%B2%BF%E4%B8%80%E8%B7%AF28%E8%99%9F&query_place_id=ChIJFWyxYwAXaTQRVvSI0acasd8",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-24",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t189",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJLXUZvq4XaTQRXXhdJhFMyC0",
+      "name": "丞寬咖哩(店休日請看FB)",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 163,
+      "address": "臺中市北屯區大連路三段40號",
+      "lat": 24.17505,
+      "lon": 120.6917189,
+      "phone": null,
+      "hours": "週一公休；週二至週六 11:30–19:00；週日 11:30–14:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%9E%E5%AF%AC%E5%92%96%E5%93%A9%28%E5%BA%97%E4%BC%91%E6%97%A5%E8%AB%8B%E7%9C%8BFB%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E9%80%A3%E8%B7%AF%E4%B8%89%E6%AE%B540%E8%99%9F&query_place_id=ChIJLXUZvq4XaTQRXXhdJhFMyC0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-23",
+      "district": "北屯區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t190",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJ-6k1dYEXaTQRq9WMmvwJyYk",
+      "name": "NINIMO Basque Cafe 大連西店",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 180,
+      "address": "臺中市北屯區水湳里大連西路28巷5號",
+      "lat": 24.174623099999998,
+      "lon": 120.67000069999999,
+      "phone": "09880-914-24",
+      "hours": "週一至週二 13:00–18:00；週三至週四公休；週五至週日 13:00–18:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=NINIMO%20Basque%20Cafe%20%E5%A4%A7%E9%80%A3%E8%A5%BF%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%B0%B4%E6%B9%B3%E9%87%8C%E5%A4%A7%E9%80%A3%E8%A5%BF%E8%B7%AF28%E5%B7%B75%E8%99%9F&query_place_id=ChIJ-6k1dYEXaTQRq9WMmvwJyYk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-01",
+      "district": "北屯區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t191",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJ07DgL18ZaTQRFNAKzY9na1o",
+      "name": "88脆皮雞蛋糕 東山店（黃昏市場）",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 143,
+      "address": "臺中市北屯區和平里和福路269號",
+      "lat": 24.175201599999998,
+      "lon": 120.7223897,
+      "phone": "09892-359-06",
+      "hours": "週一至週五 16:00–20:30；週六 15:30–21:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=88%E8%84%86%E7%9A%AE%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E6%9D%B1%E5%B1%B1%E5%BA%97%EF%BC%88%E9%BB%83%E6%98%8F%E5%B8%82%E5%A0%B4%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E5%92%8C%E7%A6%8F%E8%B7%AF269%E8%99%9F&query_place_id=ChIJ07DgL18ZaTQRFNAKzY9na1o",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-01",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "炸物"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t192",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJw8nTkPsXaTQR33woZbVc0Wk",
+      "name": "波芙bofu poke夏威夷拌飯",
+      "categories": [
+        "速食",
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 218,
+      "address": "臺中市北屯區順平二街88號",
+      "lat": 24.179014799999997,
+      "lon": 120.66264330000001,
+      "phone": "04-3603-3058",
+      "hours": "週一至週五 11:00–20:00；週六公休；週日 11:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B3%A2%E8%8A%99bofu%20poke%E5%A4%8F%E5%A8%81%E5%A4%B7%E6%8B%8C%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E9%A0%86%E5%B9%B3%E4%BA%8C%E8%A1%9788%E8%99%9F&query_place_id=ChIJw8nTkPsXaTQR33woZbVc0Wk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-02",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t193",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJe7zNhp8XaTQRO9C-3i8DYiM",
+      "name": "無天家昌平店－濃豆乳",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 133,
+      "address": "臺中市北屯區平福里昌平路一段165號",
+      "lat": 24.176651999999997,
+      "lon": 120.69011899999998,
+      "phone": "04-2247-1199",
+      "hours": "週一 11:00–19:00；週二至週日 10:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%A1%E5%A4%A9%E5%AE%B6%E6%98%8C%E5%B9%B3%E5%BA%97%EF%BC%8D%E6%BF%83%E8%B1%86%E4%B9%B3%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E7%A6%8F%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B5165%E8%99%9F&query_place_id=ChIJe7zNhp8XaTQRO9C-3i8DYiM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-19",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t194",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJIeXlCZIXaTQRu2p39w4qNUs",
+      "name": "JUS dining 東南亞小料理(無接待12歲以下兒童）",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 95,
+      "address": "臺中市北屯區北屯里太原路三段159巷11號1樓",
+      "lat": 24.165256799999998,
+      "lon": 120.69028449999999,
+      "phone": null,
+      "hours": "週一至週二公休；週三至週日 18:30–23:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=JUS%20dining%20%E6%9D%B1%E5%8D%97%E4%BA%9E%E5%B0%8F%E6%96%99%E7%90%86%28%E7%84%A1%E6%8E%A5%E5%BE%8512%E6%AD%B2%E4%BB%A5%E4%B8%8B%E5%85%92%E7%AB%A5%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%8C%97%E5%B1%AF%E9%87%8C%E5%A4%AA%E5%8E%9F%E8%B7%AF%E4%B8%89%E6%AE%B5159%E5%B7%B711%E8%99%9F1%E6%A8%93&query_place_id=ChIJIeXlCZIXaTQRu2p39w4qNUs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-20",
+      "district": "北屯區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "brunch",
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t195",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJBSsupNkXaTQRkOVQ6Gthlho",
+      "name": "來點什麼-瀋陽梅川店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 250,
+      "address": "臺中市北屯區平和里瀋陽路二段34號",
+      "lat": 24.173801899999997,
+      "lon": 120.68104389999998,
+      "phone": "04-2241-0271",
+      "hours": "週一公休；週二至週五 11:00–18:00；週六至週日 07:30–14:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E9%BB%9E%E4%BB%80%E9%BA%BC-%E7%80%8B%E9%99%BD%E6%A2%85%E5%B7%9D%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%92%8C%E9%87%8C%E7%80%8B%E9%99%BD%E8%B7%AF%E4%BA%8C%E6%AE%B534%E8%99%9F&query_place_id=ChIJBSsupNkXaTQRkOVQ6Gthlho",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-20",
+      "district": "北屯區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t196",
+      "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJZ7XQscQXaTQRcIwb53GjwOY",
+      "name": "洋焱鐵板燒",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 193,
+      "address": "臺中市北屯區崇德路二段281號",
+      "lat": 24.1769984,
+      "lon": 120.68556900000002,
+      "phone": "04-2246-6800",
+      "hours": "每日 11:00–15:00、16:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%8B%E7%84%B1%E9%90%B5%E6%9D%BF%E7%87%92%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B4%87%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5281%E8%99%9F&query_place_id=ChIJZ7XQscQXaTQRcIwb53GjwOY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-20",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "id": "t197",
+      "district_id": "beitun"
     }
   ]
 }
