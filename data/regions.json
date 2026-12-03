@@ -53,7 +53,7 @@
       "title": "台中吃什麼",
       "titleLead": "台中",
       "subtitle": "依目前位置，開車約 15 分鐘內（約 8 公里）",
-      "locationLabel": "台中・北屯／神岡／豐原／大雅",
+      "locationLabel": "台中中區與北屯／神岡／豐原／大雅",
       "meals": [
         "breakfast",
         "brunch",
@@ -79,6 +79,14 @@
         "label": "台中現在的天氣"
       },
       "districts": [
+        {
+          "id": "zhong",
+          "name": "中區",
+          "lat": 24.142541,
+          "lon": 120.680513,
+          "n": 38,
+          "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+        },
         {
           "id": "beitun",
           "name": "北屯區",

@@ -910,6 +910,9 @@
   function parseHoursMain(text) {
     const raw = String(text || "").trim();
     if (!raw) return null;
+    if (/24\s*小時/.test(raw) && /(每日|週[日一二三四五六]|營業)/.test(raw)) {
+      return { days: [0, 1, 2, 3, 4, 5, 6], windows: [[0, 24 * 60]], closed: false, inherit: false };
+    }
     const m = /^(每日|僅?週[日一二三四五六](?:[至～]週[日一二三四五六])?(?:、僅?週[日一二三四五六](?:[至～]週[日一二三四五六])?)*)\s*(.*)$/.exec(raw);
     if (m) {
       const days = parseDaySpec(m[1]);
@@ -1152,6 +1155,11 @@
     }
     if (answers.party === "alone" && has(shop.party, "適合一人")) score += 2;
 
+    if (shop.wanted) {
+      score += 12;
+      reasons.push("在你的「我想吃的」清單裡");
+    }
+
     return { score, reasons: unique(reasons).slice(0, 3), disliked };
   }
 
@@ -1240,6 +1248,7 @@
     const why = reasons.length
       ? `<ul class="reasons">${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`
       : "";
+    const wantedBadge = shop.wanted ? `<span class="wanted-badge">⭐ 我想吃的</span>` : "";
     const rankBadge = rank ? `<span class="rank">推薦 ${rank}</span>` : "";
     const yb = rank ? `<img class="yb-card" src="${YB.result}" alt="">` : "";
     const maps = shop.name
@@ -1248,7 +1257,7 @@
     return `<article class="card${rank ? " has-yb" : ""}">
       ${yb}${rankBadge}
       <h3>${escapeHtml(shop.name)}</h3>
-      <div class="badges">${cats}</div>
+      <div class="badges">${wantedBadge}${cats}</div>
       <p class="stats">${escapeHtml(rating)}</p>
       <p class="detail">${escapeHtml(formatDistance(shop))}</p>
       <p class="detail">${escapeHtml(shop.address || "")}</p>
@@ -1282,12 +1291,18 @@
     refreshYuanbao();
   }
 
+  function wantedOnly() {
+    const el = $("wanted-only");
+    return !!(el && el.checked);
+  }
+
   function listFilters() {
     const q = $("search").value.trim().toLowerCase();
     const cats = qsa("#categories input:checked").map((i) => i.value);
     const minRating = $("rating").value ? Number($("rating").value) : 0;
     const maxKm = Number($("distance").value) || state.region.travel.radiusKm;
     const onlyOpen = $("open-now").checked;
+    const onlyWanted = wantedOnly();
     const meal = state.meal;
     const isCnu = state.region.id === "cnu";
     const now = new Date();
@@ -1299,6 +1314,7 @@
       if (minRating && !(shop.rating >= minRating)) return false;
       if (!isCnu && !serveMeal(shop, meal)) return false;
       if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
+      if (onlyWanted && !shop.wanted) return false;
       return true;
     });
   }
@@ -1318,7 +1334,7 @@
     $("count").textContent = shops.length ? `共 ${shops.length} 家` : "沒有符合的店";
     $("list-cards").innerHTML = shops.length
       ? shops.map((shop) => shopCard({ shop })).join("")
-      : `<p class="empty"><img class="yb-mascot yb-empty" src="${YB.empty}" alt="" width="88" height="88"><br>沒有符合目前篩選的店，試試放寬距離、種類或評分。</p>`;
+      : `<p class="empty"><img class="yb-mascot yb-empty" src="${YB.empty}" alt="" width="88" height="88"><br>沒有符合目前篩選的店，試試放寬距離、種類、評分，或取消「我想吃的」。</p>`;
   }
 
   function resetFilters() {
@@ -1326,6 +1342,8 @@
     $("rating").value = "";
     $("sort").value = "distance";
     $("open-now").checked = false;
+    const wantedEl = $("wanted-only");
+    if (wantedEl) wantedEl.checked = false;
     renderDistanceOptions();
     qsa("#categories input").forEach((i) => {
       i.checked = false;
@@ -1344,6 +1362,7 @@
 
   function randomPool() {
     const onlyOpen = $("open-now").checked;
+    const onlyWanted = wantedOnly();
     const meal = state.meal;
     const isCnu = state.region.id === "cnu";
     const now = new Date();
@@ -1351,6 +1370,7 @@
       if (!shop.inRange) return false;
       if (!serveMeal(shop, meal)) return false;
       if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
+      if (onlyWanted && !shop.wanted) return false;
       return true;
     });
   }
@@ -1365,10 +1385,12 @@
       const now = new Date();
       const isCnu = state.region.id === "cnu";
       const onlyOpen = $("open-now").checked;
+      const onlyWanted = wantedOnly();
       pool = state.shops.filter((shop) => {
         if (shop.distanceKm > state.region.travel.radiusKm * 1.15) return false;
         if (!serveMeal(shop, meal)) return false;
         if (onlyOpen && (isCnu ? lunchOpenToday(shop) !== true : isOpenAt(shop, now) === false)) return false;
+        if (onlyWanted && !shop.wanted) return false;
         return true;
       });
       relaxed = pool.length > 0;
@@ -1473,7 +1495,7 @@
     $("reroll").addEventListener("click", () => (state.randomMode ? showRandom(true) : showRecommendations(true)));
     $("skip").addEventListener("click", skipQuizStep);
     $("random-pick").addEventListener("click", () => showRandom(false));
-    ["search", "rating", "distance", "sort", "open-now"].forEach((id) => {
+    ["search", "rating", "distance", "sort", "open-now", "wanted-only"].forEach((id) => {
       const el = $(id);
       el.addEventListener(el.tagName === "INPUT" && el.type === "search" ? "input" : "change", renderList);
     });

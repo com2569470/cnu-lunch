@@ -4,7 +4,7 @@
     "name": "台中",
     "title": "台中吃什麼",
     "subtitle": "依目前位置，開車約 15 分鐘內（約 8 公里）",
-    "location_label": "台中・北屯／神岡／豐原／大雅",
+    "location_label": "台中中區與北屯／神岡／豐原／大雅",
     "center": null,
     "origin_mode": "geolocation",
     "radius_km": 8.0,
@@ -23,6 +23,14 @@
       "night": "宵夜"
     },
     "districts": [
+      {
+        "id": "zhong",
+        "name": "中區",
+        "lat": 24.142541,
+        "lon": 120.680513,
+        "n": 38,
+        "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
+      },
       {
         "id": "beitun",
         "name": "北屯區",
@@ -56,11 +64,11 @@
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       }
     ],
-    "collected_at": "2026-11-29",
+    "collected_at": "2026-12-03",
     "timezone": "Asia/Taipei",
-    "count": 197,
+    "count": 235,
     "notes": [
-      "範圍：台中市北屯區、神岡區、豐原區、大雅區。",
+      "範圍：台中市中區、東區、南區、西區、北區、西屯區、南屯區、北屯區、神岡區、豐原區、大雅區。",
       "收錄條件：評分 ≥ 4.0、Google 評論數 ≥ 10、營運中、有店址層級座標、地址在這四區。每區以 40–60 家為目標；不足時符合條件的全部收錄，不自行補座標。",
       "資料來源：Javelin 公開店家頁所載 Google 地圖資料，以及 Exa Places 資料庫公開頁。兩來源重複時以 Javelin 完整頁為準。查不到的欄位留空，沒有自行推估評分、時段或座標。",
       "Javelin 排行頁只公開每種類型前 10 名；完整店家頁後來被限流成精簡版（沒有座標）。神岡、大雅若少於 40 家，是公開可核對來源不足，不是這兩區沒有其他店。",
@@ -69,7 +77,8 @@
       "meal 的 brunch（早午餐）是這次新加的時段；現行 regions.json 的 mealLabels 只有早餐／午餐／晚餐／宵夜，接上網站時需一併更新。",
       "口味、份量、冷熱、飯麵等標籤依店名與種類推論，僅供推薦打分，不是菜單保證。",
       "未列入便利商店與超市，以及整座夜市 POI。",
-      "2026-12-03 小幅擴充：補上先前因各區家數上限未收入、但 Javelin 完整公開頁已確認營運中且有座標與營業時間的店家（以北屯為主）。"
+      "2026-12-03 小幅擴充：補上先前因各區家數上限未收入、但 Javelin 完整公開頁已確認營運中且有座標與營業時間的店家（以北屯為主）。",
+      "2026-12-03 擴充原台中市區：中區、東區、南區、西區、北區、西屯區、南屯區。來源同樣是 Javelin 公開完整店家頁所載 Google 地圖資料；只收營運中、評分 ≥ 4.0、評論 ≥ 10、有店址座標與營業時間的店，每區目標約 30–40 家，不自行補座標。"
     ]
   },
   "restaurants": [
@@ -11838,6 +11847,2271 @@
       "scooter_minutes": null,
       "id": "t197",
       "district_id": "beitun"
+    },
+    {
+      "place_id": "ChIJf1ZH8UY9aTQRU_V0KA4_LVk",
+      "name": "柳原後巷優格沙拉",
+      "categories": [
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 1227,
+      "address": "臺中市中區公園路34巷5號",
+      "lat": 24.146441,
+      "lon": 120.68089079999999,
+      "phone": null,
+      "hours": "每日 10:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9F%B3%E5%8E%9F%E5%BE%8C%E5%B7%B7%E5%84%AA%E6%A0%BC%E6%B2%99%E6%8B%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF34%E5%B7%B75%E8%99%9F&query_place_id=ChIJf1ZH8UY9aTQRU_V0KA4_LVk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-01",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t198"
+    },
+    {
+      "place_id": "ChIJBfzKIIY9aTQRNSMYizl572M",
+      "name": "阿薛甜甜A-Xue's Dessert・手作甜點",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5.0,
+      "review_count": 1208,
+      "address": "臺中市中區民族路128號",
+      "lat": 24.140672799999997,
+      "lon": 120.67844620000001,
+      "phone": "04-2223-5866",
+      "hours": "週一至週五 10:00–18:00；週六至週日 12:00–18:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%96%9B%E7%94%9C%E7%94%9CA-Xue%27s%20Dessert%E3%83%BB%E6%89%8B%E4%BD%9C%E7%94%9C%E9%BB%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF128%E8%99%9F&query_place_id=ChIJBfzKIIY9aTQRNSMYizl572M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-23",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t199"
+    },
+    {
+      "place_id": "ChIJXSNk8ps9aTQRDpOr6ajOafE",
+      "name": "双咖啡店 Oo cafe",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 701,
+      "address": "臺中市中區公園里中山路107號",
+      "lat": 24.139591499999998,
+      "lon": 120.68107929999998,
+      "phone": null,
+      "hours": "週一 10:00–17:00；週二至週三公休；週四至週日 10:00–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%8C%E5%92%96%E5%95%A1%E5%BA%97%20Oo%20cafe%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF107%E8%99%9F&query_place_id=ChIJXSNk8ps9aTQRDpOr6ajOafE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-02",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t200"
+    },
+    {
+      "place_id": "ChIJWyAGAQA9aTQRTr3dHEW8CLg",
+      "name": "建新農家行",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 300,
+      "address": "臺中市中區大墩里三民路二段第二市場",
+      "lat": 24.142017199999998,
+      "lon": 120.6788588,
+      "phone": "09796-094-75",
+      "hours": "週一 10:00–16:30；週二公休；週三至週日 10:00–16:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BB%BA%E6%96%B0%E8%BE%B2%E5%AE%B6%E8%A1%8C%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E5%A2%A9%E9%87%8C%E4%B8%89%E6%B0%91%E8%B7%AF%E4%BA%8C%E6%AE%B5%E7%AC%AC%E4%BA%8C%E5%B8%82%E5%A0%B4&query_place_id=ChIJWyAGAQA9aTQRTr3dHEW8CLg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-25",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t201"
+    },
+    {
+      "place_id": "ChIJg18CpLw9aTQRZBz78Tm92MM",
+      "name": "日出喜餅∣中西式喜餅、彌月禮盒、台中伴手禮",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳",
+        "美式"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5.0,
+      "review_count": 273,
+      "address": "臺中市中區柳川里公園路32號2樓",
+      "lat": 24.145583199999997,
+      "lon": 120.6808204,
+      "phone": "04-2222-1916",
+      "hours": "每日 10:30–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%87%BA%E5%96%9C%E9%A4%85%E2%88%A3%E4%B8%AD%E8%A5%BF%E5%BC%8F%E5%96%9C%E9%A4%85%E3%80%81%E5%BD%8C%E6%9C%88%E7%A6%AE%E7%9B%92%E3%80%81%E5%8F%B0%E4%B8%AD%E4%BC%B4%E6%89%8B%E7%A6%AE%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E5%85%AC%E5%9C%92%E8%B7%AF32%E8%99%9F2%E6%A8%93&query_place_id=ChIJg18CpLw9aTQRZBz78Tm92MM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t202"
+    },
+    {
+      "place_id": "ChIJ-xbL_389aTQR3KIwm-4u2B4",
+      "name": "石頭鹽酥雞",
+      "categories": [
+        "鹹酥雞",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 3609,
+      "address": "臺中市中區公園里自由路二段97號",
+      "lat": 24.1410138,
+      "lon": 120.6830273,
+      "phone": "09105-409-72",
+      "hours": "每日 18:00–06:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E9%A0%AD%E9%B9%BD%E9%85%A5%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E8%87%AA%E7%94%B1%E8%B7%AF%E4%BA%8C%E6%AE%B597%E8%99%9F&query_place_id=ChIJ-xbL_389aTQR3KIwm-4u2B4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t203"
+    },
+    {
+      "place_id": "ChIJUYACJqA9aTQRdYUcWfLnP0Y",
+      "name": "晚奌",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 2658,
+      "address": "臺中市中區柳川里公園路55號",
+      "lat": 24.145202800000003,
+      "lon": 120.68090249999999,
+      "phone": "04-2227-7588",
+      "hours": "週一至週六 22:00–05:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%99%9A%E5%A5%8C%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E5%85%AC%E5%9C%92%E8%B7%AF55%E8%99%9F&query_place_id=ChIJUYACJqA9aTQRdYUcWfLnP0Y",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t204"
+    },
+    {
+      "place_id": "ChIJ0YrbneY9aTQRRlTLgUCDHTQ",
+      "name": "大肉高手 爌肉飯",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 1214,
+      "address": "臺中市中區公園里自由路二段84號",
+      "lat": 24.1413638,
+      "lon": 120.6836788,
+      "phone": "04-2225-5099",
+      "hours": "週一至週四 18:00–01:00；週五至週六 18:00–03:00；週日 18:00–01:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%82%89%E9%AB%98%E6%89%8B%20%E7%88%8C%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E8%87%AA%E7%94%B1%E8%B7%AF%E4%BA%8C%E6%AE%B584%E8%99%9F&query_place_id=ChIJ0YrbneY9aTQRRlTLgUCDHTQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t205"
+    },
+    {
+      "place_id": "ChIJSb-5Zz09aTQRV3r8-ggUM-A",
+      "name": "附近食堂",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 1074,
+      "address": "臺中市中區公園里市府路125號1樓",
+      "lat": 24.141862,
+      "lon": 120.68221600000001,
+      "phone": "09871-550-18",
+      "hours": "週一公休；週二至週日 11:00–14:00、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%99%84%E8%BF%91%E9%A3%9F%E5%A0%82%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E5%B8%82%E5%BA%9C%E8%B7%AF125%E8%99%9F1%E6%A8%93&query_place_id=ChIJSb-5Zz09aTQRV3r8-ggUM-A",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-02",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t206"
+    },
+    {
+      "place_id": "ChIJpao-OWk9aTQRdc6J2h1cELs",
+      "name": "沙嗲寶貝南洋料理",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.9,
+      "review_count": 944,
+      "address": "臺中市中區新北里臺灣大道一段台中火車站鐵鹿大街1樓A9",
+      "lat": 24.1373875,
+      "lon": 120.6874749,
+      "phone": "04-3509-7325",
+      "hours": "週一至週二 11:00–21:00；週三 11:00–14:00、17:00–21:00；週四至週五 11:00–21:00；週六至週日 10:30–21:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%99%E5%97%B2%E5%AF%B6%E8%B2%9D%E5%8D%97%E6%B4%8B%E6%96%99%E7%90%86%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%96%B0%E5%8C%97%E9%87%8C%E8%87%BA%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5%E5%8F%B0%E4%B8%AD%E7%81%AB%E8%BB%8A%E7%AB%99%E9%90%B5%E9%B9%BF%E5%A4%A7%E8%A1%971%E6%A8%93A9&query_place_id=ChIJpao-OWk9aTQRdc6J2h1cELs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t207"
+    },
+    {
+      "place_id": "ChIJu7tNdAA9aTQR6Cv2Ep2zM2s",
+      "name": "蔡阿姨創意湯包",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 312,
+      "address": "臺中市中區公園里成功路129號",
+      "lat": 24.141170799999998,
+      "lon": 120.68226670000001,
+      "phone": "09727-387-37",
+      "hours": "每日 10:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%94%A1%E9%98%BF%E5%A7%A8%E5%89%B5%E6%84%8F%E6%B9%AF%E5%8C%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E6%88%90%E5%8A%9F%E8%B7%AF129%E8%99%9F&query_place_id=ChIJu7tNdAA9aTQR6Cv2Ep2zM2s",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-25",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t208"
+    },
+    {
+      "place_id": "ChIJ3QtsZ8M9aTQRooYnR-hJTnE",
+      "name": "NUCOSMOS 潮食茶飲",
+      "categories": [
+        "飲料",
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 5.0,
+      "review_count": 42,
+      "address": "臺中市中區公園里臺灣大道一段246號",
+      "lat": 24.1411166,
+      "lon": 120.6813001,
+      "phone": "09112-873-69",
+      "hours": "週一 12:00–20:00；週二公休；週三至週日 12:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=NUCOSMOS%20%E6%BD%AE%E9%A3%9F%E8%8C%B6%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E8%87%BA%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5246%E8%99%9F&query_place_id=ChIJ3QtsZ8M9aTQRooYnR-hJTnE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-02",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t209"
+    },
+    {
+      "place_id": "ChIJxTQe1eM9aTQR-r3Gn8fHjz4",
+      "name": "來來喫茶",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 27,
+      "address": "臺中市中區臺灣大道一段1號新火車站二樓",
+      "lat": 24.1376579,
+      "lon": 120.6877258,
+      "phone": "04-3509-7354",
+      "hours": "每日 12:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E4%BE%86%E5%96%AB%E8%8C%B6%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E8%87%BA%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B51%E8%99%9F%E6%96%B0%E7%81%AB%E8%BB%8A%E7%AB%99%E4%BA%8C%E6%A8%93&query_place_id=ChIJxTQe1eM9aTQR-r3Gn8fHjz4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t210"
+    },
+    {
+      "place_id": "ChIJLWPz8C09aTQR-pEsSiPZ6MA",
+      "name": "嚐粵工坊-粵菜私廚",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.6,
+      "review_count": 258,
+      "address": "臺中市中區大誠里臺灣大道一段510號",
+      "lat": 24.1444582,
+      "lon": 120.67748100000001,
+      "phone": "09662-159-66",
+      "hours": "每日 12:00–14:30、17:30–21:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9A%90%E7%B2%B5%E5%B7%A5%E5%9D%8A-%E7%B2%B5%E8%8F%9C%E7%A7%81%E5%BB%9A%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E8%AA%A0%E9%87%8C%E8%87%BA%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5510%E8%99%9F&query_place_id=ChIJLWPz8C09aTQR-pEsSiPZ6MA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t211"
+    },
+    {
+      "place_id": "ChIJV5rPYgA9aTQRLq-u_OShjH4",
+      "name": "粗飽排骨飯-中區店",
+      "categories": [
+        "便當",
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.6,
+      "review_count": 253,
+      "address": "臺中市中區柳川里臺灣大道一段425號",
+      "lat": 24.143164199999998,
+      "lon": 120.67837999999998,
+      "phone": "04-2226-0001",
+      "hours": "每日 10:30–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B2%97%E9%A3%BD%E6%8E%92%E9%AA%A8%E9%A3%AF-%E4%B8%AD%E5%8D%80%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E8%87%BA%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5425%E8%99%9F&query_place_id=ChIJV5rPYgA9aTQRLq-u_OShjH4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-28",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t212"
+    },
+    {
+      "place_id": "ChIJNwPMi4o9aTQRRv0Zeg1Y6Jw",
+      "name": "雞捶孜然羊肉串（原董仔",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.7,
+      "review_count": 25,
+      "address": "臺中市中區中華里中華路一段137號",
+      "lat": 24.144912299999998,
+      "lon": 120.6761403,
+      "phone": "09652-453-45",
+      "hours": "每日 19:30–03:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E6%8D%B6%E5%AD%9C%E7%84%B6%E7%BE%8A%E8%82%89%E4%B8%B2%EF%BC%88%E5%8E%9F%E8%91%A3%E4%BB%94%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5137%E8%99%9F&query_place_id=ChIJNwPMi4o9aTQRRv0Zeg1Y6Jw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t213"
+    },
+    {
+      "place_id": "ChIJ5ymNMwA9aTQRJ7_UGEgFS_w",
+      "name": "好友精緻餐盒",
+      "categories": [
+        "便當",
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.4,
+      "review_count": 25,
+      "address": "臺中市中區柳川里民權路154號",
+      "lat": 24.1407086,
+      "lon": 120.67684619999999,
+      "phone": "04-2222-5128",
+      "hours": "週一至週六 10:30–14:00、16:30–19:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E5%8F%8B%E7%B2%BE%E7%B7%BB%E9%A4%90%E7%9B%92%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E6%B0%91%E6%AC%8A%E8%B7%AF154%E8%99%9F&query_place_id=ChIJ5ymNMwA9aTQRJ7_UGEgFS_w",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t214"
+    },
+    {
+      "place_id": "ChIJE0Xndm49aTQRZjngaMQ607M",
+      "name": "大眾平價海產店",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.3,
+      "review_count": 324,
+      "address": "臺中市中區大誠里中華路二段36號",
+      "lat": 24.147688199999997,
+      "lon": 120.6794887,
+      "phone": "04-2205-6060",
+      "hours": "週一公休；週二至週日 17:30–02:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%9C%BE%E5%B9%B3%E5%83%B9%E6%B5%B7%E7%94%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E8%AA%A0%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%BA%8C%E6%AE%B536%E8%99%9F&query_place_id=ChIJE0Xndm49aTQRZjngaMQ607M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t215"
+    },
+    {
+      "place_id": "ChIJG5AewV09aTQR9H0tgR2sMns",
+      "name": "勝林鱉大王",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.3,
+      "review_count": 35,
+      "address": "臺中市中區中華里中華路一段137號",
+      "lat": 24.1449084,
+      "lon": 120.676308,
+      "phone": "04-2223-9603",
+      "hours": "週一公休；週二至週日 17:30–02:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E6%9E%97%E9%B1%89%E5%A4%A7%E7%8E%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5137%E8%99%9F&query_place_id=ChIJG5AewV09aTQR9H0tgR2sMns",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t216"
+    },
+    {
+      "place_id": "ChIJXT-XMxM9aTQR4u3ioBCYkyo",
+      "name": "奇香小吃",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 605,
+      "address": "臺中市中區公園里市府路107巷6號",
+      "lat": 24.141467499999997,
+      "lon": 120.68145360000001,
+      "phone": "04-2222-1792",
+      "hours": "週一至週五 11:00–18:30；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%87%E9%A6%99%E5%B0%8F%E5%90%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E5%B8%82%E5%BA%9C%E8%B7%AF107%E5%B7%B76%E8%99%9F&query_place_id=ChIJXT-XMxM9aTQR4u3ioBCYkyo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-02",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t217"
+    },
+    {
+      "place_id": "ChIJ49f8jiQ9aTQRBx94HTM-bmo",
+      "name": "蛋仔涼麵",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 120,
+      "address": "臺中市中區大誠里大誠街92號",
+      "lat": 24.1459886,
+      "lon": 120.6797646,
+      "phone": "09607-311-38",
+      "hours": "週一公休；週二至週六 11:30–20:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%9B%8B%E4%BB%94%E6%B6%BC%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E8%AA%A0%E9%87%8C%E5%A4%A7%E8%AA%A0%E8%A1%9792%E8%99%9F&query_place_id=ChIJ49f8jiQ9aTQRBx94HTM-bmo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t218"
+    },
+    {
+      "place_id": "ChIJLcgkVwA9aTQR07D6WpwkxL8",
+      "name": "吃吃雞 ㄙㄨㄚˋ嘴鹹水雞",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 231,
+      "address": "臺中市中區中華里中華路一段157號",
+      "lat": 24.1454156,
+      "lon": 120.67677629999999,
+      "phone": "09104-264-78",
+      "hours": "週一至週五 18:30–01:00；週六公休；週日 18:30–01:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%83%E5%90%83%E9%9B%9E%20%E3%84%99%E3%84%A8%E3%84%9A%CB%8B%E5%98%B4%E9%B9%B9%E6%B0%B4%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5157%E8%99%9F&query_place_id=ChIJLcgkVwA9aTQR07D6WpwkxL8",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t219"
+    },
+    {
+      "place_id": "ChIJg2rieV89aTQR76IczrimU6E",
+      "name": "林家鮮甜魷魚＆鹹酥雞",
+      "categories": [
+        "鹹酥雞",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 2441,
+      "address": "臺中市中區中華里中華路一段99號",
+      "lat": 24.1441359,
+      "lon": 120.6755613,
+      "phone": "09096-558-67",
+      "hours": "週一至週五 15:30–01:00；週六至週日 14:00–01:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E5%AE%B6%E9%AE%AE%E7%94%9C%E9%AD%B7%E9%AD%9A%EF%BC%86%E9%B9%B9%E9%85%A5%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B599%E8%99%9F&query_place_id=ChIJg2rieV89aTQR76IczrimU6E",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t220"
+    },
+    {
+      "place_id": "ChIJaVRl5cs9aTQRfNcuN2o9RPY",
+      "name": "可以可以地瓜球、薯條-台中中華店",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 124,
+      "address": "臺中市中區中華里中華路一段133號停車場前",
+      "lat": 24.144868,
+      "lon": 120.67609100000001,
+      "phone": null,
+      "hours": "週一公休；週二至週日 18:00–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%AF%E4%BB%A5%E5%8F%AF%E4%BB%A5%E5%9C%B0%E7%93%9C%E7%90%83%E3%80%81%E8%96%AF%E6%A2%9D-%E5%8F%B0%E4%B8%AD%E4%B8%AD%E8%8F%AF%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5133%E8%99%9F%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%89%8D&query_place_id=ChIJaVRl5cs9aTQRfNcuN2o9RPY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t221"
+    },
+    {
+      "place_id": "ChIJsZ9efsA9aTQRpFhxAOQ6OBY",
+      "name": "遊盒麵-24H自助餐廳",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 286,
+      "address": "臺中市中區公園里市府路115號",
+      "lat": 24.141452899999997,
+      "lon": 120.6817854,
+      "phone": "09716-752-62",
+      "hours": "每日 24 小時營業",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%8A%E7%9B%92%E9%BA%B5-24H%E8%87%AA%E5%8A%A9%E9%A4%90%E5%BB%B3%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E9%87%8C%E5%B8%82%E5%BA%9C%E8%B7%AF115%E8%99%9F&query_place_id=ChIJsZ9efsA9aTQRpFhxAOQ6OBY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-02",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t222"
+    },
+    {
+      "place_id": "ChIJu0WXUG89aTQRkJXXIeSk8xA",
+      "name": "新記酸辣粉麻辣鴨血臭豆腐",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 263,
+      "address": "臺中市中區綠川里綠川西街105-1號",
+      "lat": 24.138019,
+      "lon": 120.6827528,
+      "phone": "09162-796-56",
+      "hours": "週一公休；週二至週五 11:30–14:30、17:00–20:00；週六 11:30–20:00；週日 11:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E8%A8%98%E9%85%B8%E8%BE%A3%E7%B2%89%E9%BA%BB%E8%BE%A3%E9%B4%A8%E8%A1%80%E8%87%AD%E8%B1%86%E8%85%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E7%B6%A0%E5%B7%9D%E9%87%8C%E7%B6%A0%E5%B7%9D%E8%A5%BF%E8%A1%97105-1%E8%99%9F&query_place_id=ChIJu0WXUG89aTQRkJXXIeSk8xA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "辣",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t223"
+    },
+    {
+      "place_id": "ChIJYTBINP09aTQRYNTezs9LhJg",
+      "name": "牛八寶港式牛肉麵飯牛雜麵飯",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.8,
+      "review_count": 152,
+      "address": "臺中市中區光復里平等街132號",
+      "lat": 24.1429482,
+      "lon": 120.68226439999998,
+      "phone": "04-2225-5233",
+      "hours": "週一至週五 11:00–19:30；週六 10:30–19:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%89%9B%E5%85%AB%E5%AF%B6%E6%B8%AF%E5%BC%8F%E7%89%9B%E8%82%89%E9%BA%B5%E9%A3%AF%E7%89%9B%E9%9B%9C%E9%BA%B5%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%89%E5%BE%A9%E9%87%8C%E5%B9%B3%E7%AD%89%E8%A1%97132%E8%99%9F&query_place_id=ChIJYTBINP09aTQRYNTezs9LhJg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t224"
+    },
+    {
+      "place_id": "ChIJ-VIs6cQ9aTQR6v3FFkM1FZQ",
+      "name": "彼耶諾早午餐",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.8,
+      "review_count": 1963,
+      "address": "臺中市中區大誠里大誠街7號",
+      "lat": 24.144411899999998,
+      "lon": 120.67777470000001,
+      "phone": "04-2229-8058",
+      "hours": "週一至週五 09:00–15:00；週六至週日 08:30–16:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BD%BC%E8%80%B6%E8%AB%BE%E6%97%A9%E5%8D%88%E9%A4%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E8%AA%A0%E9%87%8C%E5%A4%A7%E8%AA%A0%E8%A1%977%E8%99%9F&query_place_id=ChIJ-VIs6cQ9aTQR6v3FFkM1FZQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t225"
+    },
+    {
+      "place_id": "ChIJM96pa0o9aTQRYdoqt-oJ6-Y",
+      "name": "REING CAFE 咖啡廳",
+      "categories": [
+        "咖啡廳",
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.7,
+      "review_count": 1462,
+      "address": "臺中市中區繼光里光復路42-3號2樓",
+      "lat": 24.1407878,
+      "lon": 120.6846448,
+      "phone": "04-2225-0010",
+      "hours": "每日 09:30–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=REING%20CAFE%20%E5%92%96%E5%95%A1%E5%BB%B3%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E7%B9%BC%E5%85%89%E9%87%8C%E5%85%89%E5%BE%A9%E8%B7%AF42-3%E8%99%9F2%E6%A8%93&query_place_id=ChIJM96pa0o9aTQRYdoqt-oJ6-Y",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-26",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t226"
+    },
+    {
+      "place_id": "ChIJT8PRYPg9aTQRuDwfkfiORsM",
+      "name": "EGGChill",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.7,
+      "review_count": 74,
+      "address": "臺中市中區柳川里興中街17-1號",
+      "lat": 24.1429501,
+      "lon": 120.67803540000001,
+      "phone": "09620-399-22",
+      "hours": "週一 10:00–17:00；週二公休；週三至週日 10:00–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=EGGChill%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E8%88%88%E4%B8%AD%E8%A1%9717-1%E8%99%9F&query_place_id=ChIJT8PRYPg9aTQRuDwfkfiORsM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-20",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t227"
+    },
+    {
+      "place_id": "ChIJi-NncvM9aTQRF9dM1vd24AY",
+      "name": "早點 古早味手作粉漿蛋餅",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.6,
+      "review_count": 213,
+      "address": "臺中市中區中華里中山路338號",
+      "lat": 24.1442244,
+      "lon": 120.67605809999998,
+      "phone": null,
+      "hours": "週一公休；週二至週日 06:15–12:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%BB%9E%20%E5%8F%A4%E6%97%A9%E5%91%B3%E6%89%8B%E4%BD%9C%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF338%E8%99%9F&query_place_id=ChIJi-NncvM9aTQRF9dM1vd24AY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t228"
+    },
+    {
+      "place_id": "ChIJR9Ks2TM9aTQR0kw9JriRFCc",
+      "name": "蓁食生活",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 5.0,
+      "review_count": 18,
+      "address": "臺中市中區仁愛街16號旁防火巷口",
+      "lat": 24.1433552,
+      "lon": 120.67647339999999,
+      "phone": "09300-580-05",
+      "hours": "週一至週五 08:30–13:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%93%81%E9%A3%9F%E7%94%9F%E6%B4%BB%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%BB%81%E6%84%9B%E8%A1%9716%E8%99%9F%E6%97%81%E9%98%B2%E7%81%AB%E5%B7%B7%E5%8F%A3&query_place_id=ChIJR9Ks2TM9aTQR0kw9JriRFCc",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-01",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t229"
+    },
+    {
+      "place_id": "ChIJmY8Tmmw9aTQRtlHHiMSXEtk",
+      "name": "平等街光復飯糰",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.6,
+      "review_count": 152,
+      "address": "臺中市中區光復里平等街148號",
+      "lat": 24.1431029,
+      "lon": 120.6825341,
+      "phone": "09186-594-31",
+      "hours": "每日 06:00–11:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E7%AD%89%E8%A1%97%E5%85%89%E5%BE%A9%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%89%E5%BE%A9%E9%87%8C%E5%B9%B3%E7%AD%89%E8%A1%97148%E8%99%9F&query_place_id=ChIJmY8Tmmw9aTQRtlHHiMSXEtk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t230"
+    },
+    {
+      "place_id": "ChIJJ3qkiNk9aTQRHyGYC5O5PUA",
+      "name": "chunli",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
+      "rating": 4.6,
+      "review_count": 107,
+      "address": "臺中市中區大誠街39巷9號",
+      "lat": 24.145335199999998,
+      "lon": 120.67828039999998,
+      "phone": "09658-036-96",
+      "hours": "每日 11:30–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=chunli%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%A4%A7%E8%AA%A0%E8%A1%9739%E5%B7%B79%E8%99%9F&query_place_id=ChIJJ3qkiNk9aTQRHyGYC5O5PUA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t231"
+    },
+    {
+      "place_id": "ChIJp5fvWBQ9aTQR4A-MoaFLQRw",
+      "name": "麥味登 台中站前店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.5,
+      "review_count": 1276,
+      "address": "臺中市中區綠川里建國路155號",
+      "lat": 24.138086899999998,
+      "lon": 120.68507419999999,
+      "phone": "04-2223-3377",
+      "hours": "週一至週二 05:00–12:30；週三公休；週四至週日 05:00–12:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%A5%E5%91%B3%E7%99%BB%20%E5%8F%B0%E4%B8%AD%E7%AB%99%E5%89%8D%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E7%B6%A0%E5%B7%9D%E9%87%8C%E5%BB%BA%E5%9C%8B%E8%B7%AF155%E8%99%9F&query_place_id=ChIJp5fvWBQ9aTQR4A-MoaFLQRw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-25",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t232"
+    },
+    {
+      "place_id": "ChIJicJ1RWw9aTQRdo765JyH12U",
+      "name": "珍味寶早午餐",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.6,
+      "review_count": 55,
+      "address": "臺中市中區柳川里公園路30號",
+      "lat": 24.1452116,
+      "lon": 120.68119,
+      "phone": "09377-148-31",
+      "hours": "每日 05:00–13:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%8D%E5%91%B3%E5%AF%B6%E6%97%A9%E5%8D%88%E9%A4%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E9%87%8C%E5%85%AC%E5%9C%92%E8%B7%AF30%E8%99%9F&query_place_id=ChIJicJ1RWw9aTQRdo765JyH12U",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-11-03",
+      "district": "中區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t233"
+    },
+    {
+      "place_id": "ChIJiWuaazM9aTQRLuL5Mb3n9Ps",
+      "name": "覓郵咖啡MIYO Coffee",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
+      "rating": 4.9,
+      "review_count": 429,
+      "address": "臺中市中區綠川里光復路14號",
+      "lat": 24.140213,
+      "lon": 120.6854549,
+      "phone": "09680-935-95",
+      "hours": "每日 08:30–17:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%A6%93%E9%83%B5%E5%92%96%E5%95%A1MIYO%20Coffee%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E7%B6%A0%E5%B7%9D%E9%87%8C%E5%85%89%E5%BE%A9%E8%B7%AF14%E8%99%9F&query_place_id=ChIJiWuaazM9aTQRLuL5Mb3n9Ps",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t234"
+    },
+    {
+      "place_id": "ChIJK2JYdFE9aTQRSA-b6YOWVr4",
+      "name": "川流島心",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 171,
+      "address": "臺中市中區綠川里建國路127號",
+      "lat": 24.1376684,
+      "lon": 120.68418709999999,
+      "phone": "04-2225-0062",
+      "hours": "週一公休；週二至週日 11:00–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "javelin_public_store_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E6%B5%81%E5%B3%B6%E5%BF%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E7%B6%A0%E5%B7%9D%E9%87%8C%E5%BB%BA%E5%9C%8B%E8%B7%AF127%E8%99%9F&query_place_id=ChIJK2JYdFE9aTQRSA-b6YOWVr4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Javelin 公開店家頁所載 Google 地圖資料；未自行推估這些欄位。",
+      "maps_updated": "2026-12-03",
+      "district": "中區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "zhong",
+      "id": "t235"
     }
   ]
 }

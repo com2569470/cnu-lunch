@@ -83,6 +83,7 @@ select, input[type="search"] { border-radius: 10px; border: 1px solid #cdd9cd; c
 .badges { display: flex; flex-wrap: wrap; gap: 5px; }
 .badges span, .rank { background: var(--mint); color: var(--green); border-radius: 8px; padding: 2px 7px; font-size: .8rem; font-weight: 750; }
 .badges.tags span { background: #fbf0ed; color: #884052; }
+.badges span.wanted-badge { background: #fff4d6; color: #92400e; }
 .rank { background: var(--cream); }
 .stats { font-weight: 730; font-size: .91rem; }
 .detail, .reasons { font-size: .9rem; color: var(--muted); }
