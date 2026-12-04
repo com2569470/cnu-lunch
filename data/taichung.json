@@ -42,25 +42,25 @@
       {
         "id": "shengang",
         "name": "神岡區",
-        "lat": 24.253381,
-        "lon": 120.683166,
-        "n": 33,
+        "lat": 24.253316,
+        "lon": 120.681548,
+        "n": 51,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
         "id": "fengyuan",
         "name": "豐原區",
-        "lat": 24.251817,
-        "lon": 120.720384,
-        "n": 45,
+        "lat": 24.251661,
+        "lon": 120.720031,
+        "n": 70,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
         "id": "daya",
         "name": "大雅區",
-        "lat": 24.224773,
-        "lon": 120.650113,
-        "n": 33,
+        "lat": 24.225512,
+        "lon": 120.648923,
+        "n": 58,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
@@ -144,9 +144,9 @@
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       }
     ],
-    "collected_at": "2026-12-03",
+    "collected_at": "2026-12-04",
     "timezone": "Asia/Taipei",
-    "count": 480,
+    "count": 548,
     "notes": [
       "範圍：台中市中區、北屯區、神岡區、豐原區、大雅區、清水區、沙鹿區、太平區、大里區、潭子區、烏日區、后里區、大甲區、霧峰區、梧棲區。",
       "收錄條件：評分 ≥ 4.0、Google 評論數 ≥ 10、營運中、有店址層級座標、地址在這四區。每區以 40–60 家為目標；不足時符合條件的全部收錄，不自行補座標。",
@@ -159,7 +159,8 @@
       "未列入便利商店與超市，以及整座夜市 POI。",
       "2026-12-03 小幅擴充：補上先前因各區家數上限未收入、但 Javelin 完整公開頁已確認營運中且有座標與營業時間的店家（以北屯為主）。",
       "2026-12-03 擴充原台中市區：中區、東區、南區、西區、北區、西屯區、南屯區。來源同樣是 Javelin 公開完整店家頁所載 Google 地圖資料；只收營運中、評分 ≥ 4.0、評論 ≥ 10、有店址座標與營業時間的店，每區目標約 30–40 家，不自行補座標。",
-      "2026-12-03 擴充台中各大區：清水、沙鹿、太平、大里、潭子、烏日（順利時含后里、大甲、霧峰、梧棲）。來源是 Google 地圖公開店家頁（店名、店址、座標、評分、評論數、電話、營業時間）；只收營運中、評分 ≥ 4.0、評論 ≥ 10、有店址座標與營業時間的店，每區目標約 15–25 家，未滿 8 家的區暫不開手動選區。不自行補座標。"
+      "2026-12-03 擴充台中各大區：清水、沙鹿、太平、大里、潭子、烏日（順利時含后里、大甲、霧峰、梧棲）。來源是 Google 地圖公開店家頁（店名、店址、座標、評分、評論數、電話、營業時間）；只收營運中、評分 ≥ 4.0、評論 ≥ 10、有店址座標與營業時間的店，每區目標約 15–25 家，未滿 8 家的區暫不開手動選區。不自行補座標。",
+      "2026-12-04 補神岡、豐原、大雅各至多 25 家新店（來源為 Google 地圖公開店家頁，條件同前）；價位等級與菜單備註只在查得到時才填，查不到維持「未知」。"
     ]
   },
   "restaurants": [
@@ -14202,8 +14203,8 @@
         "小吃"
       ],
       "javelin_category": "中式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.4,
       "review_count": 243,
       "address": "臺中市清水區南寧里清水街37號",
@@ -14217,7 +14218,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%B3%89%E5%B0%8F%E5%90%83%E9%83%A8%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E5%8D%97%E5%AF%A7%E9%87%8C%E6%B8%85%E6%B0%B4%E8%A1%9737%E8%99%9F&query_place_id=ChIJTXuoyn8UaTQR88gXYobHPVk",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14252,7 +14253,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t236"
+      "id": "t236",
+      "menu_note": "乾麵、冬粉40，各式湯45–50，豬腳湯70，小菜60"
     },
     {
       "place_id": "ChIJFxMQMb4VaTQRpkQFJMHQmDQ",
@@ -14261,8 +14263,8 @@
         "素食"
       ],
       "javelin_category": "素食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
       "rating": 5,
       "review_count": 302,
       "address": "臺中市清水區西社里海濱路169-5號",
@@ -14276,7 +14278,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8C%E5%BF%83%E8%94%AC%E9%A3%9F%E9%A4%A8%28%E7%A7%81%E5%BB%9A%E6%96%99%E7%90%86%EF%BC%8C%E6%9C%80%E5%B0%91%E9%9C%80%E6%8F%90%E5%89%8D%E4%B8%80%E6%97%A5%E9%A0%90%E8%A8%82%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E8%A5%BF%E7%A4%BE%E9%87%8C%E6%B5%B7%E6%BF%B1%E8%B7%AF169-5%E8%99%9F&query_place_id=ChIJFxMQMb4VaTQRpkQFJMHQmDQ",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14318,8 +14320,8 @@
         "小吃"
       ],
       "javelin_category": "小吃麵食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 5,
       "review_count": 173,
       "address": "臺中市清水區北寧里北寧街21號",
@@ -14333,7 +14335,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%AA%A0%E8%94%A5%E9%A4%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E5%8C%97%E5%AF%A7%E9%87%8C%E5%8C%97%E5%AF%A7%E8%A1%9721%E8%99%9F&query_place_id=ChIJaTbBJQATaTQRXNSASORzGlo",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14383,8 +14385,8 @@
         "中式"
       ],
       "javelin_category": "小吃麵食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
       "rating": 4.9,
       "review_count": 2466,
       "address": "臺中市清水區高西里美堤街202巷1-2號",
@@ -14398,7 +14400,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9A%B1%E5%9C%92%7C%E7%84%A1%E5%91%B3%E7%B2%BE%E7%89%9B%E8%82%89%E9%BA%B5%E4%B8%A8%E6%95%B4%E5%B0%BE%E9%B0%BB%E9%AD%9A%E9%A3%AF%7C%E6%B5%B7%E5%91%B3%E5%B0%8F%E5%8D%B7%E9%BA%B5%E7%B7%9A%7C%E7%84%A1%E5%88%BA%E8%99%B1%E7%9B%AE%E9%AD%9A%E9%BA%B5%E7%B7%9A%7C%E8%B6%85%E5%AB%A9%E7%95%B6%E6%AD%B8%E9%B4%A8%E9%BA%B5%E7%B7%9A%E4%B8%A8%E8%B6%85%E5%A4%A7%E9%9A%BB%E9%AE%AE%E8%9D%A6%E9%A4%9B%E9%A3%A9%E9%BA%B5%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E9%AB%98%E8%A5%BF%E9%87%8C%E7%BE%8E%E5%A0%A4%E8%A1%97202%E5%B7%B71-2%E8%99%9F&query_place_id=ChIJKwwgmS0TaTQR-YnACA-ycG0",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14440,7 +14442,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t239"
+      "id": "t239",
+      "menu_note": "招牌御品牛肉麵250、鮮蝦餛飩麵200、鰻魚飯套餐450"
     },
     {
       "place_id": "ChIJD1RCPgAVaTQRQbHRkL0FBxQ",
@@ -14449,8 +14452,8 @@
         "日式"
       ],
       "javelin_category": "火鍋燒烤",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
       "rating": 4.9,
       "review_count": 1314,
       "address": "臺中市清水區槺榔里港都路330號",
@@ -14464,7 +14467,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%82%AD%E7%81%AB%E4%BF%B1%E6%A8%82%E9%83%A8%20%E6%A2%A7%E6%A3%B2%E5%BA%97%20Charcoal%20BBQ%20Club%EF%BC%88%E6%9C%80%E5%BE%8C%E6%94%B6%E5%AE%A221%3A30%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%A7%BA%E6%A6%94%E9%87%8C%E6%B8%AF%E9%83%BD%E8%B7%AF330%E8%99%9F&query_place_id=ChIJD1RCPgAVaTQRQbHRkL0FBxQ",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [],
@@ -14509,8 +14512,8 @@
         "小吃"
       ],
       "javelin_category": "日式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
       "rating": 4.9,
       "review_count": 749,
       "address": "臺中市清水區南寧里中山路279號",
@@ -14524,7 +14527,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%8C%A1%E5%8C%A1%E6%8B%89%E9%BA%B5%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E6%B8%85%E6%B0%B4%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E5%8D%97%E5%AF%A7%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF279%E8%99%9F&query_place_id=ChIJlyrf4CUVaTQRrbDGkDmJApU",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14572,8 +14575,8 @@
         "小吃"
       ],
       "javelin_category": "小吃麵食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 244,
       "address": "臺中市清水區北寧里中山路256號",
@@ -14587,7 +14590,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%89%8B%E5%8C%85%E4%BC%B4%E7%88%86%E6%BC%BF%E6%B9%AF%E5%8C%85%E8%92%B8%E9%A4%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E5%8C%97%E5%AF%A7%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF256%E8%99%9F&query_place_id=ChIJg6bKZ-ITaTQRBGOPQ1fZ074",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14622,7 +14625,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t242"
+      "id": "t242",
+      "menu_note": "鮮肉湯包90、豬肉蒸餃90、蒸肉圓45、酸辣湯飯95"
     },
     {
       "place_id": "ChIJr6lZdLkVaTQRsH92juU5-OQ",
@@ -14631,8 +14635,8 @@
         "小吃"
       ],
       "javelin_category": "小吃麵食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 199,
       "address": "臺中市清水區槺榔里港都路328-5號",
@@ -14646,7 +14650,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%AC%A6%E5%AE%B6%E4%B8%8A%E6%B5%B7%E9%8D%8B%E8%B2%BC%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%A7%BA%E6%A6%94%E9%87%8C%E6%B8%AF%E9%83%BD%E8%B7%AF328-5%E8%99%9F&query_place_id=ChIJr6lZdLkVaTQRsH92juU5-OQ",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14755,8 +14759,8 @@
         "咖啡廳"
       ],
       "javelin_category": "咖啡甜點",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 608,
       "address": "臺中市清水區美堤街202號巷1-1號",
@@ -14770,7 +14774,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%A0%A4%E8%8A%8B%E5%9C%93%E5%86%B0%7CCOFFEE%7C%E5%90%84%E5%BC%8F%E6%89%8B%E6%90%96%E9%A3%B2%7C%E5%90%84%E5%BC%8F%E9%AE%AE%E5%A5%B6%E9%A3%B2%7C%E5%90%84%E5%BC%8F%E5%86%B0%E8%8C%B6%E9%A3%B2%7C%E7%B4%94%E6%89%8B%E5%B7%A5%E8%8A%8B%E5%9C%93%E7%84%A1%E9%A6%99%E7%B2%BE%E8%89%B2%E7%B4%A0%E4%B8%8D%E6%98%AF%E5%B7%A5%E5%BB%A0%E5%81%9A%E7%9A%84%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E7%BE%8E%E5%A0%A4%E8%A1%97202%E8%99%9F%E5%B7%B71-1%E8%99%9F&query_place_id=ChIJoQDG0AQTaTQRZAeteupDD-E",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14807,7 +14811,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t245"
+      "id": "t245",
+      "menu_note": "手搖茶飲約50–70，咖啡90–130"
     },
     {
       "place_id": "ChIJByauPrkVaTQR5Y4Jj4VsBOw",
@@ -14818,8 +14823,8 @@
         "咖啡廳"
       ],
       "javelin_category": "咖啡甜點",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 481,
       "address": "臺中市清水區港新三路32號",
@@ -14833,7 +14838,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=SIMO%20coffee%20roasters%20%E6%98%94%E5%A2%A8%E5%92%96%E5%95%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%B8%AF%E6%96%B0%E4%B8%89%E8%B7%AF32%E8%99%9F&query_place_id=ChIJByauPrkVaTQR5Y4Jj4VsBOw",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14879,8 +14884,8 @@
         "美式"
       ],
       "javelin_category": "西式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.8,
       "review_count": 1265,
       "address": "臺中市清水區中興里光復街25號號",
@@ -14894,7 +14899,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=MK%E7%BE%A9%E5%BC%8F%E5%BB%9A%E5%9D%8A-%E6%B8%85%E6%B0%B4%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E4%B8%AD%E8%88%88%E9%87%8C%E5%85%89%E5%BE%A9%E8%A1%9725%E8%99%9F%E8%99%9F&query_place_id=ChIJr9Lqn38UaTQRcP7T1d99OLY",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14939,8 +14944,8 @@
         "中式"
       ],
       "javelin_category": "中式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.8,
       "review_count": 1365,
       "address": "臺中市清水區文昌里光復街90號",
@@ -14954,7 +14959,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E9%98%BF%E5%A7%A8%E6%BB%B7%E8%82%89%E9%A3%AF%EF%BC%88%E6%B8%85%E6%B0%B4%E5%BA%97%29%E8%92%B8%E8%9B%8B%E6%BB%B7%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%96%87%E6%98%8C%E9%87%8C%E5%85%89%E5%BE%A9%E8%A1%9790%E8%99%9F&query_place_id=ChIJJTovjt8VaTQRsOVyAV9Np7k",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -14988,7 +14993,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t248"
+      "id": "t248",
+      "menu_note": "滷肉飯小45大55、蒸蛋滷肉飯75、便當95起"
     },
     {
       "place_id": "ChIJ67zyiowVaTQRYtk0gKvjOW0",
@@ -14997,8 +15003,8 @@
         "小吃"
       ],
       "javelin_category": "其他餐飲",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$$",
+      "price_display": "$$$（中等）",
       "rating": 4.7,
       "review_count": 287,
       "address": "臺中市清水區鰲峰里鰲海路59號",
@@ -15012,7 +15018,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E4%B8%80%E8%89%B8%E5%A0%82%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E9%B0%B2%E5%B3%B0%E9%87%8C%E9%B0%B2%E6%B5%B7%E8%B7%AF59%E8%99%9F&query_place_id=ChIJ67zyiowVaTQRYtk0gKvjOW0",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15054,8 +15060,8 @@
         "便當"
       ],
       "javelin_category": "西式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 82,
       "address": "臺中市清水區文昌里文昌街84號",
@@ -15069,7 +15075,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=D%E5%8D%A1%E8%BC%95%E9%A3%9F%E9%A4%90%E7%9B%92%E6%B8%85%E6%B0%B4%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%96%87%E6%98%8C%E9%87%8C%E6%96%87%E6%98%8C%E8%A1%9784%E8%99%9F&query_place_id=ChIJ2bSsCwAVaTQRts6JtkzyBJQ",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15114,8 +15120,8 @@
         "火鍋"
       ],
       "javelin_category": "火鍋燒烤",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.7,
       "review_count": 154,
       "address": "臺中市清水區清水里中山路86-2號",
@@ -15129,7 +15135,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%9B%B2Each%E5%B0%8F%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%B8%85%E6%B0%B4%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF86-2%E8%99%9F&query_place_id=ChIJ2UDHMKIVaTQRMhY9wVZeNwo",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15173,8 +15179,8 @@
         "中式"
       ],
       "javelin_category": "中式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.7,
       "review_count": 136,
       "address": "臺中市清水區下湳里中山路496-21號",
@@ -15188,7 +15194,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%99%E6%B9%AF%E5%8C%85%E6%89%8B%E4%BD%9C%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E4%B8%8B%E6%B9%B3%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF496-21%E8%99%9F&query_place_id=ChIJvbbfjlcTaTQRmxZuLX3OQCU",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15224,7 +15230,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t252"
+      "id": "t252",
+      "menu_note": "湯包90、港式蘿蔔糕170、豆漿20、紅茶15"
     },
     {
       "place_id": "ChIJfT1MM18VaTQR3fjV2LGoNt8",
@@ -15233,8 +15240,8 @@
         "小吃"
       ],
       "javelin_category": "其他餐飲",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.8,
       "review_count": 68,
       "address": "臺中市清水區文昌里光復街31號",
@@ -15248,7 +15255,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%AD%E6%A8%82%E4%BE%86%E4%BA%86%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E6%96%87%E6%98%8C%E9%87%8C%E5%85%89%E5%BE%A9%E8%A1%9731%E8%99%9F&query_place_id=ChIJfT1MM18VaTQR3fjV2LGoNt8",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15290,8 +15297,8 @@
         "小吃"
       ],
       "javelin_category": "素食",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 123,
       "address": "臺中市清水區中華路426號",
@@ -15305,7 +15312,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%92%B8%E7%A5%9E%E5%A5%B3%20%EF%BC%88%E7%B4%85%E9%BA%B4%E9%BA%BB%E8%BE%A3%E9%B4%A8%E8%A1%80%E8%87%AD%E8%B1%86%E8%85%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF426%E8%99%9F&query_place_id=ChIJkfcudLUVaTQR5cm1pkize3Y",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15341,7 +15348,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "qingshui",
-      "id": "t254"
+      "id": "t254",
+      "menu_note": "鴨血煲75–95、豬/牛肉現煮麵80–100、鴨血臭豆腐90–110"
     },
     {
       "place_id": "ChIJZdm6LWATaTQRtolBcZCYMfU",
@@ -15350,8 +15358,8 @@
         "日式"
       ],
       "javelin_category": "日式料理",
-      "price_level": null,
-      "price_display": "未知",
+      "price_level": "$$",
+      "price_display": "$$（平價）",
       "rating": 4.9,
       "review_count": 165,
       "address": "臺中市清水區高西里高美路748號",
@@ -15365,7 +15373,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E7%BE%8E%E6%BF%95%E5%9C%B0%20-%20%E7%A6%8F%E7%A6%8F%E5%A0%82%E3%80%8A%E6%97%A5%E5%BC%8F%E9%97%9C%E6%9D%B1%E7%85%AE%E2%80%A7%E5%BD%A9%E8%99%B9%E5%88%A8%E5%86%B0%E3%80%8B%E7%87%88%E5%A1%94%E5%BA%97%20%C3%97%20%E6%B5%B7%E7%B7%9A%E5%B0%91%E5%A5%B3%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%8D%80%E9%AB%98%E8%A5%BF%E9%87%8C%E9%AB%98%E7%BE%8E%E8%B7%AF748%E8%99%9F&query_place_id=ChIJZdm6LWATaTQRtolBcZCYMfU",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。價位等級引自 Javelin 公開店家頁所載 Google 價位等級。",
       "maps_updated": "2026-12-04",
       "district": "清水區",
       "flavors": [
@@ -15979,7 +15987,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%8B%8E%E8%8C%B6Lin%20Cha%20%E5%8F%B0%E4%B8%AD%E6%B2%99%E9%B9%BF%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E8%88%88%E4%BB%81%E9%87%8C%E9%8E%AE%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5629%E8%99%9F&query_place_id=ChIJF1yw0KIVaTQRqajJa3foZ2Y",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "沙鹿區",
       "flavors": [
@@ -16016,7 +16024,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "shalu",
-      "id": "t265"
+      "id": "t265",
+      "menu_note": "好茶30–50、奶茶45–75、果汁45–65"
     },
     {
       "place_id": "ChIJpQykdngVaTQRVXeS6dDZ53U",
@@ -16042,7 +16051,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%83%8F%E9%BE%8D%E9%BA%B5%E6%89%80%20%E6%B2%99%E9%B9%BF%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E5%8C%97%E5%8B%A2%E9%87%8C%E5%8C%97%E5%8B%A2%E6%9D%B1%E8%B7%AF513%E8%99%9F%E4%B9%8B1&query_place_id=ChIJpQykdngVaTQRVXeS6dDZ53U",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "沙鹿區",
       "flavors": [
@@ -16081,7 +16090,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "shalu",
-      "id": "t266"
+      "id": "t266",
+      "menu_note": "乾烏龍麵99–129、醬燒洋蔥丼飯119–129（附清湯）"
     },
     {
       "place_id": "ChIJJ1TeW_cVaTQRmlrSUkMakFw",
@@ -16350,7 +16360,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%BE%84%E6%9F%9A%E7%B4%A0%E9%A3%9F%E6%B5%B7%E8%8B%94%E9%A3%AF%E6%8D%B2%EF%BC%88%E5%85%AC%E4%BC%91%E6%97%A5%E5%85%AC%E5%91%8A%E8%87%89%E6%9B%B8%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%87%91%E6%98%9F%E3%84%A7%E5%B7%B740-1%E8%99%9F&query_place_id=ChIJ7-5MGEMVaTQRZQWCOTqI6LE",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "沙鹿區",
       "flavors": [
@@ -16387,7 +16397,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "shalu",
-      "id": "t271"
+      "id": "t271",
+      "menu_note": "素食海苔飯捲45–75，豆漿20、紅茶／奶茶15"
     },
     {
       "place_id": "ChIJm69ik6UVaTQRP6BBdvs_gKA",
@@ -17554,7 +17565,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%9F%8E%E4%BA%AB%E6%B3%B0%E9%A3%9F-%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E5%A4%AA%E5%B9%B3%E9%87%8C%E6%B0%B8%E8%B1%90%E8%B7%AF265%E8%99%9F&query_place_id=ChIJc9RIWX49aTQRz29e9qLiLGc",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "太平區",
       "flavors": [
@@ -17588,7 +17599,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "taiping",
-      "id": "t291"
+      "id": "t291",
+      "menu_note": "泰式單點約150–330，單人套餐239–279"
     },
     {
       "place_id": "ChIJEQWeAL4ZaTQRl_0_981IjG0",
@@ -18360,7 +18372,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AC%E9%A3%AF%20%E5%8D%97%E6%B4%8B%E6%96%99%E7%A0%94%E6%89%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E5%9D%AA%E6%9E%97%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B532%E5%B7%B726%E8%99%9F&query_place_id=ChIJS0miL1AjaTQRslEmlq_HSww",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "太平區",
       "flavors": [
@@ -18395,7 +18407,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "taiping",
-      "id": "t304"
+      "id": "t304",
+      "menu_note": "海南雞腿飯150、海南雞飯140、咖哩叻沙麵120–140"
     },
     {
       "place_id": "ChIJ31pr8h0jaTQRo4ZUcwfY8Js",
@@ -18540,7 +18553,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%A3%E8%A8%A3%E7%A7%98%E8%97%8F%E9%8D%8B%E7%89%A9-%E5%AE%9C%E6%98%8C%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E5%AE%9C%E6%98%8C%E9%87%8C%E5%AE%9C%E6%98%8C%E8%B7%AF566%E8%99%9F&query_place_id=ChIJMUDKF5AjaTQRdaJvY26CYik",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "太平區",
       "flavors": [
@@ -18577,7 +18590,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "taiping",
-      "id": "t307"
+      "id": "t307",
+      "menu_note": "一人鍋198–238（加料+39起），小食20–118"
     },
     {
       "place_id": "ChIJ7dC7ZCUjaTQRhuymdbKEBSk",
@@ -18601,7 +18615,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B8%82%E4%BB%94%E5%8F%A3%E7%81%AB%E9%8D%8B%20%E7%BE%8A%E8%82%89%E7%88%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E6%9D%B1%E5%B9%B3%E9%87%8C%E6%9D%B1%E5%B9%B3%E8%B7%AF516%E8%99%9F&query_place_id=ChIJ7dC7ZCUjaTQRhuymdbKEBSk",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "太平區",
       "flavors": [
@@ -18636,7 +18650,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "taiping",
-      "id": "t308"
+      "id": "t308",
+      "menu_note": "滷肉飯小40大50、滷肉乾麵30–40、羊肉爐450"
     },
     {
       "place_id": "ChIJ1YdkrOsjaTQRCeB-0TJlrzs",
@@ -18717,7 +18732,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%92%99%E7%89%9B%E9%A0%82%E7%B4%9A%E9%BA%BB%E8%BE%A3%E9%8D%8B%E3%80%8A%E7%83%A4%E3%80%8B%E5%8F%B0%E4%B8%AD%E5%A4%A7%E9%87%8C%E5%BA%97%EF%BC%88%E4%BA%8C%E4%BB%A3%E5%BA%97%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E6%9D%B1%E6%B9%96%E9%87%8C%E4%B8%AD%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5155-1%E8%99%9F&query_place_id=ChIJrUf4cQA9aTQRp7XRlkk77rY",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -18754,7 +18769,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t310"
+      "id": "t310",
+      "menu_note": "火鍋燒烤吃到飽：頂級799、豪華999（另加一成服務費）"
     },
     {
       "place_id": "ChIJX6IplyE9aTQRbkHQf_E0LQ0",
@@ -18845,7 +18861,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%A5%E6%97%A5%E6%BB%BF%E6%B8%AF%E5%BC%8F%E9%BB%9E%E5%BF%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E6%9D%B1%E8%88%88%E9%87%8C%E6%B0%B8%E8%88%88%E8%B7%AF145%E8%99%9F&query_place_id=ChIJI5UdUFo9aTQROBsc5aIEMpA",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -18880,7 +18896,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t312"
+      "id": "t312",
+      "menu_note": "燒賣20–25／顆、流沙包30／顆、鮮肉小湯包65、腸粉60–100"
     },
     {
       "place_id": "ChIJ6-WMNoA9aTQRS0T3F_Jiitc",
@@ -18911,7 +18928,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=AcornCake%26CafeFood%C2%B0%E7%94%9F%E6%97%A5%E8%9B%8B%E7%B3%95.%E7%94%9C%E9%BB%9E%E7%A6%AE%E7%9B%92.%E5%AE%A2%E8%A3%BD%E8%9B%8B%E7%B3%95%EF%BD%9C%E5%8D%88%E8%8C%B6%E8%81%9A%E6%9C%83%E9%A4%90%E5%BB%B3.%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5.%E7%87%89%E9%A3%AF.%E5%92%96%E5%93%A9%E9%A3%AF%EF%BD%9C%E5%A4%96%E7%87%B4%E5%8C%85%E5%A0%B4%E6%8A%93%E5%91%A8%E6%B4%BB%E5%8B%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E6%96%B0%E9%87%8C%E9%87%8C%E6%96%B0%E8%88%88%E8%B7%AF100%E8%99%9F%E4%B9%8B1&query_place_id=ChIJ6-WMNoA9aTQRS0T3F_Jiitc",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -18955,7 +18972,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t313"
+      "id": "t313",
+      "menu_note": "組合套餐：甜點200、可頌200、主食250（低消每人100）"
     },
     {
       "place_id": "ChIJHdUW6649aTQRxI1UA8vu3C8",
@@ -19110,7 +19128,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%88%E5%92%96%E5%95%A1%20Bright%20Caf%C3%A9%EF%BC%88%E6%9C%80%E5%BE%8C%E9%BB%9E%E9%A4%90%E6%99%82%E9%96%93%E7%82%BA%E5%89%8D%E5%8D%8A%E5%B0%8F%E6%99%82%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E6%9D%B1%E6%B9%96%E9%87%8C%E6%B3%89%E6%B0%B4%E8%A1%97113%E8%99%9F&query_place_id=ChIJ_TN7NbM9aTQRJOHEadRbhTk",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -19149,7 +19167,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t316"
+      "id": "t316",
+      "menu_note": "單品手沖咖啡140–280"
     },
     {
       "place_id": "ChIJizTlZrg9aTQRtfCusGAT9RU",
@@ -19294,7 +19313,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%9B%8A%E6%B3%B0%E5%86%B0%E6%B7%87%E6%B7%8B%20Yi%20Tai%20Ice%20cream%20%28%E5%86%B0%E6%B7%87%E6%B7%8B%20%7C%20%E5%86%B0%E6%A3%92%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5140%E5%B7%B77%E8%99%9F&query_place_id=ChIJobCDP-w9aTQRkivcgC_wUjg",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -19337,7 +19356,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t319"
+      "id": "t319",
+      "menu_note": "冰淇淋口味價35–80（紅豆、芋頭、牛奶35，榴槤60，開心果80）"
     },
     {
       "place_id": "ChIJSchq58I9aTQRjeEIj7aiJk8",
@@ -19598,7 +19618,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%8B%B1%E7%9A%84%E5%BA%97%EF%BD%9C%E6%AD%A3%E5%AE%97%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%EF%BD%9C%E7%82%B8%E6%98%A5%E6%8D%B2%EF%BD%9C%E7%B1%B3%E7%B7%9A%EF%BD%9C%E5%86%AC%E7%B2%89%EF%BD%9C%E7%89%9B%E8%82%89%E6%B9%AF%EF%BD%9CQ%E5%BD%88%E9%9B%9E%E8%82%89%E6%B9%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%A1%97%E5%9F%8E%E8%B7%AF710%E8%99%9F&query_place_id=ChIJAXozRCo9aTQRiJAlRWi53Yo",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -19639,7 +19659,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t324"
+      "id": "t324",
+      "menu_note": "越式河粉／米線110–180、泡麵110–130、春捲100"
     },
     {
       "place_id": "ChIJk3BlNhw9aTQRgbpV9ozxcDU",
@@ -19665,7 +19686,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=SP%E5%A4%8F%E5%B8%95%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E5%A4%A7%E9%87%8C%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E9%95%B7%E6%A6%AE%E9%87%8C%E6%9D%B1%E6%A6%AE%E8%B7%AF189%E8%99%9F&query_place_id=ChIJk3BlNhw9aTQRgbpV9ozxcDU",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -19702,7 +19723,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t325"
+      "id": "t325",
+      "menu_note": "三人套餐特價1199（含湯、沙拉、主餐、甜點、飲品）"
     },
     {
       "place_id": "ChIJrVybL9I9aTQRc0CZIg3qu1k",
@@ -19786,7 +19808,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AC%E5%85%AB%E4%B8%BC%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%9C%8B%E5%85%89%E9%87%8C%E7%9B%8A%E6%B0%91%E8%B7%AF%E4%BA%8C%E6%AE%B5177%E8%99%9F&query_place_id=ChIJeVyNVgA9aTQRWxsP25fYJ58",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -19824,7 +19846,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t327"
+      "id": "t327",
+      "menu_note": "丼飯約130–780、握壽司60–420、刺身150–990"
     },
     {
       "place_id": "ChIJ9bHT46g9aTQR66r5yT_qbJI",
@@ -20092,7 +20115,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%82%A5%E9%A3%9F%E5%A0%82%E9%80%B1%E6%97%A5%EF%BC%8C%E9%80%B1%E4%B8%80%E5%BA%97%E4%BC%91%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E7%A5%A5%E8%88%88%E9%87%8C%E4%B8%AD%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5783-3%E8%99%9F&query_place_id=ChIJgcSwvS09aTQRrztxBLgOzHw",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大里區",
       "flavors": [
@@ -20125,7 +20148,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dali",
-      "id": "t332"
+      "id": "t332",
+      "menu_note": "肉燥乾麵、肉燥飯50，水餃10顆70，小火鍋140–160"
     },
     {
       "place_id": "ChIJJyVTIdM9aTQR7lKzjJywYgM",
@@ -20331,7 +20355,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%90%89%E7%B1%A4PLUS%2B%20%E9%BA%BB%E8%BE%A3%E4%B8%B2%E4%B8%B2%E9%8D%8B%20%E6%BD%AD%E5%AD%90%E6%97%97%E8%89%A6%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E7%A6%8F%E4%BB%81%E9%87%8C%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B511%E8%99%9F&query_place_id=ChIJAS2Ye3kXaTQRrec_pRBVJXI",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "潭子區",
       "flavors": [
@@ -20370,7 +20394,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "tanzi",
-      "id": "t336"
+      "id": "t336",
+      "menu_note": "串串鍋選鍋288起，招牌菜108–468，生啤酒109／杯"
     },
     {
       "place_id": "ChIJG60h3-sXaTQRJ-3GkZ_aOtc",
@@ -20453,7 +20478,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=BO%E7%86%8A%E6%A3%AE%E6%9E%97%E9%87%8E%E9%A4%90%EF%BC%88%E5%AF%B6%E7%86%8A%E6%BC%81%E6%A8%82%E7%A2%BC%E9%A0%AD%E8%A6%AA%E5%AD%90%E9%A4%90%E5%BB%B3%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E6%BD%AD%E7%A7%80%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%89%E6%AE%B511%E8%99%9F1%E6%A8%93&query_place_id=ChIJD4mB5TsXaTQRpYGcQiUILdY",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "潭子區",
       "flavors": [
@@ -20489,7 +20514,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "tanzi",
-      "id": "t338"
+      "id": "t338",
+      "menu_note": "主食飯麵約285–300，輕食炸物65–185，雞蛋糕70–80"
     },
     {
       "place_id": "ChIJwwizFwEXaTQRCMG8ZAp5vLM",
@@ -21180,7 +21206,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%20%E8%82%89%E7%BE%B9%E9%A3%AF%E9%BA%B5%E6%89%8B%E5%B7%A5%E6%B0%B4%E9%A4%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E6%BD%AD%E9%99%BD%E9%87%8C%E8%88%88%E8%8F%AF%E4%B8%80%E8%B7%AF175%E8%99%9F&query_place_id=ChIJUd-wNXoXaTQR8Em-5TxVy-Y",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "潭子區",
       "flavors": [
@@ -21218,7 +21244,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "tanzi",
-      "id": "t350"
+      "id": "t350",
+      "menu_note": "肉燥飯40／55、肉羹湯75／95、手工水餃每顆7元"
     },
     {
       "place_id": "ChIJ12pzTB4XaTQRE-Zk5ju-ds0",
@@ -21303,7 +21330,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%99%E7%93%A6%E8%BF%AA%E6%89%93%E6%8B%8BSawatdeekapow%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5352-1%E8%99%9F6D&query_place_id=ChIJ8edwgFYXaTQRINNp2Qh-vao",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "潭子區",
       "flavors": [
@@ -21337,7 +21364,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "tanzi",
-      "id": "t352"
+      "id": "t352",
+      "menu_note": "打拋150–200（附飯蛋）、炒飯120–180、酸辣湯150–180"
     },
     {
       "place_id": "ChIJL5wWQYoXaTQRqEBI19vcBZA",
@@ -22503,7 +22531,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E7%BE%BD%E9%A5%8C%E5%B9%B3%E5%83%B9%E9%90%B5%E6%9D%BF%E7%87%92%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%83%8F%E6%97%A5%E5%8D%80%E6%BA%AA%E5%9F%A7%E9%87%8C%E6%BA%AA%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5326%E8%99%9F&query_place_id=ChIJ7ye7Sio7aTQR-GG36pzuT6s",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "烏日區",
       "flavors": [],
@@ -22537,7 +22565,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wuri",
-      "id": "t372"
+      "id": "t372",
+      "menu_note": "鐵板套餐約150–340（附白飯、青菜）"
     },
     {
       "place_id": "ChIJ5ziWOw8_aTQRSb1uf-_6o8g",
@@ -22682,7 +22711,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B6%BC%E8%B6%8A%E8%B6%8A%E5%BC%8F%E6%96%99%E7%90%86-%E7%83%8F%E6%97%A5%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%83%8F%E6%97%A5%E5%8D%80%E6%A6%AE%E6%B3%89%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%89%E6%AE%B5805%E8%99%9F&query_place_id=ChIJ7VwNcwA_aTQRoujOfZ-yhLI",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "烏日區",
       "flavors": [
@@ -22720,7 +22749,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wuri",
-      "id": "t375"
+      "id": "t375",
+      "menu_note": "咖哩雞肉飯、烤肉飯140–150、炸春捲110、飲品50–75"
     },
     {
       "place_id": "ChIJW-ESmbU9aTQROG0RWHyNVi0",
@@ -22744,7 +22774,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%A3%AE%E9%A3%9F%E7%A0%94%E9%A4%A8%EF%BC%88%E9%80%B1%E4%B8%80%E5%8F%8A%E5%BD%88%E6%80%A7%E5%BA%97%E4%BC%91%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%83%8F%E6%97%A5%E5%8D%80%E7%83%8F%E6%97%A5%E9%87%8C%E5%85%AC%E5%9C%92%E8%B7%AF71%E8%99%9F&query_place_id=ChIJW-ESmbU9aTQROG0RWHyNVi0",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "烏日區",
       "flavors": [
@@ -22779,7 +22809,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wuri",
-      "id": "t376"
+      "id": "t376",
+      "menu_note": "冷凍熟食：舒肥雞胸100／片、紅酒燉牛頰260／包、法式雞湯150／包"
     },
     {
       "place_id": "ChIJSQskYwA_aTQRoA5xHvNUu3o",
@@ -23898,7 +23929,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%94%AC%E9%A6%99%E5%9B%9B%E6%BA%A2-%E8%94%AC%E9%A3%9F%E7%82%B8%E7%89%A9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E5%8E%9A%E9%87%8C%E9%87%8C%E7%94%B2%E5%90%8E%E8%B7%AF%E4%B8%80%E6%AE%B5548%E8%99%9F&query_place_id=ChIJEayaLUkbaTQR1JOALb7ULwA",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "后里區",
       "flavors": [
@@ -23930,7 +23961,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "houli",
-      "id": "t395"
+      "id": "t395",
+      "menu_note": "蔬食炸物隨機配100／150／200／300，香G排85／片"
     },
     {
       "place_id": "ChIJk-xWdgAbaTQR-O5gRNOvqmc",
@@ -24011,7 +24043,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B9%BC%E5%85%89%E9%A6%99%E9%A6%99%E9%9B%9E-%E5%8F%B0%E4%B8%AD%E9%BA%97%E5%AF%B6%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF201%E8%99%9F%E7%BE%8E%E9%A3%9F%E8%A1%97B%E5%8D%803F&query_place_id=ChIJjddXkWoRaTQRgFz5baJF0o8",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "后里區",
       "flavors": [
@@ -24045,7 +24077,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "houli",
-      "id": "t397"
+      "id": "t397",
+      "menu_note": "香香炸雞M95／L135／XL175、雞排105、組合205–348"
     },
     {
       "place_id": "ChIJK5W5GgoQaTQRsMKRmm5Pgxc",
@@ -24252,7 +24285,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E7%95%9D%E7%9F%B3%E9%8D%8B%20%E5%90%8E%E9%87%8C%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E5%90%8E%E9%87%8C%E9%87%8C%E4%B8%89%E8%B1%90%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E8%99%9F&query_place_id=ChIJVVmP1IIbaTQR15yPlX-ofwU",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "后里區",
       "flavors": [
@@ -24289,7 +24322,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "houli",
-      "id": "t401"
+      "id": "t401",
+      "menu_note": "石頭鍋、涮涮鍋、燒酒鍋，單人鍋約300–800"
     },
     {
       "place_id": "ChIJXXEl1AgaaTQR0Ko3uDAsJso",
@@ -24492,7 +24526,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E7%99%AE%E7%B4%94%E7%B4%A0%E5%B0%8F%E8%88%96%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E5%A2%A9%E6%9D%B1%E9%87%8C%E6%96%87%E6%98%8E%E8%B7%AF31%E5%B7%B76%E5%BC%8428%E8%99%9F&query_place_id=ChIJo_LpaLAbaTQR0HfYJNTA1oc",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "后里區",
       "flavors": [
@@ -24525,7 +24559,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "houli",
-      "id": "t405"
+      "id": "t405",
+      "menu_note": "湯底75、素拌飯35、手工餛飩乾麵60、煎紫菜糕45"
     },
     {
       "place_id": "ChIJee5KqBwQaTQRKiXqgsCG5Xw",
@@ -24549,7 +24584,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%80%99%E4%B8%80%E5%B0%8F%E9%8D%8B%20%E5%8F%B0%E4%B8%AD%E9%BA%97%E5%AF%B6%E5%BA%97%E3%80%90%E7%B6%93%E5%85%B8%E5%BA%97%E3%80%91%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E6%9C%88%E7%9C%89%E9%87%8C%E7%A6%8F%E5%AE%B9%E8%B7%AF201%E8%99%9F1%E6%A8%93&query_place_id=ChIJee5KqBwQaTQRKiXqgsCG5Xw",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "后里區",
       "flavors": [
@@ -24585,7 +24620,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "houli",
-      "id": "t406"
+      "id": "t406",
+      "menu_note": "火鍋個人套餐約288–298，雙人餐698／988"
     },
     {
       "place_id": "ChIJIbp42nURaTQRXKoiA0zfz5k",
@@ -24846,7 +24882,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E7%BE%A9%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E7%94%B2%E5%8D%80%E9%A0%82%E5%BA%97%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B51237%E8%99%9F&query_place_id=ChIJq0e4ZdgPaTQRC3F3zZ10X5Q",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大甲區",
       "flavors": [
@@ -24879,7 +24915,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dajia",
-      "id": "t411"
+      "id": "t411",
+      "menu_note": "單點主食約150–270、兒童餐140、薯條雞塊50、茶30–90"
     },
     {
       "place_id": "ChIJt56vWv4RaTQR7C-8x9xV014",
@@ -25577,7 +25614,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%93%81%E8%93%81%E8%B6%8A%E5%8D%97%E7%BE%8E%E9%A3%9F%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E7%94%B2%E5%8D%80%E9%A0%86%E5%A4%A9%E9%87%8C%E8%94%A3%E5%85%AC%E8%B7%AF234%E8%99%9F&query_place_id=ChIJwcv0bgAPaTQR5533UO_Fivk",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大甲區",
       "flavors": [
@@ -25611,7 +25648,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dajia",
-      "id": "t423"
+      "id": "t423",
+      "menu_note": "牛肉河粉160、越式排骨飯150、法國麵包100、春捲涼麵130"
     },
     {
       "place_id": "ChIJYd4sk1oTaTQRZ9Y5l-e_ijw",
@@ -25926,7 +25964,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%91%89%E5%AE%B6%E5%BA%84%E8%96%91%E6%AF%8D%E9%B4%A8-%E5%A4%A7%E7%94%B2%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E7%94%B2%E5%8D%80%E5%B9%B8%E7%A6%8F%E9%87%8C%E9%BB%8E%E6%98%8E%E8%B7%AF2%E4%B9%8B1%E8%99%9F&query_place_id=ChIJ59RQc9oPaTQRb71Mge6MW_s",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "大甲區",
       "flavors": [
@@ -25965,7 +26003,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "dajia",
-      "id": "t429"
+      "id": "t429",
+      "menu_note": "薑母鴨大份700／小份400，配料多為60"
     },
     {
       "place_id": "ChIJKSjt3Y4TaTQRL3P5fwMwU-I",
@@ -26403,7 +26442,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%93%81%E5%B3%B0%E9%90%B5%E6%9D%BF%E7%87%92%20%E8%87%BA%E4%B8%AD%E5%B8%82%E9%9C%A7%E5%B3%B0%E5%8D%80%E5%90%89%E5%B3%B0%E9%87%8C%E4%B8%AD%E6%AD%A3%E8%B7%AF1269%E8%99%9F&query_place_id=ChIJgxpSpJE9aTQRq9PbWKaufA0",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "霧峰區",
       "flavors": [],
@@ -26436,7 +26475,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wufeng",
-      "id": "t437"
+      "id": "t437",
+      "menu_note": "鐵板單點主餐約180–230（蚵仁、蝦、魚）"
     },
     {
       "place_id": "ChIJ0a-TJuk7aTQRiVzex0_GkqQ",
@@ -26956,7 +26996,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%99%82%E5%93%89VEGETARIAN%20%E8%87%BA%E4%B8%AD%E5%B8%82%E9%9C%A7%E5%B3%B0%E5%8D%80%E8%90%AC%E8%B1%90%E9%87%8C%E4%B8%AD%E6%AD%A3%E8%B7%AF146%E4%B9%8B24%E8%99%9F&query_place_id=ChIJjbMyexY7aTQRjJmRUBuE5d0",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "霧峰區",
       "flavors": [
@@ -26991,7 +27031,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wufeng",
-      "id": "t446"
+      "id": "t446",
+      "menu_note": "手工素抓餅原味35、加蛋45，配料5–25，豆漿15–20"
     },
     {
       "place_id": "ChIJ0WxjR787aTQRZCcPzyDOVYU",
@@ -28463,7 +28504,7 @@
       "business_status": "營運中",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Fico%20Sandwich%20Cafe%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%A2%A7%E6%A3%B2%E5%8D%80%E5%A4%A7%E6%99%BA%E8%B7%AF%E4%BA%8C%E6%AE%B5392%E8%99%9F%E4%B8%80%E6%A8%93&query_place_id=ChIJA1BV2P4VaTQRUUCX9fbYPlw",
       "source": "maps",
-      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
       "maps_updated": "2026-12-04",
       "district": "梧棲區",
       "flavors": [
@@ -28502,7 +28543,8 @@
       "default_travel_minutes": null,
       "scooter_minutes": null,
       "district_id": "wuqi",
-      "id": "t471"
+      "id": "t471",
+      "menu_note": "三明治300–370、義式咖啡100–170、甜點120–180"
     },
     {
       "place_id": "ChIJi9G58scUaTQRbITP63trBxc",
@@ -29023,6 +29065,4134 @@
       "scooter_minutes": null,
       "district_id": "wuqi",
       "id": "t480"
+    },
+    {
+      "place_id": "ChIJ8a-BvpIXaTQRFA8bepl43gE",
+      "name": "富旺雙胞胎",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 223,
+      "address": "臺中市神岡區三村里承德路247號",
+      "lat": 24.235961,
+      "lon": 120.699072,
+      "phone": "0918-555-609",
+      "hours": "週一公休；週二至週三 09:00–17:00；週四 08:30–17:00；週五至週日 09:00–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E6%97%BA%E9%9B%99%E8%83%9E%E8%83%8E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E4%B8%89%E6%9D%91%E9%87%8C%E6%89%BF%E5%BE%B7%E8%B7%AF247%E8%99%9F&query_place_id=ChIJ8a-BvpIXaTQRFA8bepl43gE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t481"
+    },
+    {
+      "place_id": "ChIJ86M7iY8XaTQRhDtiNveWzU4",
+      "name": "森意咖啡",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 103,
+      "address": "臺中市神岡區山皮里光復路350巷48號",
+      "lat": 24.249433699999997,
+      "lon": 120.6410939,
+      "phone": "0909-297-020",
+      "hours": "週一至週五公休；週六至週日 09:00–18:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A3%AE%E6%84%8F%E5%92%96%E5%95%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%B1%B1%E7%9A%AE%E9%87%8C%E5%85%89%E5%BE%A9%E8%B7%AF350%E5%B7%B748%E8%99%9F&query_place_id=ChIJ86M7iY8XaTQRhDtiNveWzU4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t482"
+    },
+    {
+      "place_id": "ChIJQx_JbwAXaTQRw4WIYRdo9os",
+      "name": "阿呆滷味社口店",
+      "categories": [
+        "滷味",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 68,
+      "address": "臺中市神岡區社南里中山路577號",
+      "lat": 24.246431899999997,
+      "lon": 120.68334329999999,
+      "phone": "0907-092-990",
+      "hours": "每日 17:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%91%86%E6%BB%B7%E5%91%B3%E7%A4%BE%E5%8F%A3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E7%A4%BE%E5%8D%97%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF577%E8%99%9F&query_place_id=ChIJQx_JbwAXaTQRw4WIYRdo9os",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "辣",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t483"
+    },
+    {
+      "place_id": "ChIJB06TFDURaTQRatDxh2MmRdo",
+      "name": "阿霞 麵館",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 51,
+      "address": "臺中市神岡區岸裡里大洲路486號",
+      "lat": 24.248820799999997,
+      "lon": 120.69594459999999,
+      "phone": "0908-296-585",
+      "hours": "週一至週六 11:00–14:00、16:30–20:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%9C%9E%20%E9%BA%B5%E9%A4%A8%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%B2%B8%E8%A3%A1%E9%87%8C%E5%A4%A7%E6%B4%B2%E8%B7%AF486%E8%99%9F&query_place_id=ChIJB06TFDURaTQRatDxh2MmRdo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t484"
+    },
+    {
+      "place_id": "ChIJ-dVdS8EXaTQR28GjGu94qog",
+      "name": "社口小籠包＆蒸餃",
+      "categories": [
+        "早午餐",
+        "小吃"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 52,
+      "address": "臺中市神岡區中山路",
+      "lat": 24.2471681,
+      "lon": 120.68197769999999,
+      "phone": "0921-778-019",
+      "hours": "週一公休；週二至週五 06:00–09:30；週六 06:00–10:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BE%E5%8F%A3%E5%B0%8F%E7%B1%A0%E5%8C%85%EF%BC%86%E8%92%B8%E9%A4%83%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF&query_place_id=ChIJ-dVdS8EXaTQR28GjGu94qog",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t485"
+    },
+    {
+      "place_id": "ChIJ1ds_Cf8ZaTQRrs5ZZDFyEDs",
+      "name": "神岡新庄小鮮肉湯包",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 41,
+      "address": "臺中市神岡區新庄里和睦路一段440號 號湯包",
+      "lat": 24.280009399999997,
+      "lon": 120.6548388,
+      "phone": "0980-707-318",
+      "hours": "週一至週六 06:00–12:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%B2%A1%E6%96%B0%E5%BA%84%E5%B0%8F%E9%AE%AE%E8%82%89%E6%B9%AF%E5%8C%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E6%96%B0%E5%BA%84%E9%87%8C%E5%92%8C%E7%9D%A6%E8%B7%AF%E4%B8%80%E6%AE%B5440%E8%99%9F%20%E8%99%9F%E6%B9%AF%E5%8C%85&query_place_id=ChIJ1ds_Cf8ZaTQRrs5ZZDFyEDs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "湯湯水水"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t486"
+    },
+    {
+      "place_id": "ChIJF1ylQwARaTQRdVzlGTP0Mjo",
+      "name": "雞母早午餐 神岡店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 41,
+      "address": "臺中市神岡區神岡里神岡路71號",
+      "lat": 24.2573686,
+      "lon": 120.66037089999999,
+      "phone": "0963-658-788",
+      "hours": "週一至週二 05:30–13:00；週三公休；週四至週日 05:30–13:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E6%AF%8D%E6%97%A9%E5%8D%88%E9%A4%90%20%E7%A5%9E%E5%B2%A1%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E7%A5%9E%E5%B2%A1%E9%87%8C%E7%A5%9E%E5%B2%A1%E8%B7%AF71%E8%99%9F&query_place_id=ChIJF1ylQwARaTQRdVzlGTP0Mjo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t487"
+    },
+    {
+      "place_id": "ChIJjewiIwARaTQR0R_NJChbo2M",
+      "name": "秀蘭小吃店",
+      "categories": [
+        "中式",
+        "小吃"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 32,
+      "address": "臺中市神岡區庄後里大圳路70號",
+      "lat": 24.2627107,
+      "lon": 120.6653915,
+      "phone": "0982-692-462",
+      "hours": "週一至週五 10:00–19:00；週六 10:00–18:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A7%80%E8%98%AD%E5%B0%8F%E5%90%83%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%BA%84%E5%BE%8C%E9%87%8C%E5%A4%A7%E5%9C%B3%E8%B7%AF70%E8%99%9F&query_place_id=ChIJjewiIwARaTQR0R_NJChbo2M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t488",
+      "menu_note": "炒飯75–100、炒麵75–110、湯麵75–90、現炒小菜60–150"
+    },
+    {
+      "place_id": "ChIJ_x4eIAARaTQRk28QeAbSyUw",
+      "name": "銜銜紅豆餅",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 31,
+      "address": "臺中市神岡區岸裡里大豐北街15號",
+      "lat": 24.2496041,
+      "lon": 120.699075,
+      "phone": "0982-215-901",
+      "hours": "週一至週五 14:00–19:00；週六公休；週日 14:00–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%8A%9C%E9%8A%9C%E7%B4%85%E8%B1%86%E9%A4%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%B2%B8%E8%A3%A1%E9%87%8C%E5%A4%A7%E8%B1%90%E5%8C%97%E8%A1%9715%E8%99%9F&query_place_id=ChIJ_x4eIAARaTQRk28QeAbSyUw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t489"
+    },
+    {
+      "place_id": "ChIJ901BR_wXaTQRWICAHRLju6c",
+      "name": "社口羊肉羹魷魚羹虱目魚羹",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 20,
+      "address": "臺中市神岡區社口里中山路568-5號",
+      "lat": 24.2467935,
+      "lon": 120.68355589999999,
+      "phone": "04-2562-3042",
+      "hours": "每日 10:30–18:50",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BE%E5%8F%A3%E7%BE%8A%E8%82%89%E7%BE%B9%E9%AD%B7%E9%AD%9A%E7%BE%B9%E8%99%B1%E7%9B%AE%E9%AD%9A%E7%BE%B9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E7%A4%BE%E5%8F%A3%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF568-5%E8%99%9F&query_place_id=ChIJ901BR_wXaTQRWICAHRLju6c",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t490"
+    },
+    {
+      "place_id": "ChIJp08imj0XaTQRRnpS_4PVMBI",
+      "name": "萬福湯包",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 127,
+      "address": "臺中市神岡區社南里昌平路五段368號",
+      "lat": 24.244045999999997,
+      "lon": 120.683172,
+      "phone": "04-2563-3129",
+      "hours": "週一至週五 06:00–11:00、16:00–19:00；週六至週日 06:00–12:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E7%A6%8F%E6%B9%AF%E5%8C%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E7%A4%BE%E5%8D%97%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%94%E6%AE%B5368%E8%99%9F&query_place_id=ChIJp08imj0XaTQRRnpS_4PVMBI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t491",
+      "menu_note": "湯包一籠（7顆）80、冷凍75、冰紅茶15"
+    },
+    {
+      "place_id": "ChIJNQovUoERaTQRfA8NVBI4KV8",
+      "name": "穎川食堂",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 73,
+      "address": "臺中市神岡區溪洲里豐洲路1625號",
+      "lat": 24.2667684,
+      "lon": 120.6806316,
+      "phone": "04-2563-0159",
+      "hours": "每日 11:00–14:00、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A9%8E%E5%B7%9D%E9%A3%9F%E5%A0%82%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E6%BA%AA%E6%B4%B2%E9%87%8C%E8%B1%90%E6%B4%B2%E8%B7%AF1625%E8%99%9F&query_place_id=ChIJNQovUoERaTQRfA8NVBI4KV8",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t492"
+    },
+    {
+      "place_id": "ChIJqwZEin4RaTQRPjanyzJvQ9k",
+      "name": "東昇美味料理早餐店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 44,
+      "address": "臺中市神岡區大社里大漢街123號",
+      "lat": 24.2528684,
+      "lon": 120.6996583,
+      "phone": "04-2529-3266",
+      "hours": "週一至週五公休；週六至週日 05:30–11:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%98%87%E7%BE%8E%E5%91%B3%E6%96%99%E7%90%86%E6%97%A9%E9%A4%90%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%A4%A7%E7%A4%BE%E9%87%8C%E5%A4%A7%E6%BC%A2%E8%A1%97123%E8%99%9F&query_place_id=ChIJqwZEin4RaTQRPjanyzJvQ9k",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t493"
+    },
+    {
+      "place_id": "ChIJcSRB4p8RaTQRPNw_GH68tPU",
+      "name": "神岡台南小吃鴨肉飯.麵",
+      "categories": [
+        "麵食",
+        "小吃",
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 16,
+      "address": "臺中市神岡區圳前里三民路496號",
+      "lat": 24.270203199999997,
+      "lon": 120.66068159999999,
+      "phone": "0988-485-990",
+      "hours": "週一至週六 11:00–19:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%B2%A1%E5%8F%B0%E5%8D%97%E5%B0%8F%E5%90%83%E9%B4%A8%E8%82%89%E9%A3%AF.%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%9C%B3%E5%89%8D%E9%87%8C%E4%B8%89%E6%B0%91%E8%B7%AF496%E8%99%9F&query_place_id=ChIJcSRB4p8RaTQRPNw_GH68tPU",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t494",
+      "menu_note": "鴨肉飯大55小40、肉燥飯25–35、鴨肉麵65–85"
+    },
+    {
+      "place_id": "ChIJQ8FAGgARaTQR-mZeK2KFOZk",
+      "name": "麥味登-神岡豐盛店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.6,
+      "review_count": 104,
+      "address": "臺中市神岡區大社里豐社路88號",
+      "lat": 24.2511653,
+      "lon": 120.6997468,
+      "phone": "04-2528-1827",
+      "hours": "每日 06:00–13:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%A5%E5%91%B3%E7%99%BB-%E7%A5%9E%E5%B2%A1%E8%B1%90%E7%9B%9B%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%A4%A7%E7%A4%BE%E9%87%8C%E8%B1%90%E7%A4%BE%E8%B7%AF88%E8%99%9F&query_place_id=ChIJQ8FAGgARaTQR-mZeK2KFOZk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t495"
+    },
+    {
+      "place_id": "ChIJSwzde0YXaTQRH6EzzqRlr7M",
+      "name": "霸味薑母鴨-潭子崇德店 歡迎加line詢問「@017zpkyl」當日預訂請直接來電",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 747,
+      "address": "臺中市神岡區三角里崇德路203-2號",
+      "lat": 24.232670499999998,
+      "lon": 120.6935803,
+      "phone": "04-2535-7918",
+      "hours": "每日 15:00–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9C%B8%E5%91%B3%E8%96%91%E6%AF%8D%E9%B4%A8-%E6%BD%AD%E5%AD%90%E5%B4%87%E5%BE%B7%E5%BA%97%20%E6%AD%A1%E8%BF%8E%E5%8A%A0line%E8%A9%A2%E5%95%8F%E3%80%8C%40017zpkyl%E3%80%8D%E7%95%B6%E6%97%A5%E9%A0%90%E8%A8%82%E8%AB%8B%E7%9B%B4%E6%8E%A5%E4%BE%86%E9%9B%BB%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E4%B8%89%E8%A7%92%E9%87%8C%E5%B4%87%E5%BE%B7%E8%B7%AF203-2%E8%99%9F&query_place_id=ChIJSwzde0YXaTQRH6EzzqRlr7M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t496",
+      "menu_note": "薑母鴨300，外帶套餐700、內用套餐1000，配料50–130"
+    },
+    {
+      "place_id": "ChIJJdnh61YRaTQRzx7-UOeS7Ig",
+      "name": "老先覺麻辣鍋(蔬食吃到飽)-台中神岡店",
+      "categories": [
+        "火鍋",
+        "素食"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 137,
+      "address": "臺中市神岡區北庄里中山路1297號",
+      "lat": 24.2579179,
+      "lon": 120.6648769,
+      "phone": "04-2562-2068",
+      "hours": "每日 11:00–23:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E5%85%88%E8%A6%BA%E9%BA%BB%E8%BE%A3%E9%8D%8B%28%E8%94%AC%E9%A3%9F%E5%90%83%E5%88%B0%E9%A3%BD%29-%E5%8F%B0%E4%B8%AD%E7%A5%9E%E5%B2%A1%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%8C%97%E5%BA%84%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF1297%E8%99%9F&query_place_id=ChIJJdnh61YRaTQRzx7-UOeS7Ig",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹",
+        "辣",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通",
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t497"
+    },
+    {
+      "place_id": "ChIJG60NAwARaTQRDfJ928WwAAk",
+      "name": "神岡阿風烤肉",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 10,
+      "address": "臺中市神岡區北庄里中山路1264號",
+      "lat": 24.257616,
+      "lon": 120.6674432,
+      "phone": "0982-083-182",
+      "hours": "週一 16:00–23:00；週二公休；週三至週日 16:00–23:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%B2%A1%E9%98%BF%E9%A2%A8%E7%83%A4%E8%82%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E7%A5%9E%E5%B2%A1%E5%8D%80%E5%8C%97%E5%BA%84%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF1264%E8%99%9F&query_place_id=ChIJG60NAwARaTQRDfJ928WwAAk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "神岡區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "shengang",
+      "id": "t498"
+    },
+    {
+      "place_id": "ChIJpXsW66_iw6sRbtpuqL3NIfk",
+      "name": "MIMIAN瞇瞇眼_豐原店 (全生乳波士頓派專門店、台中鮮奶油生日蛋糕)自取請先來電",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 2559,
+      "address": "臺中市豐原區翁子里圓環北路二段399號",
+      "lat": 24.257818999999998,
+      "lon": 120.72873489999999,
+      "phone": "04-2526-1888",
+      "hours": "週一至週六 09:00–20:00；週日 09:00–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=MIMIAN%E7%9E%87%E7%9E%87%E7%9C%BC_%E8%B1%90%E5%8E%9F%E5%BA%97%20%28%E5%85%A8%E7%94%9F%E4%B9%B3%E6%B3%A2%E5%A3%AB%E9%A0%93%E6%B4%BE%E5%B0%88%E9%96%80%E5%BA%97%E3%80%81%E5%8F%B0%E4%B8%AD%E9%AE%AE%E5%A5%B6%E6%B2%B9%E7%94%9F%E6%97%A5%E8%9B%8B%E7%B3%95%29%E8%87%AA%E5%8F%96%E8%AB%8B%E5%85%88%E4%BE%86%E9%9B%BB%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E7%BF%81%E5%AD%90%E9%87%8C%E5%9C%93%E7%92%B0%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5399%E8%99%9F&query_place_id=ChIJpXsW66_iw6sRbtpuqL3NIfk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t499"
+    },
+    {
+      "place_id": "ChIJkQGzUPQRaTQRNTHPIaph9PY",
+      "name": "天金麵線",
+      "categories": [
+        "素食",
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "素食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 77,
+      "address": "臺中市豐原區豐圳里圓環西路67號",
+      "lat": 24.2523289,
+      "lon": 120.708755,
+      "phone": "0956-001-322",
+      "hours": "週一至週六 10:30–18:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%87%91%E9%BA%B5%E7%B7%9A%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%B1%90%E5%9C%B3%E9%87%8C%E5%9C%93%E7%92%B0%E8%A5%BF%E8%B7%AF67%E8%99%9F&query_place_id=ChIJkQGzUPQRaTQRNTHPIaph9PY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "清淡",
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t500"
+    },
+    {
+      "place_id": "ChIJjeAuLwkbaTQRB4hCKQJyrEo",
+      "name": "海線咖啡工作室",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 74,
+      "address": "臺中市豐原區水源路611巷35號",
+      "lat": 24.2540187,
+      "lon": 120.7290831,
+      "phone": "0979-380-016",
+      "hours": "週一至週三公休；週四至週五 14:00–19:00；週六至週日 13:00–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E7%B7%9A%E5%92%96%E5%95%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%B0%B4%E6%BA%90%E8%B7%AF611%E5%B7%B735%E8%99%9F&query_place_id=ChIJjeAuLwkbaTQRB4hCKQJyrEo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t501"
+    },
+    {
+      "place_id": "ChIJ2QLndQAXaTQRQpLJhWvhlsQ",
+      "name": "艾妃咖啡 Aifei Coffee",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 72,
+      "address": "臺中市豐原區栗林里豐栗路272號",
+      "lat": 24.2318924,
+      "lon": 120.70362109999999,
+      "phone": "04-2532-7009",
+      "hours": "週一公休；週二至週六 09:00–20:30；週日 09:00–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%A6%83%E5%92%96%E5%95%A1%20Aifei%20Coffee%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%A0%97%E6%9E%97%E9%87%8C%E8%B1%90%E6%A0%97%E8%B7%AF272%E8%99%9F&query_place_id=ChIJ2QLndQAXaTQRQpLJhWvhlsQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t502"
+    },
+    {
+      "place_id": "ChIJFbruXoQbaTQRwHBtNkJ1uJg",
+      "name": "馬蔥餅-豐原中正店",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 67,
+      "address": "臺中市豐原區中正路376號",
+      "lat": 24.2510001,
+      "lon": 120.7125245,
+      "phone": null,
+      "hours": "週一至週六 12:00–18:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A6%AC%E8%94%A5%E9%A4%85-%E8%B1%90%E5%8E%9F%E4%B8%AD%E6%AD%A3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF376%E8%99%9F&query_place_id=ChIJFbruXoQbaTQRwHBtNkJ1uJg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t503"
+    },
+    {
+      "place_id": "ChIJL2e0bYMRaTQR5M1QLWzU3gs",
+      "name": "木茶越南美食",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 46,
+      "address": "臺中市豐原區建成路85號",
+      "lat": 24.251703,
+      "lon": 120.70673699999999,
+      "phone": "0931-346-433",
+      "hours": "週一至週三 10:00–14:00、17:00–20:00；週四公休；週五至週日 10:00–14:00、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E8%8C%B6%E8%B6%8A%E5%8D%97%E7%BE%8E%E9%A3%9F%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%BB%BA%E6%88%90%E8%B7%AF85%E8%99%9F&query_place_id=ChIJL2e0bYMRaTQR5M1QLWzU3gs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t504",
+      "menu_note": "越南河粉150–180、法國麵包110、春捲120、飲品60–70"
+    },
+    {
+      "place_id": "ChIJsdNop0QbaTQRRPz9y1XshWg",
+      "name": "蕪常WU CHANG",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 32,
+      "address": "臺中市豐原區東湳里三豐路二段515號",
+      "lat": 24.275834399999997,
+      "lon": 120.72190889999999,
+      "phone": "0983-582-385",
+      "hours": "週一至週三公休；週四 15:00–00:00；週五至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%95%AA%E5%B8%B8WU%20CHANG%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%9D%B1%E6%B9%B3%E9%87%8C%E4%B8%89%E8%B1%90%E8%B7%AF%E4%BA%8C%E6%AE%B5515%E8%99%9F&query_place_id=ChIJsdNop0QbaTQRRPz9y1XshWg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t505"
+    },
+    {
+      "place_id": "ChIJg2Ffm8obaTQRUnUHWNh8TsQ",
+      "name": "焼肉スマイル（燒肉Smile） 台中豐原店(自助吧)",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 4816,
+      "address": "臺中市豐原區向陽路188號1f",
+      "lat": 24.2522351,
+      "lon": 120.72575409999999,
+      "phone": "04-2522-1555",
+      "hours": "每日 11:00–01:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E8%82%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%EF%BC%88%E7%87%92%E8%82%89Smile%EF%BC%89%20%E5%8F%B0%E4%B8%AD%E8%B1%90%E5%8E%9F%E5%BA%97%28%E8%87%AA%E5%8A%A9%E5%90%A7%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%90%91%E9%99%BD%E8%B7%AF188%E8%99%9F1f&query_place_id=ChIJg2Ffm8obaTQRUnUHWNh8TsQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t506",
+      "menu_note": "和牛四品盛合898–998（其餘品項價格見菜單照）"
+    },
+    {
+      "place_id": "ChIJVe0Rc4EbaTQRTq8_wyEZBSk",
+      "name": "印度藏堡廚坊 Yoga kitchen Indian Tibet restaurant(Halal)",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 4418,
+      "address": "臺中市豐原區頂街里中正路78巷1-3號",
+      "lat": 24.252692,
+      "lon": 120.720924,
+      "phone": "0930-551-566",
+      "hours": "週一至週五 11:00–14:30、17:00–21:00；週六 11:00–15:00、17:00–21:00；週日 11:00–14:30、17:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%B0%E5%BA%A6%E8%97%8F%E5%A0%A1%E5%BB%9A%E5%9D%8A%20Yoga%20kitchen%20Indian%20Tibet%20restaurant%28Halal%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E9%A0%82%E8%A1%97%E9%87%8C%E4%B8%AD%E6%AD%A3%E8%B7%AF78%E5%B7%B71-3%E8%99%9F&query_place_id=ChIJVe0Rc4EbaTQRTq8_wyEZBSk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t507"
+    },
+    {
+      "place_id": "ChIJRRxjKjEbaTQRggfxTIjDjSE",
+      "name": "魚和米壽司 豐原店",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 3268,
+      "address": "臺中市豐原區中山里復興路27號",
+      "lat": 24.250465,
+      "lon": 120.72011699999999,
+      "phone": "0977-467-915",
+      "hours": "每日 11:30–15:00、17:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E5%92%8C%E7%B1%B3%E5%A3%BD%E5%8F%B8%20%E8%B1%90%E5%8E%9F%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E4%B8%AD%E5%B1%B1%E9%87%8C%E5%BE%A9%E8%88%88%E8%B7%AF27%E8%99%9F&query_place_id=ChIJRRxjKjEbaTQRggfxTIjDjSE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t508"
+    },
+    {
+      "place_id": "ChIJmYwLcAARaTQReFZFxNC3dRE",
+      "name": "蘿娜印度廚坊 Raunak Indian Kitchen Indian (Halal)",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 1677,
+      "address": "臺中市豐原區社皮里大社街57號",
+      "lat": 24.250812,
+      "lon": 120.70116859999999,
+      "phone": "04-2520-8907",
+      "hours": "週一 11:00–14:30、17:00–21:00；週二公休；週三至週日 11:00–15:00、17:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%98%BF%E5%A8%9C%E5%8D%B0%E5%BA%A6%E5%BB%9A%E5%9D%8A%20Raunak%20Indian%20Kitchen%20Indian%20%28Halal%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E7%A4%BE%E7%9A%AE%E9%87%8C%E5%A4%A7%E7%A4%BE%E8%A1%9757%E8%99%9F&query_place_id=ChIJmYwLcAARaTQReFZFxNC3dRE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t509"
+    },
+    {
+      "place_id": "ChIJS1Y3Tw0baTQRAPJ6iGR3w0U",
+      "name": "似錦涮豐原店",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 1375,
+      "address": "臺中市豐原區和平街21號",
+      "lat": 24.252423099999998,
+      "lon": 120.7197552,
+      "phone": "04-2520-0963",
+      "hours": "週一至週五 11:30–22:00；週六至週日 11:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%BC%E9%8C%A6%E6%B6%AE%E8%B1%90%E5%8E%9F%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%92%8C%E5%B9%B3%E8%A1%9721%E8%99%9F&query_place_id=ChIJS1Y3Tw0baTQRAPJ6iGR3w0U",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t510"
+    },
+    {
+      "place_id": "ChIJjcyFbwEaaTQRL9GupIP0QsA",
+      "name": "春野櫻創意洋菓子",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 1046,
+      "address": "臺中市豐原區豐田里田心路二段147巷15號",
+      "lat": 24.240551699999997,
+      "lon": 120.7211851,
+      "phone": "0983-688-795",
+      "hours": "週一公休；週二至週五 10:00–19:30；週六 10:00–17:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E9%87%8E%E6%AB%BB%E5%89%B5%E6%84%8F%E6%B4%8B%E8%8F%93%E5%AD%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%B1%90%E7%94%B0%E9%87%8C%E7%94%B0%E5%BF%83%E8%B7%AF%E4%BA%8C%E6%AE%B5147%E5%B7%B715%E8%99%9F&query_place_id=ChIJjcyFbwEaaTQRL9GupIP0QsA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t511"
+    },
+    {
+      "place_id": "ChIJOyYyfzobaTQRnhof7vu5Mb0",
+      "name": "綠花朵蔬食手作",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": "素食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 698,
+      "address": "臺中市豐原區豐西里中山路501號",
+      "lat": 24.2537351,
+      "lon": 120.7137434,
+      "phone": "04-2515-6811",
+      "hours": "週一公休；週二至週日 10:30–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E8%8A%B1%E6%9C%B5%E8%94%AC%E9%A3%9F%E6%89%8B%E4%BD%9C%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%B1%90%E8%A5%BF%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF501%E8%99%9F&query_place_id=ChIJOyYyfzobaTQRnhof7vu5Mb0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t512"
+    },
+    {
+      "place_id": "ChIJW1iEePcbaTQRSBBy2ggAcAU",
+      "name": "定日式料理|炭烤串燒 （下午休息時段用餐，請提早來電預訂）",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 593,
+      "address": "臺中市豐原區南村里豐東路438號",
+      "lat": 24.2537387,
+      "lon": 120.73393999999999,
+      "phone": "04-2515-6067",
+      "hours": "週一至週二 11:30–14:00、17:30–00:00；週三公休；週四至週日 11:30–14:00、17:30–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9A%E6%97%A5%E5%BC%8F%E6%96%99%E7%90%86%7C%E7%82%AD%E7%83%A4%E4%B8%B2%E7%87%92%20%EF%BC%88%E4%B8%8B%E5%8D%88%E4%BC%91%E6%81%AF%E6%99%82%E6%AE%B5%E7%94%A8%E9%A4%90%EF%BC%8C%E8%AB%8B%E6%8F%90%E6%97%A9%E4%BE%86%E9%9B%BB%E9%A0%90%E8%A8%82%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%8D%97%E6%9D%91%E9%87%8C%E8%B1%90%E6%9D%B1%E8%B7%AF438%E8%99%9F&query_place_id=ChIJW1iEePcbaTQRSBBy2ggAcAU",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t513"
+    },
+    {
+      "place_id": "ChIJc_rI0jUbaTQR6T1NOLGyXHc",
+      "name": "主餃食光",
+      "categories": [
+        "日式",
+        "小吃"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 571,
+      "address": "臺中市豐原區西勢里圓環南路37號",
+      "lat": 24.2455113,
+      "lon": 120.71229799999999,
+      "phone": "0912-105-200",
+      "hours": "週一至週二公休；週三至週日 11:00–14:30、17:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%BB%E9%A4%83%E9%A3%9F%E5%85%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%A5%BF%E5%8B%A2%E9%87%8C%E5%9C%93%E7%92%B0%E5%8D%97%E8%B7%AF37%E8%99%9F&query_place_id=ChIJc_rI0jUbaTQR6T1NOLGyXHc",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t514"
+    },
+    {
+      "place_id": "ChIJiwkjd6sbaTQRz-VnmVMwUjQ",
+      "name": "花田家蔬食咖哩",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": "素食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 566,
+      "address": "臺中市豐原區中陽里向陽路286-1號",
+      "lat": 24.251270299999998,
+      "lon": 120.7279176,
+      "phone": "0979-599-880",
+      "hours": "週一公休；週二至週五 11:00–14:00、17:00–21:00；週六至週日 11:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E7%94%B0%E5%AE%B6%E8%94%AC%E9%A3%9F%E5%92%96%E5%93%A9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E4%B8%AD%E9%99%BD%E9%87%8C%E5%90%91%E9%99%BD%E8%B7%AF286-1%E8%99%9F&query_place_id=ChIJiwkjd6sbaTQRz-VnmVMwUjQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t515"
+    },
+    {
+      "place_id": "ChIJp7oxQ40ZaTQRlnnmGoS1Bys",
+      "name": "總是心晴義式料理咖啡坊",
+      "categories": [
+        "咖啡廳",
+        "日式",
+        "美式",
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 469,
+      "address": "臺中市豐原區田心里育英路183號",
+      "lat": 24.2399533,
+      "lon": 120.7154623,
+      "phone": "0977-188-075",
+      "hours": "每日 11:00–14:00、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B8%BD%E6%98%AF%E5%BF%83%E6%99%B4%E7%BE%A9%E5%BC%8F%E6%96%99%E7%90%86%E5%92%96%E5%95%A1%E5%9D%8A%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E7%94%B0%E5%BF%83%E9%87%8C%E8%82%B2%E8%8B%B1%E8%B7%AF183%E8%99%9F&query_place_id=ChIJp7oxQ40ZaTQRlnnmGoS1Bys",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "湯湯水水"
+      ],
+      "portion": [
+        "小",
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t516"
+    },
+    {
+      "place_id": "ChIJnQHcbG0baTQR9l5vj_McZsw",
+      "name": "evAfter 從此以後 台中旗艦店",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 452,
+      "address": "臺中市豐原區東湳里三豐路二段207號",
+      "lat": 24.26904,
+      "lon": 120.7208421,
+      "phone": "03-4951-8562",
+      "hours": "週一公休；週二至週六 08:00–17:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=evAfter%20%E5%BE%9E%E6%AD%A4%E4%BB%A5%E5%BE%8C%20%E5%8F%B0%E4%B8%AD%E6%97%97%E8%89%A6%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%9D%B1%E6%B9%B3%E9%87%8C%E4%B8%89%E8%B1%90%E8%B7%AF%E4%BA%8C%E6%AE%B5207%E8%99%9F&query_place_id=ChIJnQHcbG0baTQR9l5vj_McZsw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t517"
+    },
+    {
+      "place_id": "ChIJjybpGIsbaTQR5LdfaGYnIMY",
+      "name": "祈 日式居酒屋",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "日式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 222,
+      "address": "臺中市豐原區富春里府前街148號",
+      "lat": 24.249553,
+      "lon": 120.716787,
+      "phone": "0916-652-596",
+      "hours": "週一公休；週二至週六 15:30–01:00；週日 15:30–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%88%20%E6%97%A5%E5%BC%8F%E5%B1%85%E9%85%92%E5%B1%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%AF%8C%E6%98%A5%E9%87%8C%E5%BA%9C%E5%89%8D%E8%A1%97148%E8%99%9F&query_place_id=ChIJjybpGIsbaTQR5LdfaGYnIMY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t518"
+    },
+    {
+      "place_id": "ChIJjf6NEwAZaTQRYBM2Aq4BdWA",
+      "name": "満足飯包-豐南店",
+      "categories": [
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 221,
+      "address": "臺中市豐原區豐田里豐南街226號",
+      "lat": 24.2380863,
+      "lon": 120.7182718,
+      "phone": "0910-327-658",
+      "hours": "週一至週五 10:00–19:30；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%BA%80%E8%B6%B3%E9%A3%AF%E5%8C%85-%E8%B1%90%E5%8D%97%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%B1%90%E7%94%B0%E9%87%8C%E8%B1%90%E5%8D%97%E8%A1%97226%E8%99%9F&query_place_id=ChIJjf6NEwAZaTQRYBM2Aq4BdWA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t519"
+    },
+    {
+      "place_id": "ChIJ02i3cr8baTQRZJaDqWxyHyo",
+      "name": "丹曼咖啡",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 210,
+      "address": "臺中市豐原區南村里北陽二街131號",
+      "lat": 24.252576299999998,
+      "lon": 120.7332854,
+      "phone": "04-2524-0335",
+      "hours": "週一 10:00–19:00；週二公休；週三至週日 10:00–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B9%E6%9B%BC%E5%92%96%E5%95%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%8D%97%E6%9D%91%E9%87%8C%E5%8C%97%E9%99%BD%E4%BA%8C%E8%A1%97131%E8%99%9F&query_place_id=ChIJ02i3cr8baTQRZJaDqWxyHyo",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t520"
+    },
+    {
+      "place_id": "ChIJg48HluYbaTQRWEXbd96DIXA",
+      "name": "爆Q美式炸雞-豐原信義店",
+      "categories": [
+        "鹹酥雞",
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 192,
+      "address": "臺中市豐原區豐榮里信義街189-6號",
+      "lat": 24.254067199999998,
+      "lon": 120.71858639999999,
+      "phone": "0933-911-928",
+      "hours": "週一 13:00–21:00；週二公休；週三至週四 13:00–21:00；週五 15:00–21:00；週六至週日 14:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%88%86Q%E7%BE%8E%E5%BC%8F%E7%82%B8%E9%9B%9E-%E8%B1%90%E5%8E%9F%E4%BF%A1%E7%BE%A9%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E8%B1%90%E6%A6%AE%E9%87%8C%E4%BF%A1%E7%BE%A9%E8%A1%97189-6%E8%99%9F&query_place_id=ChIJg48HluYbaTQRWEXbd96DIXA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t521"
+    },
+    {
+      "place_id": "ChIJQ_b6vxoaaTQR6S6n9qzr1oE",
+      "name": "私藏小巷自家焙煎咖啡工作室",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 160,
+      "address": "臺中市豐原區中陽里同安街49巷6號",
+      "lat": 24.2483215,
+      "lon": 120.7248987,
+      "phone": "04-2529-3363",
+      "hours": "週一至週二 12:00–18:00；週三至週四公休；週五 12:00–22:00；週六公休；週日 13:00–18:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A7%81%E8%97%8F%E5%B0%8F%E5%B7%B7%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E5%92%96%E5%95%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E4%B8%AD%E9%99%BD%E9%87%8C%E5%90%8C%E5%AE%89%E8%A1%9749%E5%B7%B76%E8%99%9F&query_place_id=ChIJQ_b6vxoaaTQR6S6n9qzr1oE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t522",
+      "menu_note": "義式咖啡：濃縮80、美式100、拿鐵150、抹茶拿鐵180"
+    },
+    {
+      "place_id": "ChIJBcfnSAAbaTQRnUl-YC9v6to",
+      "name": "熊力平價早餐店",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 114,
+      "address": "臺中市豐原區南村里水源路615號",
+      "lat": 24.2548642,
+      "lon": 120.7286073,
+      "phone": "04-2522-2132",
+      "hours": "每日 05:30–12:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E5%8A%9B%E5%B9%B3%E5%83%B9%E6%97%A9%E9%A4%90%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E5%8D%97%E6%9D%91%E9%87%8C%E6%B0%B4%E6%BA%90%E8%B7%AF615%E8%99%9F&query_place_id=ChIJBcfnSAAbaTQRnUl-YC9v6to",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "豐原區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "fengyuan",
+      "id": "t523"
+    },
+    {
+      "place_id": "ChIJ3UPws7UXaTQRdKma3GHy-o0",
+      "name": "宅一起 HOME CAFÉ NO.18",
+      "categories": [
+        "甜點",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 86,
+      "address": "臺中市大雅區員林里大林路272巷18號",
+      "lat": 24.242305599999998,
+      "lon": 120.6528749,
+      "phone": "0905-765-285",
+      "hours": "週一至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%85%E4%B8%80%E8%B5%B7%20HOME%20CAF%C3%89%20NO.18%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%93%A1%E6%9E%97%E9%87%8C%E5%A4%A7%E6%9E%97%E8%B7%AF272%E5%B7%B718%E8%99%9F&query_place_id=ChIJ3UPws7UXaTQRdKma3GHy-o0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t524"
+    },
+    {
+      "place_id": "ChIJWQMsQD4XaTQR-WHvgQeZGcs",
+      "name": "沐享咖啡 Mu Xiang 沐享工作室 (採預約制) DIY教學 自家烘焙 精品咖啡豆 文創商品 雷雕 客製化商品 咖啡器具 手沖咖啡 肉乾 肉鬆",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 76,
+      "address": "臺中市大雅區大雅里中清路三段1170號",
+      "lat": 24.2244238,
+      "lon": 120.6460209,
+      "phone": "0911-475-805",
+      "hours": "週一至週二公休；週三至週六 10:30–18:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%90%E4%BA%AB%E5%92%96%E5%95%A1%20Mu%20Xiang%20%E6%B2%90%E4%BA%AB%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%28%E6%8E%A1%E9%A0%90%E7%B4%84%E5%88%B6%29%20DIY%E6%95%99%E5%AD%B8%20%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99%20%E7%B2%BE%E5%93%81%E5%92%96%E5%95%A1%E8%B1%86%20%E6%96%87%E5%89%B5%E5%95%86%E5%93%81%20%E9%9B%B7%E9%9B%95%20%E5%AE%A2%E8%A3%BD%E5%8C%96%E5%95%86%E5%93%81%20%E5%92%96%E5%95%A1%E5%99%A8%E5%85%B7%20%E6%89%8B%E6%B2%96%E5%92%96%E5%95%A1%20%E8%82%89%E4%B9%BE%20%E8%82%89%E9%AC%86%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%A4%A7%E9%9B%85%E9%87%8C%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%B8%89%E6%AE%B51170%E8%99%9F&query_place_id=ChIJWQMsQD4XaTQR-WHvgQeZGcs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t525"
+    },
+    {
+      "place_id": "ChIJheFFDQAXaTQReLPhAw1cm0M",
+      "name": "有芯鹿港味粉漿蛋餅",
+      "categories": [
+        "甜點",
+        "咖啡廳",
+        "小吃",
+        "麵包烘焙"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 63,
+      "address": "臺中市大雅區上雅里民生路一段33-1號",
+      "lat": 24.2262015,
+      "lon": 120.6465727,
+      "phone": "0936-393-797",
+      "hours": "週一公休；週二至週六 15:00–00:00；週日 15:00–23:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E8%8A%AF%E9%B9%BF%E6%B8%AF%E5%91%B3%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E9%9B%85%E9%87%8C%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%80%E6%AE%B533-1%E8%99%9F&query_place_id=ChIJheFFDQAXaTQReLPhAw1cm0M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t526"
+    },
+    {
+      "place_id": "ChIJyaPfGQAXaTQR-ydUZHv3PAQ",
+      "name": "HoLin53精釀餐館 | HoYo 2F多功能空間",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 44,
+      "address": "臺中市大雅區大雅里中清北街53號",
+      "lat": 24.2253787,
+      "lon": 120.64694,
+      "phone": "0917-407-408",
+      "hours": "週一至週六 18:00–23:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=HoLin53%E7%B2%BE%E9%87%80%E9%A4%90%E9%A4%A8%20%7C%20HoYo%202F%E5%A4%9A%E5%8A%9F%E8%83%BD%E7%A9%BA%E9%96%93%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%A4%A7%E9%9B%85%E9%87%8C%E4%B8%AD%E6%B8%85%E5%8C%97%E8%A1%9753%E8%99%9F&query_place_id=ChIJyaPfGQAXaTQR-ydUZHv3PAQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t527"
+    },
+    {
+      "place_id": "ChIJbzj2WQAXaTQRqARE1lJRTwg",
+      "name": "烤霸 kao bar",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": "火鍋燒烤",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 26,
+      "address": "臺中市大雅區學府路66-1號",
+      "lat": 24.2174093,
+      "lon": 120.65111669999999,
+      "phone": "0912-858-910",
+      "hours": "每日 17:00–01:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%83%A4%E9%9C%B8%20kao%20bar%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF66-1%E8%99%9F&query_place_id=ChIJbzj2WQAXaTQRqARE1lJRTwg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t528"
+    },
+    {
+      "place_id": "ChIJR5uPyKgXaTQRQIGNUEke_uY",
+      "name": "W脆皮灌蛋餅",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 23,
+      "address": "臺中市大雅區上雅里民生路一段308號",
+      "lat": 24.2285155,
+      "lon": 120.6529796,
+      "phone": "0956-665-984",
+      "hours": "週一至週五 07:00–12:00；週六至週日 08:00–12:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=W%E8%84%86%E7%9A%AE%E7%81%8C%E8%9B%8B%E9%A4%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E9%9B%85%E9%87%8C%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%80%E6%AE%B5308%E8%99%9F&query_place_id=ChIJR5uPyKgXaTQRQIGNUEke_uY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t529"
+    },
+    {
+      "place_id": "ChIJU-283-QXaTQRBTSdO6up7Oc",
+      "name": "艸頭蔡手作米食料理-蘿蔔糕不定期開團",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "其他餐飲",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 5,
+      "review_count": 17,
+      "address": "臺中市大雅區橫山里永和路10-7號",
+      "lat": 24.2081748,
+      "lon": 120.6291237,
+      "phone": "0983-005-750",
+      "hours": "週一至週五 06:30–13:30；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%89%B8%E9%A0%AD%E8%94%A1%E6%89%8B%E4%BD%9C%E7%B1%B3%E9%A3%9F%E6%96%99%E7%90%86-%E8%98%BF%E8%94%94%E7%B3%95%E4%B8%8D%E5%AE%9A%E6%9C%9F%E9%96%8B%E5%9C%98%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E6%A9%AB%E5%B1%B1%E9%87%8C%E6%B0%B8%E5%92%8C%E8%B7%AF10-7%E8%99%9F&query_place_id=ChIJU-283-QXaTQRBTSdO6up7Oc",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t530"
+    },
+    {
+      "place_id": "ChIJPY929kAXaTQRvua2k7Si4IY",
+      "name": "松居食堂(請先預約)",
+      "categories": [
+        "日式",
+        "麵食",
+        "小吃",
+        "中式"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 1013,
+      "address": "臺中市大雅區橫山里中山十一路73號",
+      "lat": 24.2113704,
+      "lon": 120.64357419999999,
+      "phone": "0988-330-429",
+      "hours": "週一至週二公休；週三至週四 11:00–14:00；週五至週日 11:00–14:00、17:30–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B1%85%E9%A3%9F%E5%A0%82%28%E8%AB%8B%E5%85%88%E9%A0%90%E7%B4%84%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E6%A9%AB%E5%B1%B1%E9%87%8C%E4%B8%AD%E5%B1%B1%E5%8D%81%E4%B8%80%E8%B7%AF73%E8%99%9F&query_place_id=ChIJPY929kAXaTQRvua2k7Si4IY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t531"
+    },
+    {
+      "place_id": "ChIJBQdrvFgXaTQRYBqYM92_FTA",
+      "name": "佳華豆花、冬鴨食府薑母鴨-小火鍋",
+      "categories": [
+        "甜點",
+        "豆花剉冰",
+        "咖啡廳",
+        "火鍋"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 262,
+      "address": "臺中市大雅區員林里神林路一段79號",
+      "lat": 24.2322253,
+      "lon": 120.65368149999999,
+      "phone": "0965-015-668",
+      "hours": "週一至週六 14:00–21:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E8%8F%AF%E8%B1%86%E8%8A%B1%E3%80%81%E5%86%AC%E9%B4%A8%E9%A3%9F%E5%BA%9C%E8%96%91%E6%AF%8D%E9%B4%A8-%E5%B0%8F%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%93%A1%E6%9E%97%E9%87%8C%E7%A5%9E%E6%9E%97%E8%B7%AF%E4%B8%80%E6%AE%B579%E8%99%9F&query_place_id=ChIJBQdrvFgXaTQRYBqYM92_FTA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "湯湯水水"
+      ],
+      "portion": [
+        "小",
+        "中",
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通",
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t532",
+      "menu_note": "薑母鴨小火鍋220、4人份480，單點小份15"
+    },
+    {
+      "place_id": "ChIJEdKgDN47aTQRDPg4ILdYQiI",
+      "name": "匠人冰研所",
+      "categories": [
+        "甜點",
+        "咖啡廳",
+        "豆花剉冰"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 182,
+      "address": "臺中市大雅區學府路101巷1號",
+      "lat": 24.217462299999998,
+      "lon": 120.6506366,
+      "phone": null,
+      "hours": "週一至週三公休；週四 16:30–19:30；週五至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%A0%E4%BA%BA%E5%86%B0%E7%A0%94%E6%89%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF101%E5%B7%B71%E8%99%9F&query_place_id=ChIJEdKgDN47aTQRDPg4ILdYQiI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "清淡",
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t533"
+    },
+    {
+      "place_id": "ChIJgYGS1-0WaTQRJDNLuYOcQAQ",
+      "name": "HO Cafe咖啡豆自家烘焙",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 157,
+      "address": "臺中市大雅區民興街74號",
+      "lat": 24.225619599999998,
+      "lon": 120.6485639,
+      "phone": "04-2566-7899",
+      "hours": "週一至週五 10:30–19:00；週六 10:30–18:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=HO%20Cafe%E5%92%96%E5%95%A1%E8%B1%86%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E6%B0%91%E8%88%88%E8%A1%9774%E8%99%9F&query_place_id=ChIJgYGS1-0WaTQRJDNLuYOcQAQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t534"
+    },
+    {
+      "place_id": "ChIJ3V7fJtMXaTQRoAOQ2MtBO5U",
+      "name": "微輕點起司馬鈴薯 - 大雅店",
+      "categories": [
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 121,
+      "address": "臺中市大雅區上雅里雅環路二段10號",
+      "lat": 24.2244818,
+      "lon": 120.6538085,
+      "phone": "0930-559-482",
+      "hours": "週一至週五 14:30–20:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%AE%E8%BC%95%E9%BB%9E%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF%20-%20%E5%A4%A7%E9%9B%85%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E9%9B%85%E9%87%8C%E9%9B%85%E7%92%B0%E8%B7%AF%E4%BA%8C%E6%AE%B510%E8%99%9F&query_place_id=ChIJ3V7fJtMXaTQRoAOQ2MtBO5U",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t535"
+    },
+    {
+      "place_id": "ChIJfb6SPAQXaTQRxjBnUG9Ywlk",
+      "name": "SIX STAR 六星炸雞(大雅民生店) ft.卜蜂商店",
+      "categories": [
+        "鹹酥雞",
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 96,
+      "address": "臺中市大雅區上雅里民生路一段108號",
+      "lat": 24.226693299999997,
+      "lon": 120.6487978,
+      "phone": "04-2560-7049",
+      "hours": "週一至週四 12:00–21:30；週五至週日 11:00–21:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=SIX%20STAR%20%E5%85%AD%E6%98%9F%E7%82%B8%E9%9B%9E%28%E5%A4%A7%E9%9B%85%E6%B0%91%E7%94%9F%E5%BA%97%29%20ft.%E5%8D%9C%E8%9C%82%E5%95%86%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E9%9B%85%E9%87%8C%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%80%E6%AE%B5108%E8%99%9F&query_place_id=ChIJfb6SPAQXaTQRxjBnUG9Ywlk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t536"
+    },
+    {
+      "place_id": "ChIJPR2StvYXaTQRArotzHKpOZk",
+      "name": "萌檬雞蛋糕.咖啡coffee.甜點-大雅上楓店",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳",
+        "小吃"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 94,
+      "address": "臺中市大雅區上楓里樹德街142巷17號",
+      "lat": 24.2370208,
+      "lon": 120.6697061,
+      "phone": "0977-170-849",
+      "hours": "週一至週二 11:00–20:30；週三公休；週四至週日 11:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%90%8C%E6%AA%AC%E9%9B%9E%E8%9B%8B%E7%B3%95.%E5%92%96%E5%95%A1coffee.%E7%94%9C%E9%BB%9E-%E5%A4%A7%E9%9B%85%E4%B8%8A%E6%A5%93%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E6%A5%93%E9%87%8C%E6%A8%B9%E5%BE%B7%E8%A1%97142%E5%B7%B717%E8%99%9F&query_place_id=ChIJPR2StvYXaTQRArotzHKpOZk",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "炸物"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t537"
+    },
+    {
+      "place_id": "ChIJFxstJ5IXaTQRfa4oTc_FN_4",
+      "name": "貝果餓次方 BAGEL ²— 手作貝果為漢堡 主體的早餐店",
+      "categories": [
+        "甜點",
+        "麵包烘焙",
+        "咖啡廳",
+        "早午餐",
+        "速食"
+      ],
+      "javelin_category": "咖啡甜點",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 86,
+      "address": "臺中市大雅區六寶里科雅路373號號旁",
+      "lat": 24.2341889,
+      "lon": 120.6352546,
+      "phone": "0921-780-061",
+      "hours": "週一至週四 06:00–09:00；週五至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B2%9D%E6%9E%9C%E9%A4%93%E6%AC%A1%E6%96%B9%20BAGEL%20%C2%B2%E2%80%94%20%E6%89%8B%E4%BD%9C%E8%B2%9D%E6%9E%9C%E7%82%BA%E6%BC%A2%E5%A0%A1%20%E4%B8%BB%E9%AB%94%E7%9A%84%E6%97%A9%E9%A4%90%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%85%AD%E5%AF%B6%E9%87%8C%E7%A7%91%E9%9B%85%E8%B7%AF373%E8%99%9F%E8%99%9F%E6%97%81&query_place_id=ChIJFxstJ5IXaTQRfa4oTc_FN_4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "甜",
+        "炸物"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t538"
+    },
+    {
+      "place_id": "ChIJ78LcudAVaTQRtfA55FIGGFI",
+      "name": "點點炸物",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": "小吃麵食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 64,
+      "address": "臺中市大雅區東大路二段999號(對面",
+      "lat": 24.2340365,
+      "lon": 120.61406699999999,
+      "phone": "0960-537-180",
+      "hours": "週一至週五 16:00–23:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BB%9E%E9%BB%9E%E7%82%B8%E7%89%A9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E6%9D%B1%E5%A4%A7%E8%B7%AF%E4%BA%8C%E6%AE%B5999%E8%99%9F%28%E5%B0%8D%E9%9D%A2&query_place_id=ChIJ78LcudAVaTQRtfA55FIGGFI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t539"
+    },
+    {
+      "place_id": "ChIJAX_kNgAXaTQRoymnj__D6j8",
+      "name": "留香包子",
+      "categories": [
+        "早午餐"
+      ],
+      "javelin_category": "早餐早午餐",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 42,
+      "address": "臺中市大雅區員林里中清路四段278號",
+      "lat": 24.2303285,
+      "lon": 120.64134589999999,
+      "phone": "0901-017-657",
+      "hours": "週一至週六 06:00–10:00、15:00–18:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%95%99%E9%A6%99%E5%8C%85%E5%AD%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%93%A1%E6%9E%97%E9%87%8C%E4%B8%AD%E6%B8%85%E8%B7%AF%E5%9B%9B%E6%AE%B5278%E8%99%9F&query_place_id=ChIJAX_kNgAXaTQRoymnj__D6j8",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "dinner"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t540"
+    },
+    {
+      "place_id": "ChIJA9_k8yUXaTQRx8xHgDrK3dY",
+      "name": "強強滾麵線",
+      "categories": [
+        "麵食",
+        "小吃",
+        "中式"
+      ],
+      "javelin_category": "中式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 34,
+      "address": "臺中市大雅區上楓里民生路四段290號",
+      "lat": 24.2392108,
+      "lon": 120.6727097,
+      "phone": "0960-321-235",
+      "hours": "週一至週五 18:30–22:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E5%BC%B7%E6%BB%BE%E9%BA%B5%E7%B7%9A%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E6%A5%93%E9%87%8C%E6%B0%91%E7%94%9F%E8%B7%AF%E5%9B%9B%E6%AE%B5290%E8%99%9F&query_place_id=ChIJA9_k8yUXaTQRx8xHgDrK3dY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "飯",
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t541"
+    },
+    {
+      "place_id": "ChIJU3TNMwAXaTQReMPhO4lZgCA",
+      "name": "ร้านกะเพราไทย打拋泰 泰式料理店",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 31,
+      "address": "臺中市大雅區二和里神林南路286號",
+      "lat": 24.2236101,
+      "lon": 120.6571056,
+      "phone": "0989-805-609",
+      "hours": "週一公休；週二至週三 09:00–14:00、16:00–21:00；週四 10:00–14:00、16:00–21:00；週五 09:00–14:00、16:00–21:00；週六至週日 09:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B0%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E6%89%93%E6%8B%8B%E6%B3%B0%20%E6%B3%B0%E5%BC%8F%E6%96%99%E7%90%86%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%BA%8C%E5%92%8C%E9%87%8C%E7%A5%9E%E6%9E%97%E5%8D%97%E8%B7%AF286%E8%99%9F&query_place_id=ChIJU3TNMwAXaTQReMPhO4lZgCA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t542"
+    },
+    {
+      "place_id": "ChIJk534D-4WaTQRcEeHxpPxhJE",
+      "name": "雅香蔬食（原雅香小吃）",
+      "categories": [
+        "素食",
+        "小吃"
+      ],
+      "javelin_category": "素食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 30,
+      "address": "臺中市大雅區大雅里學府路283號",
+      "lat": 24.2242934,
+      "lon": 120.6494398,
+      "phone": null,
+      "hours": "週一公休；週二至週日 06:30–12:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%85%E9%A6%99%E8%94%AC%E9%A3%9F%EF%BC%88%E5%8E%9F%E9%9B%85%E9%A6%99%E5%B0%8F%E5%90%83%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%A4%A7%E9%9B%85%E9%87%8C%E5%AD%B8%E5%BA%9C%E8%B7%AF283%E8%99%9F&query_place_id=ChIJk534D-4WaTQRcEeHxpPxhJE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "清淡",
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t543"
+    },
+    {
+      "place_id": "ChIJKwBBXgAXaTQRse0Xmq8KViU",
+      "name": "莉娜泰式料理Lina Lee Thai Restaurant",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 24,
+      "address": "臺中市大雅區忠義里月祥路481號",
+      "lat": 24.2356514,
+      "lon": 120.624628,
+      "phone": "0983-557-450",
+      "hours": "週一至週四 10:00–13:00、16:00–21:00；週五 10:00–13:00；週六至週日 10:00–13:00、16:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8E%89%E5%A8%9C%E6%B3%B0%E5%BC%8F%E6%96%99%E7%90%86Lina%20Lee%20Thai%20Restaurant%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%BF%A0%E7%BE%A9%E9%87%8C%E6%9C%88%E7%A5%A5%E8%B7%AF481%E8%99%9F&query_place_id=ChIJKwBBXgAXaTQRse0Xmq8KViU",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t544",
+      "menu_note": "打拋130–150、炒飯130–150、涼拌180–220"
+    },
+    {
+      "place_id": "ChIJJ4DRB_MWaTQRF6FswX4Zk24",
+      "name": "361越南美食",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": "東南亞料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 19,
+      "address": "臺中市大雅區文雅里中山北路361號",
+      "lat": 24.2211127,
+      "lon": 120.64569809999999,
+      "phone": "0966-411-312",
+      "hours": "週一公休；週二至週日 06:30–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=361%E8%B6%8A%E5%8D%97%E7%BE%8E%E9%A3%9F%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E6%96%87%E9%9B%85%E9%87%8C%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF361%E8%99%9F&query_place_id=ChIJJ4DRB_MWaTQRF6FswX4Zk24",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t545"
+    },
+    {
+      "place_id": "ChIJj7f5YgAXaTQRyECK9rGIYbE",
+      "name": "尚品素食自助餐",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": "素食",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 15,
+      "address": "臺中市大雅區中清東路139號1號",
+      "lat": 24.222599799999998,
+      "lon": 120.6479538,
+      "phone": "04-2568-3919",
+      "hours": "週一至週五 10:30–13:30、16:00–19:00；週六至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%9A%E5%93%81%E7%B4%A0%E9%A3%9F%E8%87%AA%E5%8A%A9%E9%A4%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%AD%E6%B8%85%E6%9D%B1%E8%B7%AF139%E8%99%9F1%E8%99%9F&query_place_id=ChIJj7f5YgAXaTQRyECK9rGIYbE",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t546"
+    },
+    {
+      "place_id": "ChIJRXliClEXaTQRez0na8oJTr8",
+      "name": "Bún Bò Huế Cẩm Dừa",
+      "categories": [
+        "美式"
+      ],
+      "javelin_category": "西式料理",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 12,
+      "address": "臺中市大雅區大雅里永興路156號",
+      "lat": 24.223260399999997,
+      "lon": 120.6484449,
+      "phone": "0907-121-812",
+      "hours": "每日 05:30–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20Hu%E1%BA%BF%20C%E1%BA%A9m%20D%E1%BB%ABa%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E5%A4%A7%E9%9B%85%E9%87%8C%E6%B0%B8%E8%88%88%E8%B7%AF156%E8%99%9F&query_place_id=ChIJRXliClEXaTQRez0na8oJTr8",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。菜單備註依 Google 地圖上的菜單照片整理，價格可能已調整，請以店家現場為準。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t547",
+      "menu_note": "紅燒牛肉米線150、特色牛肉麵湯200、河粉150–160"
+    },
+    {
+      "place_id": "ChIJDdIiFO8WaTQRo99hnHW0Zws",
+      "name": "胖老爹美式炸雞 大雅店",
+      "categories": [
+        "鹹酥雞",
+        "速食",
+        "美式"
+      ],
+      "javelin_category": "速食連鎖",
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.8,
+      "review_count": 2475,
+      "address": "臺中市大雅區上雅里雅環路二段108號",
+      "lat": 24.226611899999998,
+      "lon": 120.65277909999999,
+      "phone": "04-2565-0838",
+      "hours": "每日 11:00–02:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%83%96%E8%80%81%E7%88%B9%E7%BE%8E%E5%BC%8F%E7%82%B8%E9%9B%9E%20%E5%A4%A7%E9%9B%85%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%9B%85%E5%8D%80%E4%B8%8A%E9%9B%85%E9%87%8C%E9%9B%85%E7%92%B0%E8%B7%AF%E4%BA%8C%E6%AE%B5108%E8%99%9F&query_place_id=ChIJDdIiFO8WaTQRo99hnHW0Zws",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-04",
+      "district": "大雅區",
+      "flavors": [
+        "重鹹",
+        "炸物"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "daya",
+      "id": "t548"
     }
   ]
 }

@@ -1245,6 +1245,7 @@
       .join("");
     const hours = shop.hours ? `<p class="detail">營業：${escapeHtml(shop.hours)}</p>` : "";
     const note = shop.hours_note ? `<p class="hours-note">${escapeHtml(shop.hours_note)}</p>` : "";
+    const menuNote = shop.menu_note ? `<p class="hours-note">菜單：${escapeHtml(shop.menu_note)}</p>` : "";
     const why = reasons.length
       ? `<ul class="reasons">${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`
       : "";
@@ -1261,7 +1262,7 @@
       <p class="stats">${escapeHtml(rating)}</p>
       <p class="detail">${escapeHtml(formatDistance(shop))}</p>
       <p class="detail">${escapeHtml(shop.address || "")}</p>
-      ${hours}${note}
+      ${hours}${note}${menuNote}
       <div class="badges tags">${tags}</div>
       ${why}
       ${maps}
