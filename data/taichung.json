@@ -34,9 +34,9 @@
       {
         "id": "beitun",
         "name": "北屯區",
-        "lat": 24.176504,
-        "lon": 120.697137,
-        "n": 86,
+        "lat": 24.176733,
+        "lon": 120.697007,
+        "n": 119,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
@@ -98,9 +98,9 @@
       {
         "id": "tanzi",
         "name": "潭子區",
-        "lat": 24.207689,
-        "lon": 120.702026,
-        "n": 24,
+        "lat": 24.207976,
+        "lon": 120.70234,
+        "n": 25,
         "note": "中心點為本資料集收錄店家座標的算術平均，不是區公所位置"
       },
       {
@@ -146,7 +146,7 @@
     ],
     "collected_at": "2026-12-04",
     "timezone": "Asia/Taipei",
-    "count": 548,
+    "count": 582,
     "notes": [
       "範圍：台中市中區、北屯區、神岡區、豐原區、大雅區、清水區、沙鹿區、太平區、大里區、潭子區、烏日區、后里區、大甲區、霧峰區、梧棲區。",
       "收錄條件：評分 ≥ 4.0、Google 評論數 ≥ 10、營運中、有店址層級座標、地址在這四區。每區以 40–60 家為目標；不足時符合條件的全部收錄，不自行補座標。",
@@ -33193,6 +33193,2025 @@
       "scooter_minutes": null,
       "district_id": "daya",
       "id": "t548"
+    },
+    {
+      "place_id": "ChIJrYt_RBkYaTQR6IuFRCndk8E",
+      "name": "沐禾職人鍋物",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 293,
+      "address": "臺中市北屯區和平里軍功路一段502號",
+      "lat": 24.1716514,
+      "lon": 120.71882799999999,
+      "phone": "0970-703-858",
+      "hours": "週一至週五 11:30–14:30、17:30–21:30；週六至週日 11:30–15:00、17:30–21:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%90%E7%A6%BE%E8%81%B7%E4%BA%BA%E9%8D%8B%E7%89%A9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E8%BB%8D%E5%8A%9F%E8%B7%AF%E4%B8%80%E6%AE%B5502%E8%99%9F&query_place_id=ChIJrYt_RBkYaTQR6IuFRCndk8E",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t549"
+    },
+    {
+      "place_id": "ChIJ5yBz_AMZaTQRMeZTtSxBYss",
+      "name": "脂本燒肉 ZHIBEN YKNK 北屯店",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 996,
+      "address": "臺中市北屯區和平里東山路一段369-6號號1F",
+      "lat": 24.1763399,
+      "lon": 120.7254095,
+      "phone": "04-2439-0050",
+      "hours": "週一至週五 17:00–22:00；週六至週日 11:00–13:30、17:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%84%82%E6%9C%AC%E7%87%92%E8%82%89%20ZHIBEN%20YKNK%20%E5%8C%97%E5%B1%AF%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5369-6%E8%99%9F%E8%99%9F1F&query_place_id=ChIJ5yBz_AMZaTQRMeZTtSxBYss",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t550"
+    },
+    {
+      "place_id": "ChIJ2Ym_i6mwbjQR7qaF6cCjYcI",
+      "name": "老喬冰菓室 杜拜巧克力雪花 椰香榴槤雪花",
+      "categories": [
+        "飲料",
+        "甜點",
+        "豆花剉冰"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.3,
+      "review_count": 1371,
+      "address": "臺中市北屯區松安里興安路二段242號",
+      "lat": 24.1803307,
+      "lon": 120.69516329999999,
+      "phone": "04-2243-1933",
+      "hours": "週一至週二 12:00–21:00；週三公休；週四至週日 12:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E5%96%AC%E5%86%B0%E8%8F%93%E5%AE%A4%20%E6%9D%9C%E6%8B%9C%E5%B7%A7%E5%85%8B%E5%8A%9B%E9%9B%AA%E8%8A%B1%20%E6%A4%B0%E9%A6%99%E6%A6%B4%E6%A7%A4%E9%9B%AA%E8%8A%B1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E5%AE%89%E9%87%8C%E8%88%88%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5242%E8%99%9F&query_place_id=ChIJ2Ym_i6mwbjQR7qaF6cCjYcI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "清淡",
+        "甜"
+      ],
+      "portion": [
+        "小",
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t551"
+    },
+    {
+      "place_id": "ChIJh8Kfg7sXaTQRXHHgJGn-RDs",
+      "name": "廟口米糕",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.3,
+      "review_count": 971,
+      "address": "臺中市北屯區市1鄉道",
+      "lat": 24.1918445,
+      "lon": 120.68269099999999,
+      "phone": null,
+      "hours": "週一公休；週二至週六 15:30–23:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BB%9F%E5%8F%A3%E7%B1%B3%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B8%821%E9%84%89%E9%81%93&query_place_id=ChIJh8Kfg7sXaTQRXHHgJGn-RDs",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t552"
+    },
+    {
+      "place_id": "ChIJJcytGpMXaTQRwUL9Z5ZOKK4",
+      "name": "松竹麵攤",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.3,
+      "review_count": 1272,
+      "address": "臺中市北屯區松茂里松竹路二段123號",
+      "lat": 24.1829949,
+      "lon": 120.69693749999999,
+      "phone": "04-2242-4780",
+      "hours": "週一公休；週二至週日 11:00–23:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%AB%B9%E9%BA%B5%E6%94%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E8%8C%82%E9%87%8C%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%BA%8C%E6%AE%B5123%E8%99%9F&query_place_id=ChIJJcytGpMXaTQRwUL9Z5ZOKK4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t553"
+    },
+    {
+      "place_id": "ChIJv3SIggIXaTQRDglYl1vaeNI",
+      "name": "哇嘎哩WAGALE-巷弄美食-自製泰式咖哩",
+      "categories": [
+        "泰越"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 187,
+      "address": "臺中市北屯區松茂里松竹路二段107巷68號",
+      "lat": 24.181804399999997,
+      "lon": 120.69701769999999,
+      "phone": "0928-360-642",
+      "hours": "週一至週二公休；週三至週六 11:00–15:00、17:00–21:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%93%87%E5%98%8E%E5%93%A9WAGALE-%E5%B7%B7%E5%BC%84%E7%BE%8E%E9%A3%9F-%E8%87%AA%E8%A3%BD%E6%B3%B0%E5%BC%8F%E5%92%96%E5%93%A9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E8%8C%82%E9%87%8C%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%BA%8C%E6%AE%B5107%E5%B7%B768%E8%99%9F&query_place_id=ChIJv3SIggIXaTQRDglYl1vaeNI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t554"
+    },
+    {
+      "place_id": "ChIJa9STIMAXaTQRBnyyzkhMOXM",
+      "name": "茂川餛飩（昌平店）",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.1,
+      "review_count": 135,
+      "address": "臺中市北屯區松竹里昌平路二段11-29號",
+      "lat": 24.1812412,
+      "lon": 120.6889296,
+      "phone": "04-2247-4561",
+      "hours": "週一至週四 11:00–14:00、17:00–19:30；週五公休；週六至週日 11:00–14:00、17:00–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%82%E5%B7%9D%E9%A4%9B%E9%A3%A9%EF%BC%88%E6%98%8C%E5%B9%B3%E5%BA%97%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E7%AB%B9%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B511-29%E8%99%9F&query_place_id=ChIJa9STIMAXaTQRBnyyzkhMOXM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t555"
+    },
+    {
+      "place_id": "ChIJG0s0tqgXaTQRsuihMldtm08",
+      "name": "陳家村魯肉飯",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 114,
+      "address": "臺中市北屯區松竹里昌平路二段11之6號",
+      "lat": 24.1805831,
+      "lon": 120.6894087,
+      "phone": "04-2241-4230",
+      "hours": "週一至週五 11:00–14:30、17:00–20:00；週六公休；週日 11:00–14:30、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%99%B3%E5%AE%B6%E6%9D%91%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E7%AB%B9%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B511%E4%B9%8B6%E8%99%9F&query_place_id=ChIJG0s0tqgXaTQRsuihMldtm08",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t556"
+    },
+    {
+      "place_id": "ChIJ25GdvpMXaTQRCkhYAmhjsfg",
+      "name": "心之鄉清蒸肉圓(遼寧店)",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.2,
+      "review_count": 78,
+      "address": "臺中市北屯區遼寧路二段1號",
+      "lat": 24.183931899999997,
+      "lon": 120.69617509999999,
+      "phone": "04-2243-1066",
+      "hours": "週一至週六 11:00–20:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E4%B9%8B%E9%84%89%E6%B8%85%E8%92%B8%E8%82%89%E5%9C%93%28%E9%81%BC%E5%AF%A7%E5%BA%97%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E9%81%BC%E5%AF%A7%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F&query_place_id=ChIJ25GdvpMXaTQRCkhYAmhjsfg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t557"
+    },
+    {
+      "place_id": "ChIJb2U7UBYXaTQRUKnEgqB3UvI",
+      "name": "飯滾ゴロゴロ",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.5,
+      "review_count": 360,
+      "address": "臺中市北屯區松茂里松竹路二段117號",
+      "lat": 24.182942,
+      "lon": 120.6971011,
+      "phone": "04-2243-0103",
+      "hours": "週一 11:30–14:30、17:00–20:30；週二 11:30–14:30、17:00–20:00；週三 11:30–14:30、17:00–20:30；週四公休；週五至週日 11:30–14:30、17:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%AF%E6%BB%BE%E3%82%B4%E3%83%AD%E3%82%B4%E3%83%AD%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E8%8C%82%E9%87%8C%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%BA%8C%E6%AE%B5117%E8%99%9F&query_place_id=ChIJb2U7UBYXaTQRUKnEgqB3UvI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t558"
+    },
+    {
+      "place_id": "ChIJ_UzI7LMXaTQRfn7JJNgoQiU",
+      "name": "開伙囉",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.1,
+      "review_count": 410,
+      "address": "臺中市北屯區平福里昌平路一段1段151號",
+      "lat": 24.176247699999998,
+      "lon": 120.6902556,
+      "phone": "04-2247-4158",
+      "hours": "週一至週六 11:00–19:40；週日 10:30–19:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%96%8B%E4%BC%99%E5%9B%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E7%A6%8F%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B51%E6%AE%B5151%E8%99%9F&query_place_id=ChIJ_UzI7LMXaTQRfn7JJNgoQiU",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t559"
+    },
+    {
+      "place_id": "ChIJV-4QlsIXaTQR8ZoaZmY6UEw",
+      "name": "閤家園美食館",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 314,
+      "address": "臺中市北屯區平心里熱河路二段190號",
+      "lat": 24.1736893,
+      "lon": 120.6880073,
+      "phone": "04-2241-3300",
+      "hours": "週一至週六 11:00–13:30、17:00–20:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%96%A4%E5%AE%B6%E5%9C%92%E7%BE%8E%E9%A3%9F%E9%A4%A8%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BF%83%E9%87%8C%E7%86%B1%E6%B2%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5190%E8%99%9F&query_place_id=ChIJV-4QlsIXaTQR8ZoaZmY6UEw",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t560"
+    },
+    {
+      "place_id": "ChIJx1i0iNwXaTQRCkEqPOBh30M",
+      "name": "陳家赤肉羹",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 230,
+      "address": "臺中市北屯區平德里北平路三段152號",
+      "lat": 24.170841199999998,
+      "lon": 120.68396969999999,
+      "phone": "04-2236-5818",
+      "hours": "週一至週五 11:30–19:30；週六公休；週日 11:30–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%99%B3%E5%AE%B6%E8%B5%A4%E8%82%89%E7%BE%B9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BE%B7%E9%87%8C%E5%8C%97%E5%B9%B3%E8%B7%AF%E4%B8%89%E6%AE%B5152%E8%99%9F&query_place_id=ChIJx1i0iNwXaTQRCkEqPOBh30M",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t561"
+    },
+    {
+      "place_id": "ChIJq4WQot4XaTQRrV5-N35p4QY",
+      "name": "輕井澤鍋物-新崇德店",
+      "categories": [
+        "火鍋",
+        "日式"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.3,
+      "review_count": 5777,
+      "address": "臺中市北屯區平德里崇德路二段103號",
+      "lat": 24.1711587,
+      "lon": 120.6851288,
+      "phone": "04-2238-1371",
+      "hours": "每日 11:00–02:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%BC%95%E4%BA%95%E6%BE%A4%E9%8D%8B%E7%89%A9-%E6%96%B0%E5%B4%87%E5%BE%B7%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%BE%B7%E9%87%8C%E5%B4%87%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5103%E8%99%9F&query_place_id=ChIJq4WQot4XaTQRrV5-N35p4QY",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通",
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t562"
+    },
+    {
+      "place_id": "ChIJqxghE4Y9aTQRCDy3AU3hPLI",
+      "name": "豬腳榮冬瓜爌肉飯（冬瓜榮）",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.6,
+      "review_count": 2374,
+      "address": "臺中市北屯區東山路一段57號",
+      "lat": 24.170151699999998,
+      "lon": 120.7016802,
+      "phone": "04-2435-1333",
+      "hours": "週一公休；週二至週六 11:00–14:00、16:10–19:30；週日 11:00–14:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AC%E8%85%B3%E6%A6%AE%E5%86%AC%E7%93%9C%E7%88%8C%E8%82%89%E9%A3%AF%EF%BC%88%E5%86%AC%E7%93%9C%E6%A6%AE%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B557%E8%99%9F&query_place_id=ChIJqxghE4Y9aTQRCDy3AU3hPLI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "飯",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t563"
+    },
+    {
+      "place_id": "ChIJAffznjcjaTQRsTXnTBQbz4E",
+      "name": "冬瓜榮 冬瓜爌肉刈包",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.2,
+      "review_count": 74,
+      "address": "臺中市北屯區東山路一段59號",
+      "lat": 24.1701509,
+      "lon": 120.7016934,
+      "phone": "0901-339-494",
+      "hours": "週一至週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%AC%E7%93%9C%E6%A6%AE%20%E5%86%AC%E7%93%9C%E7%88%8C%E8%82%89%E5%88%88%E5%8C%85%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B559%E8%99%9F&query_place_id=ChIJAffznjcjaTQRsTXnTBQbz4E",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t564"
+    },
+    {
+      "place_id": "ChIJM4c2VQAXaTQRiuW1ZpoTIYQ",
+      "name": "北海道魷魚羹肉羹羊肉羹",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 78,
+      "address": "臺中市北屯區平興里崇德二路一段142之11號",
+      "lat": 24.1762707,
+      "lon": 120.69591419999999,
+      "phone": "0979-122-163",
+      "hours": "週一至週六 11:00–19:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E9%AD%B7%E9%AD%9A%E7%BE%B9%E8%82%89%E7%BE%B9%E7%BE%8A%E8%82%89%E7%BE%B9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E8%88%88%E9%87%8C%E5%B4%87%E5%BE%B7%E4%BA%8C%E8%B7%AF%E4%B8%80%E6%AE%B5142%E4%B9%8B11%E8%99%9F&query_place_id=ChIJM4c2VQAXaTQRiuW1ZpoTIYQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t565"
+    },
+    {
+      "place_id": "ChIJMSvSv-kXaTQRR-zfzmKDq6I",
+      "name": "欣欣商號",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.2,
+      "review_count": 441,
+      "address": "臺中市北屯區平順里昌平路一段408號",
+      "lat": 24.1758156,
+      "lon": 120.6904984,
+      "phone": "04-2243-6690",
+      "hours": "週一至週二 15:30–22:30；週三公休；週四至週六 15:30–22:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%AC%A3%E6%AC%A3%E5%95%86%E8%99%9F%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E9%A0%86%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B5408%E8%99%9F&query_place_id=ChIJMSvSv-kXaTQRR-zfzmKDq6I",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t566"
+    },
+    {
+      "place_id": "ChIJtc-26PQXaTQRXCVOYtXU99w",
+      "name": "燉日子SLODAY",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.1,
+      "review_count": 139,
+      "address": "臺中市北屯區松竹里崇德五路75號",
+      "lat": 24.1788542,
+      "lon": 120.68864479999999,
+      "phone": "04-2243-0128",
+      "hours": "週一至週二 11:30–15:00、17:00–20:30；週三公休；週四至週日 11:30–15:00、17:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%87%89%E6%97%A5%E5%AD%90SLODAY%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E7%AB%B9%E9%87%8C%E5%B4%87%E5%BE%B7%E4%BA%94%E8%B7%AF75%E8%99%9F&query_place_id=ChIJtc-26PQXaTQRXCVOYtXU99w",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t567"
+    },
+    {
+      "place_id": "ChIJbeQV7UYYaTQRM5ppvLS01yc",
+      "name": "竹之鄉風味餐廳",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 1787,
+      "address": "臺中市北屯區東山里東山路二段1號",
+      "lat": 24.1789722,
+      "lon": 120.7394453,
+      "phone": "04-2239-4321",
+      "hours": "週一至週二公休；週三至週日 11:30–14:00、17:00–20:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E9%87%8C%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F&query_place_id=ChIJbeQV7UYYaTQRM5ppvLS01yc",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t568"
+    },
+    {
+      "place_id": "ChIJ6YAyNTwYaTQRsqIA0vSAxPg",
+      "name": "雅風筑雲",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.5,
+      "review_count": 1831,
+      "address": "臺中市北屯區和平里東山路一段377-26號",
+      "lat": 24.177132,
+      "lon": 120.72940849999999,
+      "phone": "04-2239-9900",
+      "hours": "每日 11:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%85%E9%A2%A8%E7%AD%91%E9%9B%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5377-26%E8%99%9F&query_place_id=ChIJ6YAyNTwYaTQRsqIA0vSAxPg",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t569"
+    },
+    {
+      "place_id": "ChIJm0p4hpw9aTQR8XRQ2uS3Us0",
+      "name": "豬樂家",
+      "categories": [
+        "韓式"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.6,
+      "review_count": 1923,
+      "address": "臺中市北屯區水湳里文心路三段989號",
+      "lat": 24.173734,
+      "lon": 120.6693693,
+      "phone": "04-2293-0201",
+      "hours": "週一至週二公休；週三至週日 11:30–15:00、17:00–21:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AC%E6%A8%82%E5%AE%B6%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%B0%B4%E6%B9%B3%E9%87%8C%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B5989%E8%99%9F&query_place_id=ChIJm0p4hpw9aTQR8XRQ2uS3Us0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "辣"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t570"
+    },
+    {
+      "place_id": "ChIJ54Sgm-UXaTQRHdLOO5PytL4",
+      "name": "泰小葉泰國小吃店",
+      "categories": [
+        "泰越",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.6,
+      "review_count": 4718,
+      "address": "臺中市北屯區平安里北平路四段33號",
+      "lat": 24.1708432,
+      "lon": 120.6865706,
+      "phone": "04-2234-3385",
+      "hours": "週一公休；週二至週六 11:30–14:00、17:00–20:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E5%B0%8F%E8%91%89%E6%B3%B0%E5%9C%8B%E5%B0%8F%E5%90%83%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E5%AE%89%E9%87%8C%E5%8C%97%E5%B9%B3%E8%B7%AF%E5%9B%9B%E6%AE%B533%E8%99%9F&query_place_id=ChIJ54Sgm-UXaTQRHdLOO5PytL4",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "辣",
+        "酸"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t571"
+    },
+    {
+      "place_id": "ChIJ2b0T-D8XaTQR99SFWclcOio",
+      "name": "野巷子-熬煮鍋物-",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 36,
+      "address": "臺中市北屯區文心路四段649號",
+      "lat": 24.172164,
+      "lon": 120.687191,
+      "phone": null,
+      "hours": "週一公休；週二至週日 11:30–15:00、17:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E5%B7%B7%E5%AD%90-%E7%86%AC%E7%85%AE%E9%8D%8B%E7%89%A9-%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5649%E8%99%9F&query_place_id=ChIJ2b0T-D8XaTQR99SFWclcOio",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t572"
+    },
+    {
+      "place_id": "ChIJ9US3GO4XaTQRKbkquGUHahM",
+      "name": "采色麵疙瘩店（熱河店）",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.9,
+      "review_count": 59,
+      "address": "臺中市北屯區熱河路二段174號",
+      "lat": 24.1727705,
+      "lon": 120.6879802,
+      "phone": "04-2247-0056",
+      "hours": "週一至週二公休；週三至週日 10:30–14:30、16:30–19:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%87%E8%89%B2%E9%BA%B5%E7%96%99%E7%98%A9%E5%BA%97%EF%BC%88%E7%86%B1%E6%B2%B3%E5%BA%97%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E7%86%B1%E6%B2%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5174%E8%99%9F&query_place_id=ChIJ9US3GO4XaTQRKbkquGUHahM",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t573"
+    },
+    {
+      "place_id": "ChIJcyl4L2IXaTQRAELqW1xvxnQ",
+      "name": "采色麵疙瘩店（總店）",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 650,
+      "address": "臺中市潭子區嘉仁里福潭路575號",
+      "lat": 24.214859999999998,
+      "lon": 120.709881,
+      "phone": "04-2536-0557",
+      "hours": "週一至週六 09:30–20:00；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%87%E8%89%B2%E9%BA%B5%E7%96%99%E7%98%A9%E5%BA%97%EF%BC%88%E7%B8%BD%E5%BA%97%EF%BC%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E5%98%89%E4%BB%81%E9%87%8C%E7%A6%8F%E6%BD%AD%E8%B7%AF575%E8%99%9F&query_place_id=ChIJcyl4L2IXaTQRAELqW1xvxnQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "潭子區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "tanzi",
+      "id": "t574"
+    },
+    {
+      "place_id": "ChIJId1sdgAZaTQRIHQuVPtAYwQ",
+      "name": "三哥牛肉湯 東山店",
+      "categories": [
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4,
+      "review_count": 414,
+      "address": "臺中市北屯區和平里東山路一段338之9號",
+      "lat": 24.1760526,
+      "lon": 120.7254117,
+      "phone": "04-2436-0227",
+      "hours": "每日 11:30–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%93%A5%E7%89%9B%E8%82%89%E6%B9%AF%20%E6%9D%B1%E5%B1%B1%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5338%E4%B9%8B9%E8%99%9F&query_place_id=ChIJId1sdgAZaTQRIHQuVPtAYwQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t575"
+    },
+    {
+      "place_id": "ChIJoZ5PpT0YaTQRCNUWxvdWCL0",
+      "name": "三本茶藝館",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.2,
+      "review_count": 3021,
+      "address": "臺中市北屯區和平里東山路一段342號",
+      "lat": 24.176325799999997,
+      "lon": 120.7270265,
+      "phone": "04-2437-5787",
+      "hours": "週一 11:00–14:00、17:00–21:00；週二公休；週三至週日 11:00–14:00、17:00–21:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E6%9C%AC%E8%8C%B6%E8%97%9D%E9%A4%A8%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%92%8C%E5%B9%B3%E9%87%8C%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5342%E8%99%9F&query_place_id=ChIJoZ5PpT0YaTQRCNUWxvdWCL0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t576"
+    },
+    {
+      "place_id": "ChIJT5o87OkXaTQREBoN72VqGqI",
+      "name": "素食大麵焿，臭豆腐",
+      "categories": [
+        "素食",
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 355,
+      "address": "臺中市北屯區平福里昌平路一段153號",
+      "lat": 24.176275999999998,
+      "lon": 120.690136,
+      "phone": "0933-446-504",
+      "hours": "週一至週六 11:00–18:30；週日公休",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E9%A3%9F%E5%A4%A7%E9%BA%B5%E7%84%BF%EF%BC%8C%E8%87%AD%E8%B1%86%E8%85%90%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E7%A6%8F%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B5153%E8%99%9F&query_place_id=ChIJT5o87OkXaTQREBoN72VqGqI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "炸物",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t577"
+    },
+    {
+      "place_id": "ChIJBbQqj-kXaTQR8hRLfdXiCOQ",
+      "name": "來來素食(崇德店)",
+      "categories": [
+        "素食"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 396,
+      "address": "臺中市北屯區平順里崇德二路一段273號",
+      "lat": 24.1766534,
+      "lon": 120.6909951,
+      "phone": "04-2243-8591",
+      "hours": "週一公休；週二至週日 11:00–20:30",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E4%BE%86%E7%B4%A0%E9%A3%9F%28%E5%B4%87%E5%BE%B7%E5%BA%97%29%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E9%A0%86%E9%87%8C%E5%B4%87%E5%BE%B7%E4%BA%8C%E8%B7%AF%E4%B8%80%E6%AE%B5273%E8%99%9F&query_place_id=ChIJBbQqj-kXaTQR8hRLfdXiCOQ",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "清淡"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t578"
+    },
+    {
+      "place_id": "ChIJcRDw0ecXaTQRYiN3V5RRz1c",
+      "name": "漢家園火鍋-昌平店",
+      "categories": [
+        "火鍋"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.2,
+      "review_count": 613,
+      "address": "臺中市北屯區平昌里昌平路一段95-1號",
+      "lat": 24.171077999999998,
+      "lon": 120.6909252,
+      "phone": "04-2231-0957",
+      "hours": "週一至週二 17:00–00:00；週三公休；週四至週日 17:00–00:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%BC%A2%E5%AE%B6%E5%9C%92%E7%81%AB%E9%8D%8B-%E6%98%8C%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B9%B3%E6%98%8C%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B595-1%E8%99%9F&query_place_id=ChIJcRDw0ecXaTQRYiN3V5RRz1c",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "大",
+        "超大"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合多人"
+      ],
+      "speed": [
+        "需等待"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t579"
+    },
+    {
+      "place_id": "ChIJ231bTqkXaTQRMGXUAHxftV0",
+      "name": "麺屋 こころき -KOKOROKI-",
+      "categories": [
+        "日式",
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 12,
+      "address": "臺中市北屯區中清路二段1128巷15號1樓",
+      "lat": 24.1918834,
+      "lon": 120.6611576,
+      "phone": "04-2426-9110",
+      "hours": "週一至週二 17:00–22:00；週三至週四公休；週五至週日 17:00–22:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%B1%8B%20%E3%81%93%E3%81%93%E3%82%8D%E3%81%8D%20-KOKOROKI-%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%BA%8C%E6%AE%B51128%E5%B7%B715%E8%99%9F1%E6%A8%93&query_place_id=ChIJ231bTqkXaTQRMGXUAHxftV0",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t580"
+    },
+    {
+      "place_id": "ChIJZ_hG3rkXaTQRmpHiXfMiIbI",
+      "name": "太谷燒烤",
+      "categories": [
+        "日式"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.7,
+      "review_count": 69,
+      "address": "臺中市北屯區松竹里昌平路二段2之24號",
+      "lat": 24.178308299999998,
+      "lon": 120.69065169999999,
+      "phone": "0975-121-212",
+      "hours": "週一 18:00–02:00；週二公休；週三至週日 18:00–02:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E8%B0%B7%E7%87%92%E7%83%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E7%AB%B9%E9%87%8C%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B52%E4%B9%8B24%E8%99%9F&query_place_id=ChIJZ_hG3rkXaTQRmpHiXfMiIbI",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹"
+      ],
+      "portion": [
+        "中"
+      ],
+      "meal_types": [
+        "其他"
+      ],
+      "temps": [
+        "熱",
+        "冷"
+      ],
+      "party": [
+        "適合一人",
+        "適合多人"
+      ],
+      "speed": [
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "dinner",
+        "night"
+      ],
+      "open_at_lunch": false,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t581"
+    },
+    {
+      "place_id": "ChIJXU6UgZIXaTQR01IA6bf9lqA",
+      "name": "松竹路大麵羹",
+      "categories": [
+        "麵食",
+        "小吃"
+      ],
+      "javelin_category": null,
+      "price_level": null,
+      "price_display": "未知",
+      "rating": 4.4,
+      "review_count": 1081,
+      "address": "臺中市北屯區舊社里松竹路二段50巷12號",
+      "lat": 24.1828261,
+      "lon": 120.7003391,
+      "phone": "0926-728-456",
+      "hours": "每日 11:00–17:00",
+      "hours_note": null,
+      "coord_note": null,
+      "coord_source": "google_maps_place_page",
+      "business_status": "營運中",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%AB%B9%E8%B7%AF%E5%A4%A7%E9%BA%B5%E7%BE%B9%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E8%88%8A%E7%A4%BE%E9%87%8C%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%BA%8C%E6%AE%B550%E5%B7%B712%E8%99%9F&query_place_id=ChIJXU6UgZIXaTQR01IA6bf9lqA",
+      "source": "maps",
+      "source_note": "Google 評分、評論數、座標、電話與營業時間引自 Google 地圖公開店家頁；未自行推估這些欄位。",
+      "maps_updated": "2026-12-06",
+      "district": "北屯區",
+      "flavors": [
+        "重鹹",
+        "湯湯水水"
+      ],
+      "portion": [
+        "中",
+        "大"
+      ],
+      "meal_types": [
+        "麵",
+        "其他"
+      ],
+      "temps": [
+        "熱"
+      ],
+      "party": [
+        "適合一人"
+      ],
+      "speed": [
+        "快速",
+        "普通"
+      ],
+      "tags_inferred": true,
+      "tags_note": "口味與份量標籤依店名、種類與常見菜單型態推論，不是店家官方標示",
+      "meals": [
+        "lunch"
+      ],
+      "open_at_lunch": true,
+      "distance_km": null,
+      "default_distance_km": null,
+      "default_travel_minutes": null,
+      "scooter_minutes": null,
+      "district_id": "beitun",
+      "id": "t582"
     }
   ]
 }
